@@ -1,0 +1,3 @@
+structural examples 102 rainbow blocks 18943 PASS
+compatibility examples 9; row matchings 34335 edge marginals 417 conditional counts 3724 transposition couplings 17106 PASS
+explicit threshold rational checks PASS
