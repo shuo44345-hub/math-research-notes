@@ -1,0 +1,47 @@
+m= 5 a= 1: tested tail correct-sign positive 51/51; g(500)=463019
+m= 5 a= 2: tested tail correct-sign positive 51/51; g(500)=956269
+m= 6 a= 1: tested tail correct-sign positive 51/51; g(500)=139638
+m= 7 a= 1: tested tail correct-sign positive 51/51; g(500)=58184
+m= 7 a= 2: tested tail correct-sign positive 51/51; g(500)=71212
+m= 7 a= 3: tested tail correct-sign positive 43/51; g(500)=-6399
+m= 8 a= 1: tested tail correct-sign positive 51/51; g(500)=25041
+m= 8 a= 3: tested tail correct-sign positive 45/51; g(500)=6558
+m= 9 a= 1: tested tail correct-sign positive 51/51; g(500)=8793
+m= 9 a= 2: tested tail correct-sign positive 51/51; g(500)=14894
+m= 9 a= 4: tested tail correct-sign positive 51/51; g(500)=8901
+m=10 a= 1: tested tail correct-sign positive 51/51; g(500)=5755
+m=10 a= 3: tested tail correct-sign positive 47/51; g(500)=855
+m=11 a= 1: tested tail correct-sign positive 51/51; g(500)=3523
+m=11 a= 2: tested tail correct-sign positive 51/51; g(500)=4877
+m=11 a= 3: tested tail correct-sign positive 44/51; g(500)=1193
+m=11 a= 4: tested tail correct-sign positive 51/51; g(500)=1386
+m=11 a= 5: tested tail correct-sign positive 38/51; g(500)=509
+m=12 a= 1: tested tail correct-sign positive 51/51; g(500)=2490
+m=12 a= 5: tested tail correct-sign positive 36/51; g(500)=173
+m=13 a= 1: tested tail correct-sign positive 51/51; g(500)=1825
+m=13 a= 2: tested tail correct-sign positive 51/51; g(500)=1380
+m=13 a= 3: tested tail correct-sign positive 48/51; g(500)=239
+m=13 a= 4: tested tail correct-sign positive 51/51; g(500)=796
+m=13 a= 5: tested tail correct-sign positive 35/51; g(500)=93
+m=13 a= 6: tested tail correct-sign positive 51/51; g(500)=680
+m=14 a= 1: tested tail correct-sign positive 51/51; g(500)=1101
+m=14 a= 3: tested tail correct-sign positive 51/51; g(500)=331
+m=14 a= 5: tested tail correct-sign positive 38/51; g(500)=-104
+m=15 a= 1: tested tail correct-sign positive 51/51; g(500)=900
+m=15 a= 2: tested tail correct-sign positive 51/51; g(500)=732
+m=15 a= 4: tested tail correct-sign positive 51/51; g(500)=521
+m=15 a= 7: tested tail correct-sign positive 31/51; g(500)=77
+m=16 a= 1: tested tail correct-sign positive 51/51; g(500)=677
+m=16 a= 3: tested tail correct-sign positive 51/51; g(500)=195
+m=16 a= 5: tested tail correct-sign positive 38/51; g(500)=187
+m=16 a= 7: tested tail correct-sign positive 31/51; g(500)=102
+m=17 a= 1: tested tail correct-sign positive 51/51; g(500)=428
+m=17 a= 2: tested tail correct-sign positive 50/51; g(500)=448
+m=17 a= 3: tested tail correct-sign positive 51/51; g(500)=104
+m=17 a= 4: tested tail correct-sign positive 49/51; g(500)=267
+m=17 a= 5: tested tail correct-sign positive 39/51; g(500)=16
+m=17 a= 6: tested tail correct-sign positive 49/51; g(500)=244
+m=17 a= 7: tested tail correct-sign positive 31/51; g(500)=-51
+m=17 a= 8: tested tail correct-sign positive 49/51; g(500)=190
+PASS: 45 parameter pairs; 45090 exact coefficient equalities.
+Finite checks corroborate algebra; no computation is used in the theorem.
