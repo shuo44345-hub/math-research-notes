@@ -1,0 +1,13 @@
+j= 1 n= 25 pairs=   300 old_max= 10 axis_out=  9 new_axis= 14 beam_inf= 10 mult=6 hist={2: 43, 3: 39, 5: 8, 6: 4}
+j= 2 n= 43 pairs=   903 old_max= 18 axis_out= 15 new_axis= 22 beam_inf= 18 mult=6 hist={2: 104, 3: 138, 5: 28, 6: 7}
+j= 3 n= 61 pairs=  1830 old_max= 26 axis_out= 19 new_axis= 30 beam_inf= 26 mult=6 hist={2: 189, 3: 297, 5: 60, 6: 10}
+j= 4 n= 79 pairs=  3081 old_max= 34 axis_out= 25 new_axis= 38 beam_inf= 34 mult=6 hist={2: 298, 3: 516, 5: 104, 6: 13}
+j= 5 n= 97 pairs=  4656 old_max= 42 axis_out= 29 new_axis= 46 beam_inf= 42 mult=6 hist={2: 431, 3: 795, 5: 160, 6: 16}
+j= 6 n=115 pairs=  6555 old_max= 50 axis_out= 35 new_axis= 54 beam_inf= 50 mult=6 hist={2: 588, 3: 1134, 5: 228, 6: 19}
+j= 7 n=133 pairs=  8778 old_max= 58 axis_out= 39 new_axis= 62 beam_inf= 58 mult=6 hist={2: 769, 3: 1533, 5: 308, 6: 22}
+j= 8 n=151 pairs= 11325 old_max= 66 axis_out= 45 new_axis= 70 beam_inf= 66 mult=6 hist={2: 974, 3: 1992, 5: 400, 6: 25}
+j= 9 n=169 pairs= 14196 old_max= 74 axis_out= 49 new_axis= 78 beam_inf= 74 mult=6 hist={2: 1203, 3: 2511, 5: 504, 6: 28}
+j=10 n=187 pairs= 17391 old_max= 82 axis_out= 55 new_axis= 86 beam_inf= 82 mult=6 hist={2: 1456, 3: 3090, 5: 620, 6: 31}
+j=11 n=205 pairs= 20910 old_max= 90 axis_out= 59 new_axis= 94 beam_inf= 90 mult=6 hist={2: 1733, 3: 3729, 5: 748, 6: 34}
+j=12 n=223 pairs= 24753 old_max= 98 axis_out= 65 new_axis=102 beam_inf= 98 mult=6 hist={2: 2034, 3: 4428, 5: 888, 6: 37}
+PASS: pair uniqueness, all bounds, unchanged exterior nonmirror counts.

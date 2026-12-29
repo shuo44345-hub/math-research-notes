@@ -1,0 +1,5 @@
+n=1 orders=2 E(U)=1 no_universal=0 no_high_universal=1/2 upper=1/2 central_arm_event_orders=0
+n=2 orders=24 E(U)=3/2 no_universal=1/4 no_high_universal=1/3 upper=3/8 central_arm_event_orders=4
+n=3 orders=720 E(U)=11/6 no_universal=1/5 no_high_universal=31/120 upper=5/16 central_arm_event_orders=60
+n=4 orders=40320 E(U)=25/12 no_universal=51/280 no_high_universal=13/60 upper=35/128 central_arm_event_orders=3408
+PASS: all exact structural and probability identities checked on these endpoint orders.

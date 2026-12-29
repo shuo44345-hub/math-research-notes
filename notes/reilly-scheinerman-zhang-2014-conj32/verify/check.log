@@ -1,0 +1,10 @@
+n=2: endpoint orders=24 E=8 strongly connected diameters={1: 6} good-run buckets={} no-3={}
+n=3: endpoint orders=720 E=216 strongly connected diameters={1: 48, 2: 102} good-run buckets={} no-3={}
+n=4: endpoint orders=40320 E=11520 strongly connected diameters={1: 720, 2: 6216, 3: 960} good-run buckets={(1, 1): 576} no-3={(1, 1): 288}
+Exact labelled-order regressions: 41064
+Exact conditioned endpoint-type words: 17576
+Positive series first three layers: 1/4
+Rational-series check through run total 60: 0.282797493831 tail upper 5.2909066017292616e-17
+Correct probability diameter 4: 0.282797493831
+Correct probability diameter 3: 0.717202506169
+PASS
