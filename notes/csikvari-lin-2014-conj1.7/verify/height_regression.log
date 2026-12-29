@@ -1,0 +1,3 @@
+Boundary-diameter sources: 80 complete orientations: 709984 half orientations: 8616 PASS
+Lift-regression sources: 162 complete orientations: 36792 cutoffs: 810 PASS
+Low configurations / one-lift multi-candidate / single-candidate / double-lift: 133310 38432 14542 7122

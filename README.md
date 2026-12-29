@@ -7,6 +7,8 @@ This repository collects AI-assisted mathematical research notes responding to e
 | Original question | Result | Verification |
 |---|---|---|
 | Arun P. Mani (2011), Conjecture 46, [EJC 18(1), P113](https://doi.org/10.37236/600) | [Incident-edge rank domination in two classes](notes/mani-2011-conj46/README.md): cactus after deleting the common vertex; cyclomatic number at most six. Not the full conjecture. | Mathematical proof for the cactus class; finite-core reduction and two independent exact programs checking 8,203 graphs and 25,857,728 colorings for the second class. |
+| Xin and Zhong (2020), Conjecture 1.4, [EJC 27(1), P1.3](https://doi.org/10.37236/8870) | [Rational q-Catalan parity-unimodality: fixed-parameter results](notes/xin-zhong-2020-conj1.4/README.md): eventual parity-unimodality at each fixed m; eventual ordinary unimodality in the stated noncoprime ranges; exact m=6 and m=8 for all n. Not the full conjecture. | Mathematical asymptotic proof; complete infinite residue/chamber coverage with exact Newton-basis certificates for m=6 and m=8. |
+| Csikvári and Lin (2014), Conjecture 1.7, [EJC 21(4), P4.9](https://doi.org/10.37236/4096) | [Two source-diameter ranges for tree homomorphisms](notes/csikvari-lin-2014-conj1.7/README.md): all source trees of diameter at most n−1 and the quantitative radius/leaf-count range. Not the full conjecture. | Mathematical proofs; two exact finite regression programs, not a computational dependency. |
 
 ## Provenance and checks
 

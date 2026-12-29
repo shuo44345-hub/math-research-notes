@@ -1,0 +1,2 @@
+PASS gcd=2 cumulative finite=4937520 chambers=1424640 strips=6173160 quadrants=2469600 differences=88900560
+PASS gcd=4 cumulative finite=7406700 chambers=2136120 strips=9259950 quadrants=3704400 differences=133352100

@@ -1,0 +1,7 @@
+m=6 exact residue/chamber certificate
+numerator degrees {2: 223, 3: 224}
+part coefficient recurrence cross-checks: 2002
+counts: {'chambers': 43200, 'rays': 808, 'quadrants': 10800, 'newton_coefficients': 111232}
+minimum Newton coefficient: 0
+small center coefficients: 530
+PASS: all gcd=2,3 n>=6; other residues known by prior theorems.
