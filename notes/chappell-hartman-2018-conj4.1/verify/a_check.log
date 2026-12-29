@@ -1,0 +1,3 @@
+stacked cases 96 shared new incidences 7131 child demands 12960 max degree 50 PASS
+bounded/local list cases 148 exact selections 4857 PASS
+All deterministic regressions passed.
