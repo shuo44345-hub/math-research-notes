@@ -1,0 +1,10 @@
+n=5 hub_degree=4 cores=2 colorings=192
+n=6 hub_degree=4 cores=40 colorings=16384
+n=6 hub_degree=5 cores=40 colorings=18944
+n=7 hub_degree=4 cores=443 colorings=434176
+n=7 hub_degree=5 cores=183 colorings=187392
+n=7 hub_degree=6 cores=42 colorings=43008
+n=8 hub_degree=4 cores=2285 colorings=4679680
+n=8 hub_degree=5 cores=337 colorings=690176
+n=9 hub_degree=4 cores=4831 colorings=19787776
+PASS cores=8203 two-colorings=25857728 independent DSU queries=147328 minimum_tail=0
