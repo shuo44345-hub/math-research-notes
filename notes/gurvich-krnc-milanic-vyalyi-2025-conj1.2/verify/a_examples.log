@@ -1,0 +1,8 @@
+F contains all five listed motifs; maximum degree 3
+10-vertex cactus: F-free and contains all five motifs; degree 4
+rooted paths, extensions, avoidable paths, witness: (32, 26, 21, (0, 1, 2))
+line-graph example: vertices 18 degree 6 F-free, claw-free, contains C5+K1 and P5
+rooted paths, extensions, avoidable paths, witness: (40, 0, 40, (0, 1, 2))
+50-vertex Hoffman--Singleton example: 7-regular, no triangle or square, 20 vertices anticomplete to red cycle; explicit P5
+rooted paths, extensions, avoidable paths, witness: (2100, 63000, 2100, (0, 1, 2))
+PASS: explicit examples only; theorem is proved analytically.
