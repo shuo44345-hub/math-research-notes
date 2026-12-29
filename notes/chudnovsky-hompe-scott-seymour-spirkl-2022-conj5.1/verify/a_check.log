@@ -1,0 +1,20 @@
+x = 70439/200000 z = 129561/200000 Delta = 47232385481/16000000000000000
+q bound PASS
+sqrt bound PASS
+t bound PASS
+mean slack PASS
+B1 omitted PASS
+mean B1 column PASS
+r2 upper PASS
+error difference PASS
+good B1 column PASS
+mean A1 row PASS
+bad A1 mass PASS
+good A1 row PASS
+B2 nonempty PASS
+bad A0 mass PASS
+good A0 row PASS
+first forbidden reach PASS
+second forbidden reach PASS
+mixed upper PASS
+18 exact numerical checks and 320 rational square-completion substitutions PASS
