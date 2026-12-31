@@ -1,0 +1,21 @@
+Four-block integer triples: 198485 ; necessary-support cases: 198380
+Deficient lower-bound certificate: (2, 1, 2, 1, 2, 1) s 9 L 87 target 90
+Deficient lower-bound certificate: (4, 0, 2, 2, 2, 2) s 12 L 150 target 156
+Four-block geometry regressions: 704 3
+Three-block arithmetic triples: 37820 ; Ryser isomorphism/shadow PASS
+Fixed-minimum endpoint checks: 582
+Almost-universal degree arithmetic: 540941
+Eventual-proof exact arithmetic regressions: 7293
+Affine planes (q,m,n,m(m-1)-S,shadow):
+2 5 7 -10 20
+3 10 13 -15 72
+4 17 21 4 192
+5 26 31 80 425
+7 50 57 595 1470
+8 65 73 1160 2432
+9 82 91 2034 3807
+11 122 133 5093 8228
+13 170 183 10660 15717
+16 257 273 26128 35328
+25 626 651 170650 204375
+PASS (bounded integer certificate plus finite regressions)
