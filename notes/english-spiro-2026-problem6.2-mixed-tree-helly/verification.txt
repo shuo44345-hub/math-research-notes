@@ -1,0 +1,5 @@
+Subdivided-star parameters (1..4 each): 16; assignments 242; deletion witnesses 322
+Exhaustive short-tree systems: 8330; seeded larger-tree systems: 1008
+Actual-cover budget checks: 84042; extracted obstruction certificates: 27028
+Improved Pascal bounds and boundaries checked: 441
+PASS (finite regression; no unproved general equality asserted)
