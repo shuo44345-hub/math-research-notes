@@ -1,0 +1,7 @@
+Rooted degree comparison: 125880 walks, 312 word comparisons, 125880 auxiliary mappings
+Equitable graph-map projection: 7776 source walks
+Single-exception actual walks: 91094
+Binomial upper-tail comparisons: 5490
+Witness trajectory checks: 69 ; exact eventual constants PASS
+Conditional branch-template comparisons: 2400 ; mixed categorical marginals: 72
+All regression checks PASS.
