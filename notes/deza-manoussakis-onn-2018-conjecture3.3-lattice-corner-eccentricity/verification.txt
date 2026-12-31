@@ -1,0 +1,22 @@
+PASS: finite exact supporting-facet graphs and explicit product graphs
+corner blocks: 3121
+corner growth edges: 2773
+corner pairs: 2984
+explicit high-dimensional parallelotopes: 2
+explicit product near pairs: 72
+graphs: 308
+integer bound checks: 995973
+large corner blocks: 2
+largest corner block: 9
+lex support >=4: 86
+lex tests: 9340
+near gamma 0: 1480
+near gamma 1: 957
+near growth edges: 2377
+near one-hot steps: 66
+near pairs: 2361
+near peeled coordinates: 3090
+objective edges: 18272
+positive gamma: 87
+small-block replacements: 1191
+PASS: objective paths, growing supports, true faces, lex maxima, integer bounds
