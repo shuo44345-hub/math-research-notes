@@ -1,0 +1,13 @@
+PASS: exact rational tangent certificate F(.171)> .0072 and |F'|< .001
+PASS: discrete polynomials, exact endpoint norm and odd-degree tail
+PASS: finite arithmetic, neighborhood counts, 2-core contraction and card subtraction
+41/50 large integer samples: 49
+7/8 exact finite inequalities: 3813
+component support and deficit checks: 249
+contracted deck checks: 64
+core graph checks: 44
+core subtraction levels: 186
+negative tail checks: 1200
+neighborhood moment checks: 421
+orthogonal polynomial pairs: 493
+orthogonality checks: 5006
