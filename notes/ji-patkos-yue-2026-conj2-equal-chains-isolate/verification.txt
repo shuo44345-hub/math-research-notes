@@ -1,0 +1,8 @@
+Parameter instances (m=1..8, k=2..8, |R|=2,3): 112
+Explicit mixed-set witnesses: 254000
+Strict consecutive-chain checks: 9264912
+Cross-chain incomparability checks: 218438272
+Isolated-point incomparability checks: 10795008
+Distinct-tag checks: 2352
+Boolean rank-sequence checks: 336
+PASS
