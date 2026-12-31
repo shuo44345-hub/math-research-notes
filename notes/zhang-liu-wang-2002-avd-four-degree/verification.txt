@@ -1,0 +1,8 @@
+Grouped Hall admissible inputs: 1845 Hall failures: 232 actual extensions: 1613 matched degree-four vertices: 1525
+Two-vertex group inputs: 102 residual isolated edges: 18 high-degree induced degree >=2: 215 verified edges: 11411
+Balanced palette graphs: 156 with matching deletions: 78 cubic line graphs: 15 verified edges: 8248
+Hamilton/two-factor constructions: 245 nonzero group sums: 145 single short odd cycle: 80 even-cycle pins: 39
+Marked edges: 394 excluded candidates: 418 peak conflict degree: 8 verified edges: 16970
+Two-plus-two gluing instances: 121 conditioned permutations checked: 34848 max bad permutations: 160
+Distinct-sum Klein pair identities: 24 transversal arithmetic checks: 10000
+All finite construction checks passed; the general statements are proved in the text.
