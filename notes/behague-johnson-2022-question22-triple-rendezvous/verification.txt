@@ -1,0 +1,7 @@
+Exhaustive labelled automata (one/two letters n=3,4; one letter n=5): 36399
+Seeded automata n=5..10: 4200
+Published clock regressions n=8..20,24,28,32,40,48,56,64: 20
+Admissible (synchronizable triple exists): 35494 ; excluded (no such triple): 5125
+Nontrivial branches m>p: 2321 ; full short-word audits: 2314
+Reachable fiber vectors checked: 11675 ; late pair witnesses: 556
+PASS (finite regression; theorem proved independently of computation)
