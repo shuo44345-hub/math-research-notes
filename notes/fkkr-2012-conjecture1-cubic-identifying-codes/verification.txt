@@ -1,0 +1,12 @@
+Named graphs: 6
+Exhaustive compressed-graph expansions: 7138
+Seeded compressed-graph expansions: 720
+Accepted instances: 7864 ; mixed: 7126
+Actual identifying signatures checked: 188036
+Resource groups: 18699 ; matching parallel-edge normalizations: 371
+Isolated vertices with a shared resource: 113 ; ordinary K2 components: 2452
+Density-condition instances: 7725
+Ordinary pseudoforests: 7721 ; with ordinary cubic interior: 173
+Independent ordinary parts: 3198 ; all-triangle old exact class: 723
+Edge restoration steps: 37146 ; witness repairs: 17477
+PASS (finite regressions only; the mathematical proof is all-input)
