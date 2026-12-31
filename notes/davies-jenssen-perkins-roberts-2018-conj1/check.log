@@ -1,0 +1,11 @@
+Exact Potts energy regression (not a proof)
+coefficient identities n=2 graphs=2 edge-subsets=3 PASS
+coefficient identities n=3 graphs=8 edge-subsets=27 PASS
+coefficient identities n=4 graphs=64 edge-subsets=729 PASS
+coefficient identities n=5 graphs=1024 edge-subsets=59049 PASS
+defects n=3 regular=1 views=3 triangle-saturation=3 C4-saturation=0 PASS
+defects n=4 regular=4 views=16 triangle-saturation=4 C4-saturation=12 PASS
+defects n=5 regular=13 views=65 triangle-saturation=5 C4-saturation=0 PASS
+defects n=6 regular=156 views=936 triangle-saturation=66 C4-saturation=60 PASS
+threshold arithmetic degrees=199 PASS
+energy comparisons graph examples=5 exact rational cases=35 PASS
