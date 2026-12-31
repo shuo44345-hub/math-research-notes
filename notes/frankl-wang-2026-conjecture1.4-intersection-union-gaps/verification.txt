@@ -1,0 +1,15 @@
+d=5: vertices=62, edges=1546, maximal_cliques=105, distinct_weight_polynomials=74, distinct_Newton=74, Pareto=3, Newton_identity_checks=296
+  A (44, 14, 2, 14, 2, 2)
+  B (50, 10, 0, 22, 2, 4)
+  M (40, 10, 1, 17, 2, 3)
+  Exact coefficient domination PASS
+d=6: vertices=150, edges=8344, maximal_cliques=1648, distinct_weight_polynomials=780, distinct_Newton=780, Pareto=2, Newton_identity_checks=3120
+  A (93, 37, 9, 1, 37, 9, 1, 9, 1, 1)
+  B (110, 35, 5, 0, 64, 13, 1, 21, 2, 3)
+  Exact coefficient domination PASS
+d=7: vertices=300, edges=35334, maximal_cliques=79620, distinct_weight_polynomials=12446, distinct_Newton=12446, Pareto=3, Newton_identity_checks=49784
+  A (186, 74, 18, 2, 74, 18, 2, 18, 2, 2)
+  B (220, 70, 10, 0, 128, 26, 2, 42, 4, 6)
+  M (180, 61, 12, 1, 98, 21, 2, 30, 3, 4)
+  Exact coefficient domination PASS
+All fixed-gap certificates PASS.
