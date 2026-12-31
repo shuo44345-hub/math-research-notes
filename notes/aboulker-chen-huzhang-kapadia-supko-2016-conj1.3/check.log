@@ -1,0 +1,9 @@
+rainbow235: n=3,4,5 valid labeled metrics: 24,482,23352
+doubling124: n=3,4,5 valid labeled metrics: 18,188,3292
+rainbow257_to123: n=3,4,5 valid labeled metrics: 21,337,11985
+single_double245: n=3,4,5 valid labeled metrics: 24,482,23352
+single_double2510: n=3,4,5 valid labeled metrics: 15,127,1895
+single_double234: n=3,4,5 valid labeled metrics: 27,729,59049
+no_equality237: n=3,4,5 valid labeled metrics: 15,121,1665
+unequal/singleton block constructions checked: 102
+PASS (finite checks of proof steps only)
