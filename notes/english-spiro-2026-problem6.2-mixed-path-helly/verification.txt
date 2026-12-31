@@ -1,0 +1,7 @@
+Exhaustive short paths P_1 through P_5: 33866 interval families
+Actual-cover vs greedy budget checks (0..3 per type): 541856
+Obstruction subfamilies checked by actual covers: 142218
+Grid constructions (1..12 per budget): 144 parameter pairs, 8100 states
+Explicit single-deletion piercing witnesses checked: 8100
+Pure-budget sharp examples (0..10): 21
+PASS (finite regression only; the full theorem is proved in README.md)
