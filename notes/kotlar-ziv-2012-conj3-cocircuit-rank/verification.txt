@@ -1,0 +1,8 @@
+Binary vector-matroid instances: 207
+Nested-flat rank inequalities (including copies): 43982
+Fundamental-support Hall subset checks: 7371
+Parallel-copy parameter checks: 207
+Spanning-restriction parameter checks: 207
+Exact near-size arithmetic checks: 392794
+Strict geometric contradiction arithmetic: n=1,...,100000
+PASS
