@@ -1,0 +1,6 @@
+Distance polynomial and weights: 18 exact checks
+BFS legal sweeps and averaged delivery: 76 boards, 2440 targets
+Intermediate-target product executions: 278 ; successful demands: 274
+Multi-pebbling recurrence: 693 ; split-bound identities: 7500
+Exponential constants: exact fifth-power inequalities and 501 integer exponents PASS
+All regression checks PASS.
