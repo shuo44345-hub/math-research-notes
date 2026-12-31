@@ -1,0 +1,9 @@
+Exhaustive labelled graphs on 0..5 vertices: 1100
+Independent-set cuts: 13225 ; empty: 1589
+Center samples: 124972 ; admitted pairs: 8547
+Local dependency rows: 38762
+Exact variable monotonicity checks: 27624 ; joint lopsided conditional checks: 858
+Seeded actual list-color instances: 636 ; assigned edges: 8308 ; resamplings: 24
+LLL probability inequalities: 252 ; list-miss inequalities: 4408
+Array color-class checks: 530 ; row/column palette assignments: 288
+PASS (finite regression; mathematical proofs independent of computation)
