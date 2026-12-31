@@ -1,0 +1,14 @@
+Core profiles: 512 masks; 123 pass necessary conditions.
+  e0=10, c=1, row degrees=(1, 1, 4, 4): 3
+  e0=11, c=1, row degrees=(1, 2, 4, 4): 18
+  e0=12, c=1, row degrees=(1, 3, 4, 4): 18
+  e0=12, c=1, row degrees=(2, 2, 4, 4): 18
+  e0=12, c=2, row degrees=(2, 2, 4, 4): 9
+  e0=13, c=1, row degrees=(1, 4, 4, 4): 3
+  e0=13, c=1, row degrees=(2, 3, 4, 4): 18
+  e0=13, c=2, row degrees=(2, 3, 4, 4): 36
+Low-degree slack: 25 budget tuples; threshold and capacity arithmetic pass.
+Witness equivalence: 32674 free 3x5 matrices; 491040 missing-edge tests including transposes; 1860 create a biclique.
+Known upper construction: n=5..64, 60 graphs; 79420 missing edges checked.
+Four-subsets of a five-set: all 25 ordered intersections >=3.
+PASS: all finite regressions. The asymptotic lower bound is proved symbolically.
