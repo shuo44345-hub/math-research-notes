@@ -1,0 +1,7 @@
+Digraphs: 1060 ; transition assignments: 73336 ; all-simple: 2497
+Exact local-pair frequencies: 8768 ; simple cycles: 3472
+Rooted walk-group checks: 4825 ; exact event probabilities: 3573
+Unique short-tail parameter checks / path counts: 88 23984
+Bipartite parameter cases / extensions / Hamilton replays / paths: 168 76 8 36
+Rational constant checks: 31488 ; uniform underlying LLL bound: 625/1152
+PASS (finite regressions; uniform theorems proved in the note)
