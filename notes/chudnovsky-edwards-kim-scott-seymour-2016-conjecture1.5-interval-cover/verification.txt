@@ -1,0 +1,3 @@
+General regression: 459 packings, 5593 ideal checks, 514 path-precolored arcs, 1205 outside stars
+Explicit family and tree lifts: 16 packings, 14560 ideal checks, 128 path-precolored arcs, 144 outside stars
+PASS: exact regression checks; all-parameter theorem is by proof.
