@@ -1,0 +1,5 @@
+elongated: exact finite minima and <=4-direction witnesses: 6
+square margins: exact finite minima equal formula: 4
+elongated larger explicit families: 5
+four-tip larger families: 5 ; exact cap-force steps: 148
+PASS: all finite geometric regressions (not unbounded proofs)
