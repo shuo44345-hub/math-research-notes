@@ -1,0 +1,16 @@
+cycle representatives: 0 1 3 7 9 27 33
+raw bad seeds (C<=9): 3984 940 1194 1728 1708 2828 3267 total 15649
+canonical seeds: 101
+initial missing first-coordinate line: 57
+initial plane-propagation failures: 43
+remaining seed: 0 0 33 64 90 cost 5
+remaining upper cells: 100 mandatory cells: 25
+coordinate plane permutations per plane: 120 planes: 15
+full diagonals: 14400
+recursive calls: 20129
+propagation failures: 8528
+memo repeats: 1537
+distinct propagated masks: 10064
+mandatory diagonal contradictions: 0
+unresolved diagonal-free masks: 0
+PASS: all normalized counterexample supports excluded (exact integer certificate)
