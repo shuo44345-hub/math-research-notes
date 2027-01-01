@@ -1,0 +1,10 @@
+CN benchmark: 47^184 < 48^183, hence bound 184
+Asymmetric threshold: (1-211/5000)^119 < 37/6250
+j=0: cap=3227/100000; positive square gap=2617/10000000000
+j=1: cap=347/4000; positive square gap=5553/10000000000
+j=2: cap=7893/50000; positive square gap=1689/2500000000
+j=3: cap=11499/50000; positive square gap=5961/2500000000
+Weighted sum of four rational caps: 12451/12500 < 1
+Quasi-order regression: 355 reflexive transitive relations; 56800 exact weight/direction tests
+Tournament regression: 300 fixed-seed trials, 2400 subset/reversal cases
+PASS: exact numerical certificate and finite structural regressions.
