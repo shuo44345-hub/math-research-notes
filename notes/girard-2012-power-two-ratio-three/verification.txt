@@ -1,0 +1,7 @@
+base: 13013 length-seven multisets with an order-three term; subset and DP agreement; 6 exact survivors; no exactly-one-order-three survivor
+base complementary-class zero sums: 6 verified
+remainder phase/class configurations: 52; corrections 46; only same-phase exceptional configurations 6
+integer induction-bound regression: 40544 compatible cases for m=4,...,512
+double-lift budgets: 12 <= 12; 22 <= 24
+explicit lower-bound zero-sum count and weights: m=2,4,8,16 verified
+PASS: finite regression only; the manuscript proves the full infinite family
