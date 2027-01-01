@@ -1,0 +1,5 @@
+representation inventories 32; degree/maximal-cover checks 6144
+containment probabilities 81; disjoint-matching union bounds 81
+capture graphs 745; rooted walk-length checks 19572; positive minimum-degree lengths 8282; repeated-vertex rainbow walks 22264
+exact exponent and threshold comparisons 312
+PASS: exact finite regressions; the asymptotic theorem is proved in README.md.
