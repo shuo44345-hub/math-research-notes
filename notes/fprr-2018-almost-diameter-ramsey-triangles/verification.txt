@@ -1,0 +1,8 @@
+Rational critical angle parameter samples: 229
+Exact compensating triangle deformations: 687
+Translated strict deficit identities: 687
+Multiplicative bin membership/endpoints: 39294
+Positive-definite simplex auxiliary arrays: 168
+Exact convex correction/recovery samples: 504
+Zero convex weights encountered: 17280
+All exact arithmetic regression checks passed.
