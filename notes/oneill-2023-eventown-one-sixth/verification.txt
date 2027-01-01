@@ -1,0 +1,6 @@
+case 1: 32 closed intervals; all bounds > 1/12
+minimum 2166177767/24000000000 at i=96; exact gap 55392589/8000000000
+case 2: 4656 closed rectangles; all bounds > 1/12
+minimum 96871376933/1152000000000 at (i,j)=(40,40); exact gap 871376933/1152000000000
+integer square-root enclosure denominator D=1000000000; grid L=192
+PASS: complete continuous scalar certificate, no set-family enumeration
