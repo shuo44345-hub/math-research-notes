@@ -1,0 +1,9 @@
+Exact elementary tail inequalities at t=100: 4 PASS
+Coefficient/valuation/paired-expression regressions: 2280 evaluations
+Known threshold root: F_{6,11}(12) = 0
+Exhaustive t range after proved effective cutoff: 11..99 (89 indices)
+Positive divisor evaluations (Horner and falling factorial): 716094
+Integer roots found: 0
+Minimum |120 F|: 763002240 at t=12, n=16
+SHA256 of 89 summary rows (t, count, minabs, argmin): 2fe72b2dad44984705f1abd583152120a63ce4c303a2147b6e5a9c1b515bba84
+PASS: exact finite certificate; unbounded t >= 100 is proved symbolically.
