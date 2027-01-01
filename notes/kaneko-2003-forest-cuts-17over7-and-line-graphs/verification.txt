@@ -1,0 +1,8 @@
+Exact threshold/degree arithmetic: 6127
+Contact-majority assignments: 1029
+Forest vertex splitting checks: 1723
+Small connected labeled roots: 18935
+Generated connected roots: 1897
+Near-sharp nonplanar family roots: 54
+Constructive branches: bridge=4437, cycle=176, exception-attached=12, exception-normal-last=442, exception-unattached=16, leaf-core2=5588, leaf-core3/normal=1801, leaf-core3/proper-closure=766, long-cycle=1, normal=3624, proper-closure=4023
+PASS: arithmetic and auxiliary constructions (not a general proof by enumeration).
