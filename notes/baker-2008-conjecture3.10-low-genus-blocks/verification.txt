@@ -1,0 +1,4 @@
+Genus-two double quotas: 165 ordered point pairs in four exact theta models PASS.
+Rooted block trees: 34 complete examples, total genus 0--22; 193 subtree divisors, 1997 rank-one targets, 121 odd-root quotas PASS.
+Integer equivalence checks: 5273 target tests, 7658 legal set firings.
+Finite exact regression checks PASS (the all-dimensional proof is independent).
