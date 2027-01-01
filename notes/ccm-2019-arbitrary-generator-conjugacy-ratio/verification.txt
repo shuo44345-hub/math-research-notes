@@ -1,0 +1,7 @@
+Exact finite regression checks (not proofs of asymptotic statements).
+Stars-and-bars parameter pairs: 40
+Integer paths: small-range 35880 large-range 25992 bounded subsegments 120870
+Bases (2,) length <= 4 words 1555 rotations 7465 equal-rotation pairs 4430 graph reconstructions 1474 distinct graph/count codes 1276
+Bases (3,) length <= 4 words 1555 rotations 7465 equal-rotation pairs 4406 graph reconstructions 1474 distinct graph/count codes 1276
+Bases (2, 3) length <= 3 words 585 rotations 2257 equal-rotation pairs 1292 graph reconstructions 576 distinct graph/count codes 468
+PASS
