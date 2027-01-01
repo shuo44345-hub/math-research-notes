@@ -1,0 +1,6 @@
+tridiagonal arbitrary minors, exact symbolic factorization: 1844
+bilateral exponential/CT symbol coefficient checks: 70400
+finite Laguerre coefficient identities: 3712
+monomial coefficient tests by minor order: 3=10425, 4=1275, 5=1290, 6=1245
+strictly positive sampled coefficients: 9625; independent EGF determinant replays: 220
+PASS (finite regression only; proof covers all stated parameters)
