@@ -1,0 +1,9 @@
+small induced-square-free weighted checks: 907
+local square/hub checks (admissible,bad,hub): 250 42 42
+selector model no-direct actual triple/quartet counts out of 256: 13 1
+selector model direct actual triple/quartet counts out of 256: 21 2
+excess bound and quantitative constant: 47/192 1199/3456
+truncated-algebra reduced words: 1456
+finite examples (order,squares): (1339, 2) (1341, 6)
+all 16 center assignments for each finite example checked
+PASS: exact finite illustrations; general claims are deductive.
