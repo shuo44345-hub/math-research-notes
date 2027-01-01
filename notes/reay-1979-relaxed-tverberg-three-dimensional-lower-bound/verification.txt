@@ -1,0 +1,7 @@
+PASS: positive-basis rank and kernel
+PASS: compatible triangle-type families checked = 558
+PASS: low-cardinality capped support profiles checked = 680
+PASS: ordered pure-pair disjointness at rational perturbation = 3966
+PASS: of these, originally crossing pairs = 1983
+PASS: seeded old-disjoint examples preserved = 243
+PASS: rounding and old-bound comparison checks = 9999
