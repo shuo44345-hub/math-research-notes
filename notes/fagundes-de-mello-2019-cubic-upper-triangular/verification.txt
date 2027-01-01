@@ -1,0 +1,5 @@
+Formal cubic coefficient vectors over F2,F3,F5: 16418
+Nonzero proper coefficient vectors, normalized exactly: 35 35
+Mixed-bracket constructive checks (n=1..8): 3500
+Ordinary shift-commutator checks: 300
+All finite checks passed; the symbolic proof applies to every field.
