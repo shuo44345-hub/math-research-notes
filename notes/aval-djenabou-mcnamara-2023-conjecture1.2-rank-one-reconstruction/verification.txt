@@ -1,0 +1,7 @@
+Larger pendant example: 24 vertices; exact checks passed.
+Larger single example: 21 vertices; exact checks passed.
+Larger double example: 69 vertices; exact checks passed.
+Unlabelled trees of orders 2..10: 200; both orientations 400.
+Independent brute pointed maps: 43; four-minima tests 101, distinct codes 97.
+Distinct-pendant identities: 46; single-delete 21; double-delete 85.
+PASS (finite exact regression checks only).
