@@ -1,0 +1,8 @@
+binomial digit checks: 8258
+size and moment congruence checks: 195685
+divisor and sharp gap checks: 846
+line fibres: 2520; nonzero scaling checks: 2384
+projected cyclotomic polynomial checks: 136
+rectangular moments: 641; split evaluations: 21086
+complete homogeneous interpolation checks: 50
+PASS (exact finite identity checks; no decomposition classification)
