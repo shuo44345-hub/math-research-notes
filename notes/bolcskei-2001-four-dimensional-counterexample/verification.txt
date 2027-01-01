@@ -1,0 +1,9 @@
+Code: 9 words, 6 pair-coordinate bijections, 36 distances, 81 radius-one/all-different checks
+Period 6: 1296 cells, 144 unit cubes, 72 double cubes, exact coverage
+Candidate counts: 144 cells with zero, 1152 cells with two (one selected)
+Full same-size facet exclusions: 1728
+Involution: 2592 membership checks, swaps unit parities, preserves doubles
+Translation quotient: 72 periods; tile orbits 72, 72, 72
+Comparison: 17 residue checks, 16 full-facet exclusions, 80 nonzero small-contact differences
+Both new size classes contain intersecting distinct tiles
+All exact regression checks passed.
