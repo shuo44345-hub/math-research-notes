@@ -1,0 +1,7 @@
+Small digraphs/orientations: 795 ; no-zero-excess: 247
+Directed cycles: 95 ; distinguished events: 303
+Local fixed-pair checks: 702 ; complete matching assignments: 984 ; simple-path assignments: 538
+Rooted length cycle-weight checks: 255
+Exact geometric-tail identity checks: 48
+Degree-five exact bound: g >= 70; coarse tail = 333709312/70556640625 < 1/202
+PASS: finite exact regressions only; the general proofs are in README.md.
