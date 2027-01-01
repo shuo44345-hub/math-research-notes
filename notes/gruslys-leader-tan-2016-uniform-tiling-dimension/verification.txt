@@ -1,0 +1,19 @@
+Corner regressions: 14 single-corner complements; 14 hole extensions
+Action C3 adjacent overlap: K=2, d=6, cells=2178, tiles=1089; exact partition
+Action S3 stabilizers: K=2, d=9, cells=1527, tiles=1527; exact partition
+Action C4 disjoint: K=2, d=7, cells=64000, tiles=32000; exact partition
+Action C4 m=1: K=3, d=2, cells=60, tiles=20; exact partition
+Action C3 m=1: K=2, d=2, cells=24, tiles=12; exact partition
+K=1 orbit base case: exact disjoint partition
+Incidence N=11, s=3: 9/84 types occur; all 9 star preimages exact
+Incidence N=19, s=4: 15/1820 types occur; all 16 star preimages exact
+Incidence N=23, s=5: 21/53130 types occur; all 25 star preimages exact
+Modular cover recurrence: 4800 exact finite-window equations
+Bound parameters s=1: c=1, N=1, M=1, D=2
+Bound parameters s=2: c=4, N=6, M=24, D=2400
+Bound parameters s=3: c=9, N=84, M=362880, D=1185140315520
+Bound parameters s=4: c=16, N=1820, M=20922789888000, D=7004210187158655605342208000
+Bound parameters s=5: c=25, N=53130, M=15511210043330985984000000, D=6014940925208301202183391046420362289674649600000000
+Bound parameters s=6: c=36, N=1947792, M=371993326789901217467999448150835200000000, D=4981645266343856597472651357300548206924338128004835485668685320105573430067200000000
+Uniform bound recurrence checks: exact integers
+PASS: finite action, hole tiling, incidence and modular-cover regressions.
