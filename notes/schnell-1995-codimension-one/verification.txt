@@ -1,0 +1,4 @@
+rational bases=60; parity/dual coordinate tests=8460
+signed parallelotope sample tests=1032
+skew example volume=72; dual normal squared lengths=[Fraction(5, 16), Fraction(1, 4), Fraction(1, 9)]
+PASS: exact finite lattice/parity and illustration checks only
