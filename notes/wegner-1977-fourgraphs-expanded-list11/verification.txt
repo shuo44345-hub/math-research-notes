@@ -1,0 +1,10 @@
+occurrence-position cases: 129 matching-equality cases: 20
+low-degree and cycle-correction patterns: 586 cycle cases: 73
+small degree-two-intermediary examples: 5 vertices: 24
+six-cycle supergraphs: cycle 1 degree-sum pair 510 complete 1
+explicit list-extension regression cases: 6132
+forced alternating chords for an opposite pair: 4
+cube-grid duals: 12 vertices tested: 3900
+triangle equality configurations checked: 88
+cube-grid primal meshes: 12 vertices tested: 3924
+All auxiliary assertions passed.
