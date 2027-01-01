@@ -1,0 +1,6 @@
+Six-permutation cases (dimensions 2 and 3): 13920
+Four-letter inversion multiset: [0, 1, 2, 2, 3, 4]
+Signed coordinate word checks: 6880
+Affine-line identity cases: 16608
+Parity and rank arithmetic (m=2..30): 29
+All finite algebra checks passed; symbolic proof is separate.
