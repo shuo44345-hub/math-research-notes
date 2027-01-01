@@ -1,0 +1,31 @@
+small row/exponent triples: 423360
+completions with prescribed column sums: 562252
+completions with an admissible ratio solution: 181228
+all five degree equations satisfied: 3494
+strict repeated-factor test: 1120
+derivative parity test: 18
+singleton no-return test: 18
+unequal divisor-sum rows test: 14
+equal-degree square reciprocal test: 14
+Exact survivor families (primitive degree ratio, count):
+  (3, 3, 4, 5, 8): 2
+  (3, 3, 4, 8, 8): 4
+  (3, 3, 5, 7, 7): 8
+All survivor exponent tuples equal (4, 4, 4, 2, 2).
+Full labeled matrices (degree ratio; exponents; rows):
+  (3, 3, 4, 5, 8); (4, 4, 4, 2, 2); 00101/10110/10011/11100/13100
+  (3, 3, 4, 5, 8); (4, 4, 4, 2, 2); 01110/00101/01011/11100/31100
+  (3, 3, 4, 8, 8); (4, 4, 4, 2, 2); 00101/00110/00011/13100/31100
+  (3, 3, 4, 8, 8); (4, 4, 4, 2, 2); 00101/00110/00011/31100/13100
+  (3, 3, 4, 8, 8); (4, 4, 4, 2, 2); 00110/00101/00011/13100/31100
+  (3, 3, 4, 8, 8); (4, 4, 4, 2, 2); 00110/00101/00011/31100/13100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00101/00110/11011/03100/30100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00101/00110/11011/12100/21100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00101/00110/11011/21100/12100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00101/00110/11011/30100/03100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00110/00101/11011/03100/30100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00110/00101/11011/12100/21100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00110/00101/11011/21100/12100
+  (3, 3, 5, 7, 7); (4, 4, 4, 2, 2); 00110/00101/11011/30100/03100
+Exact set equality with the fourteen printed matrices: PASS
+No absolute polynomial-degree cutoff or floating-point arithmetic.
