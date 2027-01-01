@@ -1,0 +1,5 @@
+M(2,2): determinant 8; principal minors -3,-3,-24.
+Matrix arithmetic: 2401 exact parameter pairs passed.
+Unit-area candidates in 2*Delta with V(Delta,P)=2: 7.
+Ordered candidate pairs: 49; max V(P,Q)=3; 5 absent.
+PASS (finite regressions only).
