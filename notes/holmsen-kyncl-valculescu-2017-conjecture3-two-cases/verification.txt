@@ -1,0 +1,6 @@
+balanced line endpoint triples: 442; rational rounding checks: 11934
+power-of-two numerical states: 150; admissible bisection transitions: 348
+quota size cases: 3393 old merge cases, 551 constructive residuals
+exact integer-coordinate bisections: 17
+exact ordered alpha-cut realizations: 17
+PASS: finite regressions only; the proofs are in paper.md
