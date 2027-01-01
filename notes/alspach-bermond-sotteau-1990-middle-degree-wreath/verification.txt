@@ -1,0 +1,6 @@
+Latin/twined cases m=4..24, all middle c: 231; pairs: 4004
+Even inner order, odd middle c cases: 55
+Even n in (2,4,6,10): 924 tuple factorizations; tuples: 16016
+Explicit inner H examples (m,c)=(4,2),(6,3),(8,5),(10,7): 16 products
+All Hamilton cycles verified: 180; arcs partitioned: 7744
+PASS: finite construction and arc-partition regressions; universal proof is mathematical.
