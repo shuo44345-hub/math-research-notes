@@ -1,0 +1,7 @@
+Quadratic evaluations and star padding:
+  141 constructions; 247708 pairs; 8548 total bicliques checked
+Reserved constant family:
+  93 constructions; 85927 pairs; 5349 total bicliques checked
+  301 equality-plane counts checked
+Field sizing: 29000 cases checked
+PASS (finite regression checks; analytic proofs in README.md)
