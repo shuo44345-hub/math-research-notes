@@ -1,0 +1,3 @@
+Universal cleared Pieri identity and 13-orbit table: PASS (22 gap monomials, 74 total terms, min positive coefficient 2)
+Two known scalar products (Mickler normalization; Stanley/Hanlon): PASS
+Finite exact Pieri regression: 219 diagrams, 1095 parameter checks PASS
