@@ -1,0 +1,5 @@
+all semigroups and normalized ideals, genus 0..8: f = [1, 2, 7, 23, 68, 200, 615, 1764, 5060]
+ideal-to-closed-set bijection finite pairs: 7740 ; direct exhaustive closed-set checks through genus 6: 916
+explicit H,K subclass counts, genus 0..8: [1, 2, 6, 16, 44, 120, 328, 896, 2448]
+binomial sum, GF recurrence, quadratic-root formula: genus 0..150
+PASS: exact finite regressions; asymptotic proof is analytic.
