@@ -1,0 +1,7 @@
+n=3: matrices=55, exact switches=108, strict four-cycle tests=36, nonincrease six-cycle tests=72
+n=4: matrices=2008, exact switches=14400, strict four-cycle tests=2304, nonincrease six-cycle tests=4032
+cyclic red-pattern identity: lengths 2,4,...,16 PASS
+stub enumeration n=2, marked=False, means=12/5,18/5
+stub enumeration n=2, marked=True, means=8/3,10/3
+stub enumeration n=3, marked=True, means=13/5,18/5,64/15
+PASS exact finite regressions; no asymptotic or conjecture-level computation claimed.
