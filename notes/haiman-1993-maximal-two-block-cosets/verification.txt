@@ -1,0 +1,5 @@
+Maximal representatives: 84; exact Bruhat comparisons: 179764; chain steps: 50
+Normalized cut triples through n=16: 1332; Gaussian differences: 9594; full traces: 9594
+Direct Hecke induced modules through n=6, q=1,2,3: 42; exact trace comparisons: 519
+Unequal-cut singular examples n=11..40: 30; neighbor-cover witnesses: 1410
+PASS (finite exact regressions; the general theorem is proved in the note).
