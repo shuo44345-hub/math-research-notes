@@ -1,0 +1,5 @@
+Exact affine face reflections: 4
+Ordered edge rotations, trace -5/9 and both edge vertices fixed: 12
+Finite reduced padding checks: 125
+Free-product finite centralizer/edge checks: 1940
+Finite illustrations PASS; the dense-ray proof is analytic.
