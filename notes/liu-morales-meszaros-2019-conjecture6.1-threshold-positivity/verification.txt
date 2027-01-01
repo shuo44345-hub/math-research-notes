@@ -1,0 +1,5 @@
+core netflow formula: 36 exact ordered (a,b) cases
+complete split: direct vs retained-leaf hook grouping, positivity, tree-count 16
+nested three-core: direct flow vs core sum vs positive word divided difference 50
+two-core formula with pendants: 8
+finite exact regressions PASS; unbounded proofs are in the note
