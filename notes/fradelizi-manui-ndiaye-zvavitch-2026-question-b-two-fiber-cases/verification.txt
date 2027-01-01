@@ -1,0 +1,5 @@
+scalar signed-grid checks: 2500
+rational q-budget transfer checks: 4368 of which equality-budget triples: 156
+actual reflected zonotope dual-ray checks: 315 strict: 270 central: 9
+nonradial support exponent checks: 4
+PASS: finite exact regressions only; analytic proof required for the theorem.
