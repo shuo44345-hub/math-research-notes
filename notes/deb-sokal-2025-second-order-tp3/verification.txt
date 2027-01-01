@@ -1,0 +1,4 @@
+Exact multivariate local table identities: 16; nonnegative coefficients: PASS
+Cycle: recurrence entries 169; minors [169, 6084, 81796]; positive [79, 1794, 17446]; PASS
+Subset: recurrence entries 169; minors [169, 6084, 81796]; positive [79, 1794, 17446]; PASS
+Verification complete (bounded regressions, not the infinite proof).
