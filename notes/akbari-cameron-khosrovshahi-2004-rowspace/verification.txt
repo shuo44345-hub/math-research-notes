@@ -1,0 +1,7 @@
+Graph regressions: generated 1458 ; connected reduced 675 ; singular 234
+Binary subset/profile rank-equivalence checks: 68700 ; minimal zero-sum pieces: 10407
+Realized distance-three union relations: 77 ; exact lex-max basis checks: 73
+Minimal-neighborhood decompositions: 101 ; nonsingular bases: 100 ; matching-branch witnesses: 65
+Abstract subset orbit dimensions: 28 ; two-orbit cancellation checks: 28
+Short zero-sum multiset cases: 78 ; verified minimal pieces: 164
+PASS: finite exact regression checks only; the general proofs are in README.md.
