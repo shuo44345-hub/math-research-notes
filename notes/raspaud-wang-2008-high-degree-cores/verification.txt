@@ -1,0 +1,8 @@
+double-hub high-degree forests (m=4..40): 37
+cyclic high-core cylinders (odd L=5..31): 14
+connected mixed-core witnesses: 88
+additional seed illustrations: subdivided K4 and pure cyclic 2-core PASS
+local path/cycle label strings: 29523 29472
+dense odd-cycle three-hub partitions: 559
+two-label chain illustrations: 20
+PASS: exact finite regressions; general proofs and planarity analytic.
