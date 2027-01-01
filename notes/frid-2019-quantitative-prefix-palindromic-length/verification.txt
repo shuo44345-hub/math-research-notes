@@ -1,0 +1,7 @@
+integer signed-power tests=57682; modular carry tests=65040; negations=5694
+slender-loop value/residue identities: 20160
+ternary sample difference tests=968; fifth-power tests=211700
+palindrome tests=13124; adjacent long-center spacings=5776
+illustrative 729-prefix maxima: [(3, 7), (4, 7), (5, 7), (7, 7)]
+half-code phase and roundtrip tests=9744; full word roundtrips=47544
+PASS: finite proof-ingredient regressions only
