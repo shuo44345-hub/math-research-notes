@@ -1,0 +1,7 @@
+Exact finite regressions; these do not establish the theorem.
+Continuant/positive recurrence equality: 64 polynomials
+Production/output coefficientwise minors: 923 each
+Admissible nonzero minors (incl. singular D evaluation): 428
+Exact normalized/unscaled determinant identities: 5538
+Prior xi=q=1 product identities: 1846
+PASS
