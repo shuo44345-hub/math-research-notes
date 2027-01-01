@@ -1,0 +1,5 @@
+Cyclic p^2 lists / IDP / deficit<=2 / u=p-1,m>0 / u=p,m>0: 175491 542 533 3 33
+Other cyclic composite lists / IDP / deficit<=2: 121 62 55
+Rank-two lists / IDP / deficit<=2 / <=3 used kernels / >3: 6009 1070 782 950 120
+Explicit two-family box decompositions: 4768
+All exact finite regressions passed; the unbounded arguments are analytic.
