@@ -1,0 +1,10 @@
+Exact rational proof-constant checks: PASS
+Small alphabet/permutation order-polynomial checks: 1377
+Exact finite near-diagonal parameter pairs: 4031
+inverse descent exact integer signs: 172703
+reciprocal inverse descent exact integer signs: 172703
+first inverse peak exact integer signs: 172703
+second inverse peak exact integer signs: 172703
+inverse left peak exact integer signs: 174718
+Total exact finite strict signs: 865530
+All checks passed; the unbounded regions are proved analytically.
