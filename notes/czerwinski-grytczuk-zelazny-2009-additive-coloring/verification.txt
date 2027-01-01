@@ -1,0 +1,8 @@
+local templates: HH=119, HL=160; all low edges PASS
+returning chain, attached leaf and separate low path: PASS
+all 4x4 bipartite adjacency matrices: {'graphs': 65536, 'high_oriented': 92504, 'one_side_oriented': 101250}
+K4,4 mixed odd-length subdivision: both baseline orientations fail; new construction PASS
+deterministic subdivision graphs: {'HH_even': 6752, 'HH_odd': 6496, 'HH_return': 14, 'HL_even': 112, 'HL_odd': 84, 'graphs': 180, 'max_degree': 18, 'orientations': 360}
+deterministic general bipartite graphs: {'graphs': 400, 'high_oriented': 473, 'one_side_oriented': 202}
+their qualifying high-chain types: {'HH_even': 865, 'HH_odd': 42, 'HH_return': 3, 'HL_even': 91, 'HL_odd': 1027}
+PASS: only graphs satisfying the stated sufficient conditions were required to color; all tested ones passed
