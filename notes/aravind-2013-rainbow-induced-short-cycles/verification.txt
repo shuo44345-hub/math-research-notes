@@ -1,0 +1,6 @@
+exact colour-order enumeration: lengths 4..8, 46224 permutations; 2l favourable each
+minimum-gap chord: 143 triangle-free small path-with-chords graphs; induced intervals verified
+final forced-vertex paths: 384 primary-colour patterns; rainbow quartet for k=5..100
+labelled skeletons k=5..14: unique edges, cycles and both colourings; 755 port-deletion colourings verified
+hole count on these skeletons: <= 5/12 < 1
+PASS: exact finite regression only; see analytic proofs and high-girth existence input
