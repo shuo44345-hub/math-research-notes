@@ -1,0 +1,9 @@
+d=2 sign=+1: orbit-step identities=200; zero terminals=25/25; pairs no-carry=49, with-carry=32, nonzero boundary no-carry=32
+d=2 sign=-1: orbit-step identities=200; zero terminals=12/25; pairs no-carry=43, with-carry=38, nonzero boundary no-carry=22
+d=3 sign=+1: orbit-step identities=1500; zero terminals=125/125; pairs no-carry=329, with-carry=400, nonzero boundary no-carry=276
+d=3 sign=-1: orbit-step identities=1500; zero terminals=51/125; pairs no-carry=309, with-carry=420, nonzero boundary no-carry=212
+d=4 sign=+1: orbit-step identities=10000; zero terminals=625/625; pairs no-carry=2489, with-carry=4072, nonzero boundary no-carry=2294
+d=4 sign=-1: orbit-step identities=10000; zero terminals=226/625; pairs no-carry=2361, with-carry=4200, nonzero boundary no-carry=1792
+total orbit-step identities: 23400
+total six-step pair tests: 14742
+PASS: exact finite orbit/phase/carry regressions; not a tiling proof.
