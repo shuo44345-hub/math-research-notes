@@ -1,0 +1,8 @@
+partition counts: 1112 instances, 1066150 assignments
+mixed label count: 108/5184; inverse probability 48
+five-position four-label cover: 1024, 10 families
+LCM primewise maxima: k=1..100
+ordinary abelian recurrence: 140 pairs (n,d)
+quartic base example: |A|=72, |H|=18, |U|=6; cover and core verified
+prime-power base: 33 p-elements (including identity); ordinary union 129/225; index 15
+PASS: finite regression only; general bounds are mathematical.
