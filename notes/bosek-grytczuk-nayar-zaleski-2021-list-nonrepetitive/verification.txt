@@ -1,0 +1,10 @@
+Canonical states per length: 1,1,1,1,2,5,13,44,168,710,3317,16845
+Total states: 21108
+19 rounds; min weight: 46091556
+Maximum weight at state lengths 10 and 11: 132522308
+Exact minimum extension ratio: 64227940/24204547
+Exact maximum/minimum bound ratio: 33130577/11522889
+Growth plus conservative tail burden: 17641/6655 < 2653/1000
+Integer spacing checks: 25600
+Sequential reconstruction checks (overlapping/disjoint): 780 780
+All exact checks passed.
