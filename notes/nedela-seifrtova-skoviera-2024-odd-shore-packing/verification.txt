@@ -1,0 +1,9 @@
+Finite regression checks (not proofs of unbounded statements)
+Cut inequality/parity integer tuples: 4013
+Three base factors; cubic and 3-connected with no cyclic 3-cut: PASS
+Path instances: 17
+Exact cyclic cut shores: 90
+Edges with the lemma's hypothesis, verified by independent partition enumeration: 248
+Exposed-graph edge deletion subsets checked exhaustively: 25090
+Nontrivial internal-edge restorations checked: 16444
+PASS
