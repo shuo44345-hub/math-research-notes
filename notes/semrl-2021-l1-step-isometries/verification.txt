@@ -1,0 +1,6 @@
+Scalar nonlinear map: exact floor pairs 5329
+Two-dimensional L1 transport: exact floor pairs 6561
+Three-piece sign matrices: exact cases 8
+Hilbert unit rotations: exact cases 4
+Local Hilbert differences: exact rational enclosures 900
+All finite illustrative checks passed; not a proof by sampling.
