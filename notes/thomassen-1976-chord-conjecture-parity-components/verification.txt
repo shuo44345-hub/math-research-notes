@@ -1,0 +1,7 @@
+n=3: graphs=8 induced_cycles=1 induced_longest=1 case0=0 case1=0 case2=0
+n=4: graphs=64 induced_cycles=35 induced_longest=19 case0=0 case1=16 case2=0
+n=5: graphs=1024 induced_cycles=1532 induced_longest=377 case0=15 case1=1020 case2=120
+n=6: graphs=32768 induced_cycles=107324 induced_longest=8572 case0=6930 case1=76912 case2=12600
+small totals: graphs=33864 induced_cycles=108892 induced_longest=8969 case0=6945 case1=77948 case2=12720
+4-regular bipartite examples: orders 8,10,...,24; 72 planted induced 4-cycles checked
+PASS: finite regression only; general proof uses the cited parity theorem.
