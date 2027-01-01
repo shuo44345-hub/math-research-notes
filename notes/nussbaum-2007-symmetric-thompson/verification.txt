@@ -1,0 +1,4 @@
+Orthant normalized gauge and state domination: 729
+Orthant Lipschitz inequalities, boundary points included: 19683
+Exact moving-center/anchor illustrations: 31
+Finite illustrations PASS; the general theorem is analytic.
