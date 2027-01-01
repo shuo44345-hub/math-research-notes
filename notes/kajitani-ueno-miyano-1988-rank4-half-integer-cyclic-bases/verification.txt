@@ -1,0 +1,7 @@
+partial-matching cycles: 17150 rigid inconsistent: 20
+odd-cycle independent-set expansion checks: 834
+two-copy transversal word windows: 4352
+transversal example proper nonzero flats (n=10,14,18): [142, 420, 922]
+Fano-extension example proper nonzero flats (n=22,26,30): [1317, 2325, 3733]
+old BJM Example 15 orientations checked: 32 feasible: 0
+PASS: exact finite regressions only; the general claims use the proofs.
