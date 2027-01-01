@@ -1,0 +1,4 @@
+Seeded collision equivalence: 10530 finite labeled tests; 1298 without new collisions
+Translate-overlap counting: 700 deterministic samples, 140 exact finite-law expectations
+Exact constants: tilted-rate relation, height margin 3553/10000, exponent <783/2000<2/5; 20000 integer floor checks
+PASS: exact finite regressions only; all limiting assertions are by mathematical proof.
