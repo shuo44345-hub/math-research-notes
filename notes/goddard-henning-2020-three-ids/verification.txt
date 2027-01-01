@@ -1,0 +1,5 @@
+two-odd common-neighbor regressions: 10 frames, 45 deletions
+face-coned subdivisions: 5500 checked triangulations
+Eulerian fan surgeries: 272 checked choices
+triangle insertions: 168 checked; all 34 admissible Eulerian boundary labelings
+PASS: finite integer incidence and coloring regressions; general proofs are in README.md.
