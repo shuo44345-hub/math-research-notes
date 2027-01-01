@@ -1,0 +1,7 @@
+Gauss triangular convolution / direct odd product: 257 exact coefficients
+Integer checks: 14 ordinary ratios, 10 self-conjugate small cases, exact constant inequalities
+Exact band t=3..999, 8t<=n<12t: 1997988 comparisons
+Positive 1997987, zero 1, negative 0; exceptions [(5, 40, 0)]
+n=40: 46 self-conjugates; both cores 6, 10 only 10, 12 only 10, neither 20
+sc10(40)=sc12(40)=16 (already tabulated by Hanusa--Nath)
+PASS: exact finite portion and illustrative independent checks
