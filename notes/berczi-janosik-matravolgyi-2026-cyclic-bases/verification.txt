@@ -1,0 +1,5 @@
+laminar and dual-laminar: 88 hierarchies, 21340 persistent/nonpersistent comparisons, 706 elements with non-root infinite age
+rank-three pair lemma over F_2: 28 bases; ordered differing pairs with 0,1,2 common classes = [84, 420, 252]
+rank-three pair lemma over F_3: 234 bases; ordered differing pairs with 0,1,2 common classes = [22932, 25974, 5616]
+rank-three cyclic-list regressions: 2880; same classes 31, matching 1584, extra-edge 1265
+PASS: exact finite regressions; universal statements depend on the proofs in README.md.
