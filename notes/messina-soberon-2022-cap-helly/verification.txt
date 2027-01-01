@@ -1,0 +1,4 @@
+Exact rational cap/circular-interval families: 35 PASS
+Intended witness upper-constraint checks (exactly one excluded): 5341 PASS
+Strict mirror-slack witness checks: 5656 PASS
+Strip checks: 630; upper cap-active angle order checks: 5341 PASS
