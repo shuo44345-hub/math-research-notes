@@ -1,0 +1,12 @@
+two-rim phase instances: 1488; checked lifted bypass flows: 11264
+no-bypass instances: 0; checked layout prefixes: 0
+two explicit no-bypass layouts (one with nontrivial SCCs): 44 checked prefixes
+strong no-bypass digraphs on 2..4 vertices: 60; checked ear prefixes: 293
+exact rational Moore and monotonicity checks: girths 3..100
+g=10: exact Moore sufficient integer k <= 1
+g=16: exact Moore sufficient integer k <= 7
+g=24: exact Moore sufficient integer k <= 74
+g=40: exact Moore sufficient integer k <= 11087
+g=60: exact Moore sufficient integer k <= 7454241
+replacement regression: base 56, triangle 168, inflated 840, bad matching 56, disjoint odd-cycle vertices 504
+PASS: finite regressions; general claims use the written proofs.
