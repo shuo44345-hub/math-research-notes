@@ -1,0 +1,9 @@
+simplex-4: d=4, vertices=5, degree=4..4, (all,simple) K=1..d: [(10, 10), (10, 10), (5, 5), (1, 1)]
+cube-5: d=5, vertices=32, degree=5..5, (all,simple) K=1..d: [(80, 80), (80, 80), (40, 40), (10, 10), (1, 1)]
+cross-4: d=4, vertices=8, degree=6..6, (all,simple) K=1..d: [(24, 24), (32, 32), (16, 16), (1, 0)]
+pentagon: d=2, vertices=5, degree=2..2, (all,simple) K=1..d: [(5, 5), (1, 1)]
+square-pyramid: d=3, vertices=5, degree=3..4, (all,simple) K=1..d: [(8, 8), (5, 5), (1, 0)]
+octahedron x cube-3: d=6, vertices=48, degree=7..7, (all,simple) K=1..d: [(168, 168), (244, 244), (182, 174), (72, 60), (14, 8), (1, 0)]
+square-pyramid x pentagon: d=5, vertices=25, degree=5..6, (all,simple) K=1..d: [(65, 65), (70, 70), (38, 33), (10, 5), (1, 0)]
+finite arithmetic: 1275 balancing cases; 581 positive max-excess tests
+PASS: 7 explicit face lattices, 29 face dimensions
