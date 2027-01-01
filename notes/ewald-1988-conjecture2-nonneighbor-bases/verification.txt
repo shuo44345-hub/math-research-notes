@@ -1,0 +1,3 @@
+Tu Example 7.2: 462 maximal minors, 45 facets, 12 bad minors; two nonneighbors and both bases PASS.
+Suspensions: 8 examples, 664 base/lift maximal minors, 1936 matched kernel points; both types PASS.
+Exact finite illustrations PASS (not a substitute for the proofs).
