@@ -1,0 +1,8 @@
+Exact plane slice checks: positive 6990, zero-area 516
+Exact comparison: D5 < 25/16 < pi/2 (classical pi > 25/8)
+Permutation realizers: 906 (33 larger structured or seeded)
+Induced subposets: 68912
+Projection-chain checks: 16441
+Extremal set recurrence and coefficient checks: 275648
+Global hereditary / width checks: 906 / 1503
+All exact finite regression checks passed.
