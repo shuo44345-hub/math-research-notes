@@ -1,0 +1,18 @@
+regular-count formula and gap partitions, q=3..100: 98
+cyclic order  3:    1 subsets, small differences    1
+cyclic order  4:    5 subsets, small differences    5
+cyclic order  5:   16 subsets, small differences    6
+cyclic order  6:   42 subsets, small differences    9
+cyclic order  7:   99 subsets, small differences   29
+cyclic order  8:  219 subsets, small differences   47
+cyclic order  9:  466 subsets, small differences   49
+cyclic order 10:  968 subsets, small differences  188
+cyclic order 11: 1981 subsets, small differences  232
+cyclic order 12: 4017 subsets, small differences  332
+cyclic order 13: 8100 subsets, small differences 1093
+total subsets: 15914
+small/large difference-set regimes: 1991 13923
+subsets checked for equality characterization (n>=9): 1471
+regular subsets among the test cases: 29
+large-case arithmetic and strict monotonicity, n=9..2000: 1992
+PASS (finite exact regression only; theorem proved in the note)
