@@ -1,0 +1,9 @@
+Threshold: base m=23, 955 integer arithmetic checks for n=46..1000
+Cycle regression orders: (46, 47, 48)
+Four-subset classifications: 536130
+Triple classifications: 48691
+Special rotated targets: 141
+Simultaneous pair-transport source patterns: 9
+Far-pair exceptional-count comparisons: 63079
+Maximum observed local exceptional pairs: 10 (proof uses <=10)
+All exact auxiliary checks passed; no EPPA witness enumeration.
