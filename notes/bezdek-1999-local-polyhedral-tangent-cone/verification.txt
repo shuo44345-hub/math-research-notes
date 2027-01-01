@@ -1,0 +1,6 @@
+3 rays, normal (-3, -2, 7), 3 distinct squares: 232/49, 477/49, 13
+4 rays, normal (-3, -2, 6), 6 distinct squares: 5/72, 5/36, 13/72, 17/9, 17/8, 97/36
+5 rays, normal (-2, 1, 7), 10 distinct squares: 200/3969, 116/567, 20/49, 5, 59/7, 477/49, 797/81, 116/7, 1616/81, 1016/49
+6 rays, normal (-2, 1, 8), 15 distinct squares: 585/7744, 893/7744, 17/64, 5/16, 21/64, 677/1936, 845/576, 245/144, 2576/1089, 1625/576, 68/9, 221/16, 965/64, 2100/121, 1137/64
+Special vertical square slice: reflection and repeated distances verified.
+PASS: exact finite examples only; not a proof of genericity or convergence.
