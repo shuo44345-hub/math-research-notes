@@ -1,0 +1,4 @@
+Exact exponential, arctangent, and rational comparisons: C_B > -9.9 certificate PASS
+Exact moment-matching regression pairs: 108 PASS
+Exact Q(sqrt(2)) lower-hull regressions: 4094 patterns, 6108 edges PASS
+Explicit strict separation event: limiting difference >= 1/16 PASS
