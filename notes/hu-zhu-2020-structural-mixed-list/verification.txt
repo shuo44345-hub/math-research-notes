@@ -1,0 +1,10 @@
+capacity/orientation equivalence cases, feasible: 5904 3826
+cylinder patch m, vertices, edges, X-edges, deletion checks: 2 36 60 4 667
+cylinder patch m, vertices, edges, X-edges, deletion checks: 3 54 90 6 1486
+cylinder patch m, vertices, edges, X-edges, deletion checks: 4 72 120 8 2629
+cylinder patch m, vertices, edges, X-edges, deletion checks: 5 90 150 10 4096
+odd prism hub t, vertices, edges, |B|, hub degree, X-edges: 1 55 90 1 9 9
+odd prism hub t, vertices, edges, |B|, hub degree, X-edges: 2 91 150 1 15 15
+odd prism hub t, vertices, edges, |B|, hub degree, X-edges: 3 127 210 1 21 21
+odd prism hub t, vertices, edges, |B|, hub degree, X-edges: 4 163 270 1 27 27
+finite structural checks passed; external non-3-choosable Q is cited, not reconstructed
