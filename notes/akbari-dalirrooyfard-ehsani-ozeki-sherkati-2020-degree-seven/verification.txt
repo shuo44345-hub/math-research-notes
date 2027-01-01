@@ -1,0 +1,11 @@
+All 56 lists: endpoint=36, balanced=4, nonconsecutive=4, contiguous=4, A=2, B=2, C=2, bridge parity=2
+Endpoint-list translated bound: 216 exact local cases
+Odd-family parameter checks k<=40: A=380, B=820, C=780
+Block n=9, m=31, unmodified, z=None, all S,T: 19683 eta checks, 0 critical small T, min=0
+Block n=3, m=3, small nonattachment, z=0, all S,T: 27 eta checks, 0 critical small T, min=0
+Block n=9, m=28, small attachment, z=0, all S,T: 19683 eta checks, 0 critical small T, min=0
+Block n=8, m=28, unmodified, z=None, all S,T: 6561 eta checks, 0 critical small T, min=0
+Block n=10, m=35, protected no cut, z=0, all S,T: 59049 eta checks, 45 critical small T, min=0
+Block n=18, m=63, protected cut, z=2, S=empty: 262144 eta checks, 153 critical small T, min=0
+No-perfect-matching example: 64 vertices, seven odd components after deleting one vertex
+All finite regressions passed (not a proof of the universal theorem).
