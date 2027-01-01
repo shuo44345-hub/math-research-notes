@@ -1,0 +1,7 @@
+rank identities: 976547 ordered nonzero tuples, 6 weight profiles
+Grassmann sampling: 12624 distinct RREF subspaces
+conditional mean/variance: 456 exact cases
+point/hyperplane raw atom sums: 3091728 exact checks
+partial-spread graph partitions: 136 covered points
+explicit cutoff comparisons: PASS (exact rational, analytic monotonic extension)
+finite regression only: no enumeration of arbitrary real weights or proof by tests
