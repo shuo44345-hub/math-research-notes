@@ -1,0 +1,5 @@
+Family 1: 11 cubic bipartite C4-free graphs, 7-colour witnesses.
+Family 2: 11 cubic bipartite C4-free graphs, 8-colour witnesses.
+Totals: 1936 vertices, 2904 edges, 2904 F-conflicts, 2904 S-conflicts.
+Whole-graph conflict identities, efficient domination and all colours: PASS.
+Finite regression only; no claim of exact chromatic indices.
