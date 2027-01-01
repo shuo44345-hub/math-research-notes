@@ -1,0 +1,9 @@
+intersecting planes: ratio entries=8, odd projection=5
+facet: base vertices=5, slope vertices=8, outside slopes=3, odd projection=7
+facet: base vertices=4, slope vertices=5, outside slopes=6, odd projection=7
+product (a), shape-disjoint despite collinear triple: 9
+product (b), selected planar direction: 15
+product (c), smallest gap of B odd: 23
+product (d), smallest directional gap of A odd: 15
+homothetic layers: even scale count=4, odd projection=13
+PASS: exact geometric illustrations (not a size-cutoff proof).
