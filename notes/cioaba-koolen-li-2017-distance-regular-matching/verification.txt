@@ -1,0 +1,11 @@
+Exact finite regressions (not a matching enumeration or proof substitute).
+symplectic dimension=4: order=32, k=15, lambda=6, mu=8: PASS
+symplectic dimension=6: order=128, k=63, lambda=30, mu=32: PASS
+conference cover: partial sections=729, sections with >=3 components=50, cut ranks PASS
+odd graphs k=3..7: vertices=2349, root distances=2349, unique neighbor pairs=44466, explicit cycles=10, incidence identities=15584: PASS
+odd graph endpoint, parity, Sun threshold arithmetic: k=7..128 (122 values): PASS
+Grassmann explicit q=2, N=4, d=2: order=35, k=18, mu=9, incidence identities=70: PASS
+Grassmann explicit q=3, N=4, d=2: order=130, k=48, mu=16, incidence identities=260: PASS
+Grassmann explicit q=2, N=6, d=3: order=1395, k=98, mu=9, incidence identities=4185: PASS
+Grassmann parameter cases=952, even orders=585: exact spectral inequalities and Gaussian parity PASS
+PASS all three families.
