@@ -1,0 +1,8 @@
+cap enumeration: 60 cases; support and reciprocity: 115 cases
+factorial moments: 1260 exact rational identities
+small rank-three matroids: 4 basis-exchange checks, 16 direct dilation counts
+disjoint large lines: n=512, A=9, lines=56, strict prefix=10, mode=171, degree=341
+disjoint large lines: n=729, A=12, lines=60, strict prefix=13, mode=243, degree=486
+disjoint large lines: n=1000, A=15, lines=66, strict prefix=16, mode=333, degree=666
+uniform numerator cross-checks: 12; growing-region coefficient checks: 39
+PASS: exact finite regressions (not a proof of the all-n theorem)
