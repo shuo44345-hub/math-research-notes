@@ -1,0 +1,8 @@
+Exact finite regressions of the constructions (not a proof by enumeration).
+m=1: labelled plane rotations=2, canonical maps=2, base palettes/uniform3=2, mixed34=2, long restore steps=4, cyclic3 cases=8, cyclic restore steps=4
+m=2: labelled plane rotations=18, canonical maps=4, base palettes/uniform3=4, mixed34=12, long restore steps=24, cyclic3 cases=64, cyclic restore steps=64
+m=3: labelled plane rotations=432, canonical maps=14, base palettes/uniform3=20, mixed34=140, long restore steps=280, cyclic3 cases=1088, cyclic restore steps=1632
+m=4: labelled plane rotations=18144, canonical maps=57, base palettes/uniform3=189, mixed34=2835, long restore steps=5670, cyclic3 cases=13056, cyclic restore steps=26112
+totals: rotations=18596, maps=77, uniform3=215, mixed34=2989, restores=5978, cyclic3=14216, cyclic_restores=27812
+mixed component cases: components=3275, diamond=939, duplicate=812, isolated-palettes=1524
+PASS exact face-walk, port, corner-slot, list and restoration checks.
