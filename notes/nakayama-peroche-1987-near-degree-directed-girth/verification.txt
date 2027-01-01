@@ -1,0 +1,10 @@
+Finite exact regression checks (not proofs of unbounded theorems)
+Fixed-epsilon parameter instances: 1680
+Power-exponent rational instances: 420
+Explicit-bound arithmetic instances: 7
+Small block label assignments with exact expectation checks: 8420
+Single-coordinate changes checked: 173792
+Illustrative colored digraphs / dependency supports: 3 / 45
+Label assignments / full split matchings: 4455 / 1716
+Full split matchings sharing an original head/tail vertex: 324
+All removal, acyclicity and exact partition checks: PASS
