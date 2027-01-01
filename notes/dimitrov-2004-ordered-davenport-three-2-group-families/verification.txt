@@ -1,0 +1,5 @@
+Triangular residues checked: 65534
+G1: 35 models; 13056 associativity checks; 116340 actual count triples; 178836 count triples covered including quotient pruning
+G3: 23 models; 5888 associativity checks; 57312 actual count triples; 57312 count triples covered including quotient pruning
+G4: 6 models; 1792 associativity checks; 18728 actual count triples; 588264 count triples covered including quotient pruning
+PASS: exact arithmetic regression; all-parameter proof is analytic.
