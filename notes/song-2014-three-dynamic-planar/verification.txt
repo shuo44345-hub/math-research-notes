@@ -1,0 +1,8 @@
+integer degree/cross-count cases through degree 64: 1089
+triangle-bipyramid subgraphs: 512
+octahedron subgraphs: 4096
+additional explicitly planar examples: 47
+graph instances / cut-and-selection configurations: 4655 18620
+duplicate auxiliary edge insertion attempts: 35505
+distinct realized (degree, cross-count) cases: 33
+all proper and all neighborhood-color inequalities verified
