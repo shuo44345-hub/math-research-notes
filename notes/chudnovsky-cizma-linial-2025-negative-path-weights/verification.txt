@@ -1,0 +1,26 @@
+pair selected cost second gap paths
+AB AaB 9 12 3 4
+AC AaBC 6 10 4 4
+Aa Aa 4 17 13 4
+Ab Ab 6 16 10 4
+Ac Ac 7 14 7 4
+Ad Ad 8 15 7 4
+BC BC -3 24 27 5
+Ba Ba 5 16 11 4
+Bb Bb 7 15 8 4
+Bc BCc 5 16 11 6
+Bd BCd 6 17 11 6
+Ca CBa 2 14 12 6
+Cb CBb 4 12 8 6
+Cc Cc 8 13 5 4
+Cd Cd 9 14 5 4
+ab aAb 10 12 2 6
+ac aBCc 10 11 1 7
+ad aBCd 11 12 1 7
+bc bBCc 12 13 1 7
+bd bBCd 13 14 1 7
+cd cAd 15 17 2 6
+pairs 21 simple paths 109 minimum gap 1
+oriented subpaths 245 nonempty unoriented intersections 217
+BC persistent for all 7 roots; comparison sum: 2*u_BC < 0
+PASS
