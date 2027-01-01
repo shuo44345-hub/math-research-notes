@@ -1,0 +1,5 @@
+Folded ranks H=3,K=3; connected product 24V/27E; core 22V/25E, rank=4.
+Both leaves, all 22 Dicks label sets and all eight BFS layers verified.
+Omega components=2; center=two P4 paths; quotient labeled theta, rank=2.
+Equality 2=2*rr(T), mixed cycle label sets ac,bc,bc,abc; CCG edgeless.
+Known CCG rank/cycle criterion: 512 small colored multigraphs, finite regression.
