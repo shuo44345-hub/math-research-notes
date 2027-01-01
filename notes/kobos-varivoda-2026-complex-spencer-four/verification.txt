@@ -1,0 +1,6 @@
+circular order and crossing sign checks: 1728
+half-gap exchange checks: 11934
+rational trigonometric identities: 1225; corner bounds: 3310
+support-family Hall checks: 336; discrete cycle lifts: 1512
+example squared maxima: 2, 26/25, 2/5, 9981/20480, 49/100, 233/450
+PASS (exact finite identities and examples; continuous proof in note)
