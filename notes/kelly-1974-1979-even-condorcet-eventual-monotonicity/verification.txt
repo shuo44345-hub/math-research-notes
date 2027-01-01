@@ -1,0 +1,9 @@
+Rankings 872; signed unit/zero support checks 105; positive covariance pivots 35
+2 candidates: one-tie strata 1; pivotal 0
+3 candidates: one-tie strata 12; pivotal 6
+4 candidates: one-tie strata 192; pivotal 72
+5 candidates: one-tie strata 5120; pivotal 1120
+Exact paired electorate mass checks 16; direct voter-convolution comparisons 6; winner/overcount states 17728
+Even-electorate Bernoulli bounds 140; polynomial evaluation checks 420; joint-rival checks 70
+Deterministic overcount inequalities 10100
+All exact finite regression checks passed.
