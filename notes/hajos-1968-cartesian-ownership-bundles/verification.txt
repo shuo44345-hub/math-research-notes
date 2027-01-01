@@ -1,0 +1,9 @@
+marked-grid four-switch cases: 9604
+owned product counts: 25 12 75 37
+odd bundle examples: 182
+odd bundle then even product: 48 20
+disconnected odd product: 24 6
+twisted witness m=8: base=172, bundle=688, cut=4, fixed section and nontrivial lift checked
+twisted witness m=9: base=220, bundle=880, cut=4, fixed section and nontrivial lift checked
+twisted witness m=10: base=274, bundle=1096, cut=4, fixed section and nontrivial lift checked
+PASS: finite exact constructive regressions only
