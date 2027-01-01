@@ -1,0 +1,8 @@
+Actual mixed-size families: 24; distinct-member intersections: 35994; projected evaluations: 1089090; projected-size indicators: 16410
+Exact reduced-polynomial subtotals: 11382
+Adjacent numerical (n,k) pairs (6 <= n <= 500, 3 <= k <= n-3): 122760
+Integral positive-intersection candidates: 12; eigenvalue divisibility obstructions: 12
+First integral candidate (n,k,a,b): (22, 6, 1, 3)
+Nonadjacent numerical (n,k,l) triples (n <= 75): 59640; h >= 3 strict inequalities: 57155
+Difference-two certificate: 3 polynomial identities; 16 exact integer root brackets
+All tests passed. Finite regression checks and explicit arithmetic certificate only.
