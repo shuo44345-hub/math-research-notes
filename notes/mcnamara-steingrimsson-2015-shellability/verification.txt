@@ -1,0 +1,18 @@
+X word length 0: words=1 targets=1 unique rising=1
+X word length 1: words=4 targets=8 unique rising=8
+X word length 2: words=16 targets=56 unique rising=56
+X word length 3: words=64 targets=376 unique rising=376
+X word length 4: words=256 targets=2496 unique rising=2496
+X word length 5: words=1024 targets=16560 unique rising=16560
+X word length 6: words=4096 targets=110176 unique rising=110176
+X total: 5461 words, 129673 target instances
+separable length 1: 1 upper permutations
+separable length 2: 2 upper permutations
+separable length 3: 6 upper permutations
+separable length 4: 22 upper permutations
+separable length 5: 90 upper permutations
+separable length 6: 394 upper permutations
+separable length 7: 1806 upper permutations
+separable totals: tops=2321 good=60697 bad=480
+J tests: containment=61177 intervals=12056 order comparisons=174222
+PASS: exact finite regressions; unbounded assertions have separate proofs.
