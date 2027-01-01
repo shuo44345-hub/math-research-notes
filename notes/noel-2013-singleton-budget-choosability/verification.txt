@@ -1,0 +1,11 @@
+budget/parity instances: 3160
+floor, shrinkage, monotonicity and uniform 3/4 states: 8350020
+strict eighth-grid comparisons: 908386
+feasible small unordered profiles / ordered tests: 10330 36717
+static / fixed-grid / uniform-3/4 successes: 1444 76 857
+dynamic ordered successes: 3634
+ordered example k=12,t=9,sizes=(5,30): dynamic 5, static fails
+one-large full-order examples (k<=200): 19019
+two-large exact-threshold examples: 1473
+t=20: sizes=(34,34), B=10, threshold k=437
+PASS: integer regression checks; unbounded proof is analytic.
