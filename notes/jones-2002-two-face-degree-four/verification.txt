@@ -1,0 +1,8 @@
+three-cut label logic: 72 configurations
+split cut algebra: 2 triples, 1 crossed-cut configurations
+splitting regression: 15 contracted prisms and exceptional W4
+rounding: 499 even orders; parity grid passed
+rooted FVS: 30/30 prescribed prism edges; 1536 cube cut checks
+prism embeddings: 42; verified 3-connectivity, triangles absent,
+  oriented faces, covering faces, nonbased counts; high vertices total 630
+All finite regression checks passed (not a proof of the unbounded claims).
