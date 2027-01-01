@@ -1,0 +1,5 @@
+unsigned-incidence instances: 1098 component types (marked, bipartite, odd): [1272, 386, 28]
+Q6 exact covering vertices/minimal covers: 7
+star gadget exact covering vertices/minimal covers: 15
+glued witness: 13 elements, 9 members, 68 minimal covers; maximum member-blocker intersection 4
+packing certificate: dyadic optimum 2, integral optimum 1
