@@ -1,0 +1,4 @@
+Filtered-prefix, witness, symmetry: 46232 permutations; labels: 9928 assignments.
+Opaque exposure: 10912 witness tests, 1094 successful, 2901 free-fill variants.
+Exact descent EGFs: 24 single gaps, 32 whole templates, 661 completions.
+Exact rational and integer bounds: PASS (no huge-n direct test).
