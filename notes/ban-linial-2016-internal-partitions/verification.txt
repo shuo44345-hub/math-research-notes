@@ -1,0 +1,13 @@
+arc tests: opposite-step point checks 101637 ; shift-bound checks 819
+median tests: lists 8405 ; signed point checks 255860
+nonabelian Cayley character: (222, 37, (108, 114))
+generalized dihedral character: (2062, 1031, (1030, 1032))
+two-orbit nonabelian voltage: (444, 36, (216, 228))
+quotient cyclic edge-pair selections: 777
+abelian degree seven: ('t=7', 32, (16, 16))
+abelian degree seven: ('t=5', 40, (8, 32))
+abelian degree seven: ('t=3', 40, (16, 24))
+abelian degree seven: ('t=1 distinct', 28, (14, 14))
+abelian degree seven: ('t=1 collision', 30, (8, 22))
+abelian degree seven: ('t=1 collision', 32, (8, 24))
+PASS: finite regressions only; see the complete proofs for unbounded scope.
