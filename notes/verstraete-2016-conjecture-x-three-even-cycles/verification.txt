@@ -1,0 +1,5 @@
+fixed core spectra: small checks = 61
+four-neighbor fan: 15 graphs, 315 pair spectra, 2100 triple/parity checks
+enlarged core: 21 pair spectra, 20 explicit cycles, 45 attachment cases; two B-type cycle
+arithmetic: small-order, increments, 30603 superadditivity pairs
+PASS: exact local certificates and finite arithmetic regression
