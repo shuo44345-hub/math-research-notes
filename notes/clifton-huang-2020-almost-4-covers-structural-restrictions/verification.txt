@@ -1,0 +1,8 @@
+Residue monomial identities: 20
+Exact cubic expansions: 300
+Distinct-label and two-anchor identities: 125 150
+Known small 4-covers and cubic identities: 3 27
+Standard upper construction, nonzero vertices: 2032
+Synthetic compressed coverage checks: 112
+Monic remainder degree checks: 2265
+Sunflower bound: 7200000000 ; all checks passed
