@@ -1,0 +1,20 @@
+gap row choices 120; positive 22; templates 16
+(0, 1, 2, 3, 4): 163 candidates, 81 cliques, 4 star, nonstar max 511/4096
+(0, 1, 2, 3, 5): 131 candidates, 34 cliques, 3 star, nonstar max 511/4096
+(0, 1, 2, 3, 6): 140 candidates, 44 cliques, 3 star, nonstar max 511/4096
+(0, 1, 2, 4, 6): 131 candidates, 38 cliques, 3 star, nonstar max 511/4096
+(0, 1, 2, 4, 7): 139 candidates, 31 cliques, 3 star, nonstar max 511/4096
+(0, 1, 2, 4, 8): 130 candidates, 24 cliques, 3 star, nonstar max 511/4096
+(0, 2, 3, 4, 5): 131 candidates, 34 cliques, 3 star, nonstar max 511/4096
+(0, 2, 3, 4, 6): 171 candidates, 97 cliques, 4 star, nonstar max 511/4096
+(0, 2, 3, 4, 8): 130 candidates, 28 cliques, 3 star, nonstar max 511/4096
+(0, 2, 4, 5, 6): 131 candidates, 38 cliques, 3 star, nonstar max 511/4096
+(0, 2, 4, 5, 8): 139 candidates, 32 cliques, 3 star, nonstar max 511/4096
+(0, 3, 4, 5, 6): 140 candidates, 44 cliques, 3 star, nonstar max 511/4096
+(0, 3, 4, 6, 8): 139 candidates, 32 cliques, 3 star, nonstar max 511/4096
+(0, 3, 5, 6, 7): 139 candidates, 31 cliques, 3 star, nonstar max 511/4096
+(0, 4, 5, 6, 8): 130 candidates, 28 cliques, 3 star, nonstar max 511/4096
+(0, 4, 6, 7, 8): 130 candidates, 24 cliques, 3 star, nonstar max 511/4096
+total 640 maximal cliques, 50 star, 590 nonstar
+all sixteen exact nonstar maxima 511/4096; IE and conditioning agree
+finite affine reduction certificate PASS
