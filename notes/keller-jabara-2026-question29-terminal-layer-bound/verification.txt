@@ -1,0 +1,5 @@
+Terminal profiles: 119707 first-only: 690 two selections: 119017 empty prefixes: 23360
+Hall parameter tests: 500499 numerical n>=8 checks: 993 old small values: 7
+Finite-field U vectors: 24389 weight covariance tests: 170723 fixed nonzero U vectors: 28
+Gaussian periods mod 29: (3, 7, 7, 21, 7, 21, 21)
+All finite regression checks passed; the proofs are not finite searches.
