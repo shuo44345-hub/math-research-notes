@@ -1,0 +1,31 @@
+A_D-A_N: 9 positive coefficients, degree 8, minimum 2
+q0=5 m=13 a=63 c=8 t=0: degree 718, min coefficient 90, all positive
+q0=5 m=13 a=54 c=4 t=10: degree 711, min coefficient 4723920, all positive
+q0=6 m=10 a=49 c=4 t=0: degree 576, min coefficient 50, all positive
+q0=7 m=9 a=44 c=4 t=0: degree 531, min coefficient 40, all positive
+q0=8 m=8 a=39 c=4 t=0: degree 486, min coefficient 30, all positive
+q0=9 m=7 a=34 c=4 t=0: degree 441, min coefficient 20, all positive
+six certificates: 3469 positive coefficients
+h=6: 1 rows, 5 bytes, SHA256 602c591d7dd97904e73c59d05f856b1b81228a90295c7fbf4fc5298af1e38fb1
+  q=5: max P=1200, min B-P=312
+h=7: 2 rows, 12 bytes, SHA256 38ea8ea0d63a8bf9c15a8de27749e7b4af0278a6fe783798930ef9b3600263fc
+  q=5: max P=5040, min B-P=1080
+  q=6: max P=31680, min B-P=5760
+  q=7: max P=134400, min B-P=21000
+  q=8: max P=443520, min B-P=60480
+h=8: 5 rows, 35 bytes, SHA256 315f6126022d9c49ffe4341a6a9d5114d81614d9f7c37415ab086a827af9ec14
+  q=5: max P=16080, min B-P=8472
+  q=6: max P=131760, min B-P=55680
+  q=7: max P=690480, min B-P=242520
+h=9: 21 rows, 168 bytes, SHA256 99382e1315e4b4901a4d72071072aa7b06e8b0fc90d13df4fdc520b9aa0ade08
+  q=5: max P=56160, min B-P=42120
+  q=6: max P=580320, min B-P=357120
+h=10: 150 rows, 1500 bytes, SHA256 560084a4299d6d8fe60dfefc580fb733a9383dfea00ef1280bb137aecebf16b6
+  q=5: max P=205920, min B-P=187272
+h=11: 1221 rows, 14652 bytes, SHA256 7cb4cfa692994986438ce55d3a75ce821d715953de3d93932943be79395b7025
+  q=5: max P=715680, min B-P=857160
+h=12: 14581 rows, 189553 bytes, SHA256 a23e960528ea64065b1321b6dbb7c3615917a4800f7e46ad0ec93323b4dbbcac
+  q=5: max P=2301120, min B-P=3990312
+catalogue 15981 graphs, 347933 edge-deletion validations
+16018 exact evaluations (16017 required, one h=6 regression)
+all checks passed; catalogue completeness is from Lalonde/McKay
