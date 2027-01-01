@@ -1,0 +1,13 @@
+n=0 avoiders=1 images=1 (empty -> singleton)
+n=1 avoiders=1 images=1 weights=1
+n=2 avoiders=2 images=2 weights=2
+n=3 avoiders=6 images=6 weights=4
+n=4 avoiders=22 images=22 weights=7
+n=5 avoiders=90 images=90 weights=11
+n=6 avoiders=394 images=394 weights=16
+n=7 avoiders=1806 images=1806 weights=22
+n=8 avoiders=8558 images=8558 weights=29
+avoidance counts n=0..8: 1,1,2,6,22,90,394,1806,8558
+direct permutations=46234; bounded code words=46233
+prepend rank checks=94910; injection images=10880
+PASS: exact sets, inversion weights, prepend rule, injection and left inverse.
