@@ -1,0 +1,5 @@
+Excluded-family extremal witnesses (including duals): 130
+Retained-family structural regressions: 26
+Admissible nonextremal insertion cases: {'G1': 81, 'I0': 48, 'I1': 120}
+Standard-example realizer/deletion checks: 2
+PASS. Finite consistency checks; the classification and theorem are mathematical inputs/results.
