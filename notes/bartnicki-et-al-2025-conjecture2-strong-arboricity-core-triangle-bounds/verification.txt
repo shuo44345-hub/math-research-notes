@@ -1,0 +1,7 @@
+BCGM Conjecture 2: exact illustrative checks
+ordered extensions verified: 966
+odd directed cycles / representatives: 1 1
+fixed-ambient sibling-chord and general conflict checks: PASS
+integer recurrence bounds: 3000
+two-hub triangle-sparse examples: 5
+All checks passed; the general proofs are in the note.

@@ -1,0 +1,1196 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Core extensions and bounded-triangle estimates for strong arboricity},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Core extensions and bounded-triangle estimates for strong
+arboricity}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\subsection{Abstract}\label{abstract}
+
+Bartnicki, Czerwiński, Grytczuk and Miechowicz, Conjecture 2 of
+\emph{Strong Arboricity of Graphs} (Graphs and Combinatorics 41 (2025),
+article 80), asks whether every finite simple graph \(G\) satisfies
+\(\zeta(G)\leq 2\operatorname{arb}(G)\). Their parameter is exactly the
+weak induced arboricity studied earlier by Axenovich, Dörr, Rollin and
+Ueckerdt. We prove two sufficient conditions for extending a properly
+edge-colored core by a vertex order with few preceding neighbors. They
+imply the conjectured bound on new infinite classes for each arboricity,
+including arbitrary two-neighbor extensions of a properly
+four-edge-colored core and arbitrary three-neighbor extensions of a core
+of maximum degree five. We obtain connected sharp examples by
+incorporating the earlier weak induced arboricity lower-bound
+construction.
+
+Separately, for graphs in which every edge belongs to at most \(\tau\)
+triangles, with \(\tau\) fixed and positive, we give a recursive upper
+bound with leading coefficient \(5/2\) rather than the general known
+coefficient \(4\). For \(\tau=1\) the explicit recurrence is \(f(1)=3\)
+and
+
+\[
+f(a)=\min\{3a,\;2a+f(\lceil a/5\rceil)\}\quad(a\geq2).
+\]
+
+We prove the recurrence in a fixed ambient graph, so a recursively
+colored component is induced in the original graph, not merely in its
+remaining edge set. The proof uses orientations, a bipartite
+edge-coloring refinement, and an independent transversal of the odd
+directed cycles. None of these results settles Conjecture 2 for
+arbitrary graphs.
+
+\subsection{1. Definitions and earlier
+results}\label{definitions-and-earlier-results}
+
+Write \(\operatorname{arb}(G)\) for the least number of forests in an
+edge partition of a finite simple graph. The Nash--Williams
+characterization is
+
+\[
+\operatorname{arb}(G)=
+\max_{\substack{W\subseteq V(G)\\|W|\geq2}}
+\left\lceil\frac{|E(G[W])|}{|W|-1}\right\rceil
+\]
+
+for a graph with at least one edge. A strongly woody edge-coloring is
+one in which the deletion of any one edge of any simple cycle never
+leaves a monochromatic path {[}1, p.~2{]}. It is equivalent to a
+partition of the edges into forests each of whose connected components
+is an induced tree of \(G\). Indeed, a monochromatic cycle would already
+give a forbidden path by deleting an edge. A chord of a monochromatic
+tree component likewise closes a monochromatic path into a cycle.
+Conversely, a forbidden path lies in one color component whose
+inducedness or acyclicity fails.
+
+This is precisely the previously introduced weak induced arboricity
+\(\operatorname{wia}(G)\) {[}2, Definition 2 and the discussion of
+partitions{]}. In the earlier definition one may start with an edge
+cover and allocate each edge to any one covering forest: deleting edges
+from an induced tree splits it into induced subtrees. Distinct
+components of the same color may have edges of other colors between
+them. In particular, this is not the induced arboricity requiring the
+entire color forest to be an induced subgraph, nor an ordered
+broken-circuit condition in the sense of Whitney.
+
+The earlier theorem {[}2, Theorem 7{]} gives the stronger statement that
+a \(d\)-degenerate graph admits a partition into at most \(2d\) weak
+induced star forests, meaning forests all of whose components are
+induced stars. Since every nonempty graph of arboricity \(a\) is
+\((2a-1)\)-degenerate, this gives the old universal bound
+
+\[
+\zeta(G)\leq 4a-2,\qquad a=\operatorname{arb}(G).
+\]
+
+We use that result as the benchmark, rather than only the quadratic
+bound in {[}1{]}. Also, {[}2, Theorem 8{]} already proves
+\(\zeta(G)\leq \chi_{\mathrm a}(G)-1+(\chi_{\mathrm a}(G)\bmod 2)\),
+where \(\chi_{\mathrm a}\) is the acyclic vertex chromatic number. The
+triangle-free part of {[}1, Theorem 4{]} establishes \(\zeta(G)\leq 2a\)
+for every triangle-free graph. Those cases, the general \(d\leq a\)
+case, and the bounded treewidth implications of {[}2{]} are not new
+results here. Our target is exactly Conjecture 2 of {[}1, p.~8{]}. We do
+not address its adjacent conjectures.
+
+We use the standard fact that an edge partition into \(a\) forests
+produces an orientation of outdegree at most \(a\): root each tree and
+direct each edge toward its root. We also use Hall's matching theorem
+{[}3{]} and Vizing's theorem {[}4{]} in their usual finite-graph forms.
+
+\subsection{2. The mixed-core extension}\label{the-mixed-core-extension}
+
+Let \(k\geq2\). Suppose that a graph \(G\) has a specified induced
+subgraph \(H\), followed by an ordering \(v_1,\ldots,v_m\) of the other
+vertices. The preceding neighbors of \(v_i\) are its neighbors in \(H\)
+or in \(\{v_1,\ldots,v_{i-1}\}\). Suppose that there are at most \(k\)
+preceding neighbors at every step and \(H\) has a proper edge-coloring
+with at most \(2k\) colors. For an outside vertex \(w\) let
+
+\[
+h(w)=|N_G(w)\cap V(H)|.
+\]
+
+For a given new vertex \(v\), denote its preceding core neighbors by
+\(A\) and other preceding neighbors by \(B\), and put \(t=|A|\),
+\(s=|B|\). Thus \(t+s\leq k\).
+
+\textbf{Theorem 1.} In the setup above, suppose that each step with
+\(t>0\) satisfies
+
+\[
+\sum_{w\in B}h(w)\leq 2k-2t+1. \tag{1}
+\]
+
+Then \(\zeta(G)\leq2k\). If \(\operatorname{arb}(H)\leq k\), the
+ordering also guarantees \(\operatorname{arb}(G)\leq k\).
+
+\textbf{Proof.} Use the same set of \(2k\) colors for all steps.
+Initially the core has matching color classes. Maintain these
+properties:
+
+\begin{itemize}
+\tightlist
+\item
+  A monochromatic component meeting \(H\) consists of either one core
+  vertex or one core matching edge, with possible pendant vertices
+  attached directly to the core vertex or to one of the endpoints. Its
+  edges form an induced tree.
+\item
+  Each outside vertex \(w\) reserves a set \(S(w)\) of \(k\) colors not
+  used on its own edges to preceding vertices. Every later edge entering
+  \(w\) uses a reserved color. In a reserved color the component of
+  \(w\) is an induced star centered at \(w\) or an isolated vertex. In
+  particular it contains no core vertex.
+\item
+  Each noncore edge is given a color different from all the other edges
+  from its later endpoint to preceding vertices.
+\end{itemize}
+
+Here and below one can speak of isolated vertices in the spanning
+subgraph of any individual color. The invariants hold initially. A core
+monochromatic component can only acquire direct pendant vertices: an
+outside vertex attached to the core in a color cannot use that color in
+its reserved set. No later edge can be added at that vertex in the same
+color. Since the edges to preceding vertices are colored distinctly,
+every outside vertex belongs to core-connected components in at most
+\(h(w)\) colors.
+
+At a step, first color the edges \(vu\) with \(u\in A\). A color is
+allowable at \(u\) if no other preceding neighbor of \(v\) belongs to
+the current component of \(u\) in that color. Each other core neighbor
+forbids at most one color because the current core part of each
+component is a matching edge or singleton. An outside neighbor \(w\)
+forbids at most \(h(w)\) colors by the preceding invariant. Thus, when
+\(t>0\), the number of allowable colors at every \(u\in A\) is at least
+
+\[
+2k-(t-1)-\sum_{w\in B}h(w)\geq t.
+\]
+
+Choose distinct allowable colors on these \(t\) edges, one at a time.
+These edges each append a pendant vertex to a core component without
+creating a chord.
+
+Now order \(B\) by its insertion times, say \(w_1,\ldots,w_s\). For the
+edge \(vw_i\) start with \(S(w_i)\). Exclude the colors of edges
+\(w_iw_j\) for \(j>i\) whenever they exist. There are at most \(s-i\)
+such exclusions. In a reserved color the component of \(w_i\) contains
+only its later leaves, so this excludes every color in which another
+preceding outside neighbor of \(v\) belongs to that component. A core
+neighbor cannot belong to this reserved-color component. Exclude also
+all the \(t+i-1\) colors already chosen at \(v\). At least
+
+\[
+k-(s-i)-(t+i-1)=k-t-s+1\geq1
+\]
+
+color is available. Each new edge therefore appends \(v\) to an induced
+star without connecting another component or creating a chord. Since all
+colors used at \(v\) are distinct, reserve any \(k\) colors unused on
+its edges to preceding vertices. This proves all invariants, including
+the cases \(t=0\) and \(s=0\).
+
+Finally, if an edge partition of the core into \(k\) forests is given,
+insert each new vertex's at most \(k\) preceding edges into distinct
+forests. Each edge then adds a leaf to its forest, so the ordinary
+\(k\)-forest partition extends. This proves both assertions. \(\square\)
+
+There are several useful consequences.
+
+\textbf{Corollary 2.} The conclusion of Theorem 1 holds under any of the
+following conditions.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All outside vertices have at most two core neighbors, with no further
+  restrictions except the original preceding-neighbor bound.
+\item
+  The outside vertices form an independent set, each of degree at most
+  \(k\) into the core.
+\item
+  \(k=2\), with an arbitrary preceding-neighbor order of bound two.
+\end{enumerate}
+
+For condition 1, the sum in (1) is at most \(2s\leq2k-2t\); for
+condition 2 it is zero. Condition 3 is a special case of condition 1.
+Thus, in particular, an arboricity-two graph whose 3-core has maximum
+degree at most three satisfies Conjecture 2. Here the 3-core is obtained
+by repeatedly deleting a vertex of current degree at most two; reversing
+the deletion order is the required insertion order. By Vizing's theorem
+the maximum-degree-three core is properly four-edge-colorable. More
+generally it suffices that this core admits a proper four-edge-coloring,
+not necessarily that it is subcubic.
+
+\textbf{Corollary 3.} If \(k=3\) and \(\Delta(H)\leq5\), then arbitrary
+insertion with at most three preceding neighbors suffices, without
+condition (1).
+
+\textbf{Proof.} Vizing's theorem provides the proper six-edge-coloring
+of the seed. Use the proof of Theorem 1. If \(t\geq2\), then \(s\leq1\),
+and the forbidden count for a core neighbor is at most \((t-1)+3s\); the
+available list has size at least \(t\). If \(t=0\) we need no core
+choice. Suppose \(t=1\), with unique preceding core neighbor \(u\). If
+an outside preceding neighbor \(w\) is adjacent to \(u\), then it shares
+a monochromatic component with \(u\) in at most one color: inducedness
+would require the edge \(uw\) to carry that color. A nonadjacent \(w\)
+shares a component with \(u\) in at most three colors and cannot share a
+component with \(u\) in any color absent at \(u\) in the original core
+edge-coloring. In such a color the core part containing \(u\) is a
+singleton, and all its other vertices must be direct pendant neighbors
+of \(u\). At least one of the six colors is absent at \(u\) in the core.
+If both outside preceding neighbors are nonadjacent to \(u\), that
+absent color is allowable. If at least one is adjacent, the total
+forbidden count is at most \(1+3=4\), also leaving a color. This covers
+zero, one or two outside preceding neighbors. The star extension for
+them is unchanged. \(\square\)
+
+In particular an arboricity-three graph whose 4-core has maximum degree
+at most five satisfies the conjectured bound. These statements allow
+arbitrary degrees in the parts subsequently inserted by the ordering.
+
+\subsection{3. A directional core
+extension}\label{a-directional-core-extension}
+
+There is a complementary approach using a specified orientation of the
+core.
+
+\textbf{Theorem 4.} Use the setup of Theorem 1 and assume
+\(\operatorname{arb}(H)\leq k\). Orient \(H\) with maximum outdegree at
+most \(k\), and keep this orientation fixed. At each insertion, require
+that the directed subgraph on the preceding core neighbors is acyclic.
+Then \(G\) has a partition into at most \(2k\) weak induced star
+forests, in particular \(\zeta(G)\leq2k\).
+
+The hypothesis holds, for example, whenever there are at most two
+preceding core neighbors at each step, or the chosen core orientation
+has no directed cycle of length at most \(k\).
+
+\textbf{Proof.} Start with the proper \(2k\)-edge-coloring of \(H\).
+Regard its matching components as directed stars using the specified
+orientation; the head is the center. At each vertex \(w\) reserve a set
+\(S(w)\) of \(k\) colors not used by any outgoing arc of \(w\), possible
+because the outdegree is at most \(k\). For every color of \(S(w)\) the
+current component of \(w\) is an induced star centered at \(w\) or an
+isolated vertex. Inductively insert every new edge directed from its new
+endpoint to the preceding endpoint. Require that all such arcs from the
+same new vertex have distinct colors and that an arc entering \(w\) uses
+a color of \(S(w)\).
+
+For a new vertex \(v\) let \(N\) be its preceding-neighbor set. All arcs
+outside the original core point toward earlier vertices. Thus any
+directed cycle of the already oriented graph induced by \(N\) lies
+wholly inside the core. By hypothesis the orientation on \(N\) is
+acyclic.
+
+For \(w\in N\) define a list \(L(w)\) by deleting from \(S(w)\) the
+colors of all arcs \(z\to w\) with \(z\in N\setminus\{w\}\). For any
+nonempty \(U\subseteq N\), a source \(w\) in the directed acyclic graph
+on \(U\) has no incoming arc from \(U\). Hence at most \(|N|-|U|\)
+colors have been deleted from its list,
+
+\[
+|L(w)|\geq k-|N|+|U|\geq|U|.
+\]
+
+It follows that the union of lists over \(U\) has size at least \(|U|\).
+Hall's theorem gives distinct representatives. Use them to color the
+arcs \(v\to w\). A reserved-color star at \(w\) cannot have another
+neighbor of \(v\) as a leaf in the chosen color, because the
+corresponding incoming arc would have forbidden it. Therefore adding
+\(v\) creates no chord. The distinct choices at \(v\) ensure there are
+at least \(k\) colors unused on outgoing arcs, and in these colors \(v\)
+is initially isolated. Reserve \(k\) of them for future steps. This
+preserves the oriented induced-star invariant. \(\square\)
+
+This is a Hall-list extension of the earlier degeneracy-based weak
+induced star argument of {[}2, proof of Theorem 7{]}, not a replacement
+claim for that earlier theorem. The two core criteria are alternatives:
+the mixed-core proof can use matching components with leaves on both
+sides, whereas the directional proof preserves actual star components
+and permits preceding sets with suitable acyclic orientations rather
+than requiring the numerical condition (1).
+
+\subsection{4. A connected sharp family for the core
+statements}\label{a-connected-sharp-family-for-the-core-statements}
+
+Here is an explicit unbounded family not covered by the general
+degeneracy or acyclic-color numerical upper bounds. It also records that
+\(2k\) is sharp on our extended class; the lower bound itself is the
+construction in {[}2, proof of Theorem 7{]}.
+
+Fix \(k\geq2\). Take \(k\) disjoint copies of \(K_{2k}\) as the seed,
+and select one vertex from each copy, forming an independent set \(A\)
+of size \(k\). Add an independent set \(B\) of size \(M\geq k(2k)^k\),
+each of whose vertices is joined to all of \(A\). For each \(k\)-element
+subset \(D\) of \(B\), add a disjoint independent set \(B_D\) of size at
+least \(M\), each of whose vertices is joined to all of \(D\). Introduce
+no other new edges.
+
+The seed has arboricity \(k\) and chromatic index \(2k-1\). First insert
+the vertices of \(B\), then of all \(B_D\). Each new vertex has exactly
+\(k\) preceding neighbors, and each insertion is either wholly into the
+core or wholly outside it. Theorem 1 applies. The graph contains the
+earlier bipartite lower-bound construction as an induced subgraph on
+\(A,B\) and all \(B_D\). For clarity, in any putative coloring with
+fewer than \(2k\) colors, pigeonhole at least \(k\) members of \(B\)
+with the same ordered tuple of colors toward \(A\), then at least \(k\)
+members of the corresponding \(B_D\) with the same tuple toward \(D\).
+In each resulting complete bipartite subgraph the \(k\) repeated stars
+must have distinct colors to avoid monochromatic cycles. A color shared
+by a star centered in \(A\) and one centered in \(D\) would create a
+connected monochromatic component with an uncolored edge inside it: each
+star has all members of its leaf set as leaves, and \(k\geq2\). Hence
+the two palettes must be disjoint. This is the earlier argument and
+gives the lower bound \(2k\).
+
+The resulting graph is connected, contains triangles, has arboricity
+exactly \(k\), and has degeneracy exactly \(2k-1\): the lower bound on
+degeneracy is supplied by a seed clique and the upper bound by
+arboricity. Its strong arboricity is exactly \(2k\). Its acyclic
+chromatic number is unbounded as \(M\) tends to infinity. Indeed, fix
+\(k-2\) vertices of \(B\); for each pair from the remaining vertices
+choose one member of the \(B_D\) corresponding to that pair and the
+fixed \(k-2\) vertices. Ignoring the fixed vertices leaves an induced
+one-subdivision of a complete graph on \(M-k+2\) branch vertices.
+
+For reference, an acyclic coloring of a one-subdivision of \(K_r\) with
+\(q\geq2\) vertex colors has at most \(2(q-1)\) branch vertices of each
+color. If there are \(j\geq2\) such branch vertices in one color, the
+subdivision vertices of their \(\binom j2\) pair-edges have at most
+\(q-1\) alternative colors. For each such color its corresponding edges
+on the \(j\) branch vertices form a forest, since a cycle would yield a
+bicolored cycle in the subdivision. Thus \(\binom j2\leq(q-1)(j-1)\) and
+\(j\leq2(q-1)\). Consequently \(r\leq2q(q-1)\). This proves the
+unboundedness assertion and explains why the old acyclic-chromatic bound
+does not imply the stated values uniformly in this family. The main new
+assertion here is the upper bound for the enlarged, triangular graph,
+not the older lower-bound gadget.
+
+\subsection{5. A fixed-ambient triangle multiplicity
+bound}\label{a-fixed-ambient-triangle-multiplicity-bound}
+
+We now turn to a different sufficient hypothesis. For an edge subset
+\(S\) of a fixed finite simple graph \(G\), let \(a(S)\) denote the
+ordinary arboricity of \((V(G),S)\). We call an edge partition of \(S\)
+\emph{ambient-valid} if each monochromatic nontrivial component is an
+induced star in \(G\), including the requirement that any ambient edge
+between vertices of that component belongs to it. Edges outside \(S\)
+are not colored. This distinction is necessary when recursing on an edge
+subset.
+
+Let \(\tau\geq1\) be an integer. Assume that every edge of \(S\) belongs
+to at most \(\tau\) triangles in \(G\), whether or not the other two
+edges belong to \(S\). Define, for positive integers \(a\),
+
+\[
+\begin{split}
+q_\tau(a)&=
+\begin{cases}
+a,&\tau=1,\\
+a+\tau,&\tau\geq2,
+\end{cases}\\
+f_\tau(1)&=\tau+2,\\
+f_\tau(a)&=\min\{(\tau+2)a,\,
+2q_\tau(a)+f_\tau(\lceil a/5\rceil)\}\quad(a\geq2).
+\end{split} \tag{2}
+\]
+
+\textbf{Theorem 5.} Whenever \(a(S)\leq a\), the set \(S\) has an
+ambient-valid coloring with at most \(f_\tau(a)\) colors. In particular,
+the entire graph satisfies \(\zeta(G)\leq f_\tau(a)\) when its
+arboricity is \(a\) and every one of its edges lies in at most \(\tau\)
+triangles. For \(\tau=1\) the recurrence specializes to
+
+\[
+f_1(1)=3,\qquad
+f_1(a)=\min\{3a,\;2a+f_1(\lceil a/5\rceil)\}.
+\]
+
+The constant three in the ambient base case is deliberate: a forest edge
+subset need not itself be induced in the original graph.
+
+\subsubsection{5.1. The base case}\label{the-base-case}
+
+Suppose the subset \(S\) is a forest, and root and orient each tree
+toward its root. Assign a color to each arc in an order from root toward
+leaves. At each vertex \(v\) color all arcs from its children to \(v\)
+differently from the color of the outgoing arc of \(v\), if present. In
+the ambient graph induced by its children every vertex has degree at
+most \(\tau\), since an edge from a child to another child forms a
+triangle with the incoming edge to \(v\). Greedily color those child
+arcs with \(\tau+1\) colors excluding the outgoing one. This prevents
+monochromatic directed paths of length two and monochromatic pairs of
+incoming arcs whose tails are ambient-adjacent. Hence each color
+component is an induced star in \(G\). There are \(\tau+2\) colors, also
+sufficient at a root.
+
+The same argument applied independently to each forest of an ordinary
+\(a\)-forest partition gives the first, \((\tau+2)a\), term in (2). It
+also proves the ambient base case. The empty edge set needs no colors.
+
+\subsubsection{5.2. First indices, general bounded
+multiplicity}\label{first-indices-general-bounded-multiplicity}
+
+Suppose \(a\geq2\). Orient the \(S\) edges to have outdegree at most
+\(a\), using roots in an ordinary forest partition. We first assign
+indices to arcs such that
+
+\begin{itemize}
+\tightlist
+\item
+  arcs with the same tail receive distinct indices;
+\item
+  two arcs with a common head and ambient-adjacent tails receive
+  distinct indices;
+\item
+  no directed triangle has all three arcs of the same index.
+\end{itemize}
+
+For \(\tau\geq2\), use an auxiliary conflict graph whose vertices are
+the arcs. Join pairs of arcs of the first two kinds, and for each fully
+directed triangle choose one pair of its arcs to join. For any fixed
+arc, at most \(a-1\) conflicts are due to the same-tail condition. For
+each of the at most \(\tau\) ambient triangles containing that arc, it
+gains at most one further conflict: if both relevant arcs go into one
+vertex this may contribute the common-head conflict; if all three edges
+are present and form a directed triangle this may contribute the chosen
+pair instead; the two cases are mutually exclusive. A triangle with a
+missing \(S\) edge has no directed-triangle requirement but may still
+contribute one common-head condition. Thus the conflict degree is at
+most \(a-1+\tau\). Greedily coloring this finite graph supplies
+\(a+\tau\) indices.
+
+\subsubsection{\texorpdfstring{5.3. Sharper first indices when
+\(\tau=1\)}{5.3. Sharper first indices when \textbackslash tau=1}}\label{sharper-first-indices-when-tau1}
+
+If every \(S\) edge lies in at most one ambient triangle, at any vertex
+the components of the ambient graph on its incoming neighbors are
+singletons or pairs. Indeed, each incoming edge is in a triangle with at
+most one of the other incoming edges. Make a bipartite graph whose left
+vertices are the original tails and whose right vertices are the
+individual incoming-neighbor components, keeping components at different
+heads separate. Represent each arc by a bipartite edge from its tail to
+the component containing that arc's tail at its head. Every left degree
+is at most \(a\) and every right degree at most two.
+
+There is one refinement. For every directed triangle of the orientation
+choose two of its arcs and merge their two right slots into a single
+right vertex. Each such slot originally is a singleton: the other
+triangle neighbor of its head is outgoing, and the arc belongs to no
+other ambient triangle. Two distinct directed triangles share no arc, so
+these mergers are disjoint. The new right vertices have degree two.
+Since \(a\geq2\), the resulting bipartite graph has maximum degree at
+most \(a\).
+
+Its edges have a proper \(a\)-edge-coloring by the bipartite
+edge-coloring theorem. One standard proof is to pad both sides to equal
+size and add edges, allowing parallel padding edges, to form an
+\(a\)-regular bipartite multigraph; Hall's theorem supplies one perfect
+matching, and induction partitions the padded graph into \(a\)
+matchings. Restricting back gives the desired coloring. These \(a\)
+indices meet all three requirements: arcs from the same tail differ,
+arcs to the same incoming-neighbor pair differ, and the two selected
+arcs from a directed triangle differ. Merging slots at distinct heads
+adds constraints but removes none.
+
+\subsubsection{5.4. Removing odd cycles and
+recurring}\label{removing-odd-cycles-and-recurring}
+
+For each index, the oriented graph has outdegree at most one, and two
+arcs into the same head have nonadjacent tails in \(G\). Every directed
+cycle therefore is in a separate weak component of that index graph, and
+cycles are edge-disjoint even across indices. This follows directly from
+outdegree at most one: following the forward arcs from each vertex
+either terminates or enters a unique directed cycle. There are no
+directed triangles in any index, and the simple graph has no directed
+cycles of lengths one or two. Thus every odd directed cycle in any index
+has length at least five.
+
+Let \(\mathcal C\) be the collection of these odd directed cycles, and
+set \(b=\lceil a/5\rceil\). There is a set \(R\) consisting of one edge
+from each such cycle and partitionable into \(b\) forests. To verify
+this, use the independent-transversal theorem of Rado {[}5{]} on the
+direct sum of \(b\) copies of the graphic matroid of \((V(G),S)\). Its
+ground elements are labeled pairs \((e,i)\) with \(e\in S\),
+\(1\leq i\leq b\). The set offered by a cycle \(C\) is
+\(E(C)\times\{1,\ldots,b\}\). For any subcollection
+\(\mathcal I\subseteq\mathcal C\), let
+\(U=\bigcup_{C\in\mathcal I}E(C)\). The rank of the union of the offered
+sets in the direct sum is \(b r_{\mathrm g}(U)\), where
+\(r_{\mathrm g}(U)\) is the maximum size of a forest in \(U\).
+Restricting an \(a\)-forest partition of \(S\) to \(U\) gives
+\(a r_{\mathrm g}(U)\geq|U|\). The cycles are edge-disjoint and have
+length at least five. Therefore
+
+\[
+b r_{\mathrm g}(U)
+\geq \frac ba |U|
+\geq \frac {5b}a |\mathcal I|
+\geq |\mathcal I|.
+\]
+
+This is exactly Rado's rank condition. An independent transversal
+chooses one labeled edge from each cycle, and its copy labels partition
+the chosen edges into forests. Because the cycles are edge-disjoint,
+forgetting the labels cannot identify two chosen edges. This yields
+\(R\) as claimed. The argument includes the empty collection, in which
+case \(R\) may be empty.
+
+Remove the arcs of \(R\) from every index. In a functional directed
+graph (outdegree at most one), every remaining component terminates at a
+vertex with no outgoing arc or has an even directed cycle. In the first
+case assign two shades alternately toward the sink. In the second case
+alternate shades on the directed cycle, then assign each upstream arc
+the opposite shade from the outgoing arc of its head. Equivalently, each
+arc receives a shade different from the next arc along the forward
+direction whenever it exists. This is consistent because the directed
+cycles are even. In each shade there are no directed paths of length
+two, and outdegree remains at most one. Any nontrivial component is
+consequently a star directed toward its center. Its leaves are
+ambient-independent by the initial index constraint. These are induced
+stars even in the original graph \(G\). Using different shade palettes
+for different indices colors \(S\setminus R\) with at most
+\(2q_\tau(a)\) colors.
+
+Apply the induction hypothesis to \(R\), keeping the same ambient graph
+\(G\). Every edge of \(R\) still lies in at most \(\tau\) ambient
+triangles, and \(a(R)\leq b<a\) for \(a\geq2\). Its ambient-valid
+coloring with at most \(f_\tau(b)\) new colors is disjoint in palette
+from the preceding shades. The result is an ambient-valid coloring of
+all of \(S\). This proves the second term of (2), and finishes the
+induction. \(\square\)
+
+\subsubsection{5.5. Explicit asymptotics}\label{explicit-asymptotics}
+
+Put \(L=\lceil\log_5 a\rceil\) for \(a\geq1\). If \(a_0=a\) and
+\(a_{j+1}=\lceil a_j/5\rceil\), then \(a_j=\lceil a/5^j\rceil\) and
+\(a_L=1\). Consequently
+
+\[
+\sum_{j=0}^{L-1}a_j
+\leq\frac54a+L.
+\]
+
+Dropping the minimum in the second term of (2) and iterating gives
+
+\[
+\begin{split}
+f_1(a)&\leq \frac52a+2L+3,\\
+f_\tau(a)&\leq \frac52a+2(\tau+1)L+\tau+2
+\quad(\tau\geq2).
+\end{split} \tag{3}
+\]
+
+The formula is valid at \(a=1\) as well. In particular for every fixed
+\(\tau\geq1\) the asymptotic coefficient is at most \(5/2\). For
+example, \(f_1(3)=9\), \(f_1(4)=11\), \(f_1(5)=13\), \(f_1(10)=26\); the
+recursive minimum is bounded above by \(3a\) for all \(a\), strictly
+improving the earlier general \(4a-2\) bound for every \(a\geq3\). For
+\(\tau\geq2\) the coefficient improvement from (3) holds for
+sufficiently large \(a\) with \(\tau\) fixed. One may of course also use
+any better applicable old bound. We make no assertion that \(f_\tau\) is
+optimal, that it gives coefficient two, or that the same leading
+coefficient holds without controlling triangle participation.
+
+\subsection{6. A triangle-sparse family outside the core
+hypotheses}\label{a-triangle-sparse-family-outside-the-core-hypotheses}
+
+The bounded-triangle estimate covers graphs that cannot have any of the
+properly colored peeling cores required in Sections 2--3. Here is one
+family with arbitrarily large maximum degree and acyclic chromatic
+number.
+
+Fix \(a\geq3\), put \(d=2a-1\), and take \(N>2a\) disjoint copies of
+\(K_{d,d}\). Add two nonadjacent vertices \(x,y\). In each block join
+\(x\) to one vertex of a designated bipartition side and \(y\) to a
+distinct vertex of that same side, with no other hub edges. Call the
+resulting bipartite graph \(J\). Its minimum degree is at least \(d\)
+and both hubs have degree \(N\).
+
+Each block has arboricity \(a\). In fact for \(1\leq r,s\leq d\) the
+ratio \(rs/(r+s-1)\) is nondecreasing in both variables and its maximum
+\(d^2/(2d-1)\) lies strictly between \(a-1\) and \(a\). If a vertex
+subset intersects a block in a nonempty set \(W\), the internal edges
+there are at most \(a(|W|-1)\). When at least one hub is present there
+are at most two extra hub incidences per intersected block, so the sum
+is at most \(a\sum|W|\) and hence at most \(a(|V'|-1)\) for the entire
+subset \(V'\). If neither hub is present, sum the usual block arboricity
+inequalities. This proves \(\operatorname{arb}(J)=a\). It is also
+\((2a-1)\)-degenerate, as follows from its arboricity, and the lower
+bound on degeneracy follows from the minimum degree of the base.
+
+Choose one existing edge of \(J\) and add a new vertex joined exactly to
+its endpoints, making a triangle. Select one vertex from the opposite
+bipartition side in each block, forming an independent set \(W_0\) of
+size \(N\). For each pair in \(W_0\) add a distinct vertex joined
+exactly to that pair. These insertions each use two preceding neighbors
+and preserve the ordinary arboricity bound. The final graph is connected
+and triangular. It has exactly one triangle, so every edge lies in at
+most one triangle. Arboricity is still \(a\), degeneracy is exactly
+\(2a-1\), and its acyclic chromatic number tends to infinity with \(N\),
+by the same one-subdivision argument as in Section 4. The old
+triangle-free theorem is not directly applicable to the triangular
+graph, its acyclic-chromatic upper bound is unbounded in this family,
+and its known degeneracy bound is \(4a-2\). This is a scope witness, not
+a sharpness example for (2): deleting the single triangle tip leaves a
+triangle-free graph, so its two incident edges can receive two fresh
+colors, giving the separate bound \(2a+2\) for this particular family.
+
+Moreover, any induced core from which the graph is obtained by adding
+vertices with at most \(a\) preceding neighbors must contain all
+vertices of \(J\). Otherwise the last inserted vertex of \(J\) outside
+that core has all its at least \(d>a\) neighbors in \(J\) preceding it,
+a contradiction. Such a core has a vertex of degree at least \(N>2a\),
+so it cannot admit a proper \(2a\)-edge-coloring. This separates the
+triangle-multiplicity result from both core hypotheses.
+
+\subsection{7. Scope, priority and finite
+verification}\label{scope-priority-and-finite-verification}
+
+The results proved here are sufficient structural conditions for the
+specified conjecture and a distinct quantitative upper bound under a
+bounded ambient triangle multiplicity. They leave the general \(2a\)
+upper bound open. The exact lower-bound gadget and the general
+degeneracy, acyclic-chromatic and triangle-free results credited in
+Sections 1 and 4 precede this note. The Hall matching, forest
+orientation, bipartite edge-coloring, and matroid transversal
+ingredients are standard; the claims concern their particular
+applications and combination for core extensions and the recursive
+ambient-valid coloring.
+
+The numbered statement and definitions were checked against the final
+publisher version of {[}1{]} and the earlier preprint {[}2{]}. Bounded
+searches for these exact core-extension conditions and for weak induced
+arboricity with bounded edge triangle multiplicity, including the
+odd-cycle recursion, did not locate a prior statement of the results
+proved here. Related notions include induced forests with globally
+induced color classes, injective edge-coloring, and generalized cycle
+color counts; none is substituted for the weak-component definition
+here. This is a bounded priority check, not an assertion of absolute
+priority, formal peer review, or proof of an adjacent conjecture.
+
+The accompanying Python 3 program uses only the standard library. It
+checks finite ordered extensions in both invariants, the special \(k=3\)
+core case, small exact first-index and odd-cycle representatives, the
+fixed-ambient sibling chord issue, recurrence bounds by integer
+arithmetic, and graph invariants for finite two-hub witnesses. The
+backtracking and enumerations are illustrations, not the proof of any
+infinite statement. The complete mathematical arguments are above. Run:
+
+\begin{verbatim}
+python3 verify.py
+\end{verbatim}
+
+The expected stdout is in verification.txt. For reproducibility, the
+complete verifier follows.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{"""Exact finite checks for the structural strong{-}arboricity bounds."""}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations, product}
+\ImportTok{from}\NormalTok{ random }\ImportTok{import}\NormalTok{ Random}
+
+
+\KeywordTok{def}\NormalTok{ edge(u, v):}
+    \ControlFlowTok{assert}\NormalTok{ u }\OperatorTok{!=}\NormalTok{ v}
+    \ControlFlowTok{return} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{((u, v)))}
+
+
+\KeywordTok{def}\NormalTok{ neighbors(E, v):}
+    \ControlFlowTok{return}\NormalTok{ \{b }\ControlFlowTok{if}\NormalTok{ a }\OperatorTok{==}\NormalTok{ v }\ControlFlowTok{else}\NormalTok{ a }\ControlFlowTok{for}\NormalTok{ a, b }\KeywordTok{in}\NormalTok{ E }\ControlFlowTok{if}\NormalTok{ v }\KeywordTok{in}\NormalTok{ (a, b)\}}
+
+
+\KeywordTok{def}\NormalTok{ component(E, v):}
+\NormalTok{    W, todo }\OperatorTok{=}\NormalTok{ \{v\}, [v]}
+    \ControlFlowTok{while}\NormalTok{ todo:}
+\NormalTok{        x }\OperatorTok{=}\NormalTok{ todo.pop()}
+        \ControlFlowTok{for}\NormalTok{ y }\KeywordTok{in}\NormalTok{ neighbors(E, x) }\OperatorTok{{-}}\NormalTok{ W:}
+\NormalTok{            W.add(y)}
+\NormalTok{            todo.append(y)}
+    \ControlFlowTok{return}\NormalTok{ W}
+
+
+\KeywordTok{def}\NormalTok{ check(E, C, q, star}\OperatorTok{=}\VariableTok{False}\NormalTok{, ambient}\OperatorTok{=}\VariableTok{None}\NormalTok{):}
+    \ControlFlowTok{if}\NormalTok{ ambient }\KeywordTok{is} \VariableTok{None}\NormalTok{:}
+\NormalTok{        ambient}\OperatorTok{=}\NormalTok{E}
+    \ControlFlowTok{assert} \BuiltInTok{set}\NormalTok{(C) }\OperatorTok{==}\NormalTok{ E }\KeywordTok{and} \BuiltInTok{all}\NormalTok{(}\DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ c }\OperatorTok{\textless{}}\NormalTok{ q }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ C.values())}
+    \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(q):}
+\NormalTok{        F }\OperatorTok{=}\NormalTok{ \{e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E }\ControlFlowTok{if}\NormalTok{ C[e] }\OperatorTok{==}\NormalTok{ c\}}
+\NormalTok{        todo }\OperatorTok{=} \BuiltInTok{set}\NormalTok{().union(}\OperatorTok{*}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{set}\NormalTok{, F)) }\ControlFlowTok{if}\NormalTok{ F }\ControlFlowTok{else} \BuiltInTok{set}\NormalTok{()}
+        \ControlFlowTok{while}\NormalTok{ todo:}
+\NormalTok{            W }\OperatorTok{=}\NormalTok{ component(F, }\BuiltInTok{min}\NormalTok{(todo))}
+\NormalTok{            todo }\OperatorTok{{-}=}\NormalTok{ W}
+\NormalTok{            induced }\OperatorTok{=}\NormalTok{ \{e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ ambient }\ControlFlowTok{if} \BuiltInTok{set}\NormalTok{(e) }\OperatorTok{\textless{}=}\NormalTok{ W\}}
+\NormalTok{            same }\OperatorTok{=}\NormalTok{ \{e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ F }\ControlFlowTok{if} \BuiltInTok{set}\NormalTok{(e) }\OperatorTok{\textless{}=}\NormalTok{ W\}}
+            \ControlFlowTok{assert}\NormalTok{ induced }\OperatorTok{==}\NormalTok{ same }\KeywordTok{and} \BuiltInTok{len}\NormalTok{(same) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(W) }\OperatorTok{{-}} \DecValTok{1}
+            \ControlFlowTok{if}\NormalTok{ star:}
+                \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{len}\NormalTok{(neighbors(same, x)) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ W) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(W)}\OperatorTok{{-}}\DecValTok{1}
+
+
+\KeywordTok{def}\NormalTok{ clique\_seed(k):}
+    \CommentTok{\# Round{-}robin matchings of K\_(2k), and a balanced orientation.}
+\NormalTok{    m }\OperatorTok{=} \DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{{-}}\DecValTok{1}
+\NormalTok{    C, O }\OperatorTok{=}\NormalTok{ \{\}, \{\}}
+    \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m):}
+\NormalTok{        C[edge(c,m)] }\OperatorTok{=}\NormalTok{ c}
+        \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{,k):}
+\NormalTok{            C[edge((c}\OperatorTok{+}\NormalTok{j)}\OperatorTok{\%}\NormalTok{m,(c}\OperatorTok{{-}}\NormalTok{j)}\OperatorTok{\%}\NormalTok{m)] }\OperatorTok{=}\NormalTok{ c}
+    \ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ C:}
+        \ControlFlowTok{if}\NormalTok{ v }\OperatorTok{==}\NormalTok{ m:}
+\NormalTok{            O[(u,v)] }\OperatorTok{=}\NormalTok{ (v,u) }\ControlFlowTok{if}\NormalTok{ u }\OperatorTok{\textless{}}\NormalTok{ k }\ControlFlowTok{else}\NormalTok{ (u,v)}
+        \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{            O[(u,v)] }\OperatorTok{=}\NormalTok{ (u,v) }\ControlFlowTok{if}\NormalTok{ (v}\OperatorTok{{-}}\NormalTok{u)}\OperatorTok{\%}\NormalTok{m }\OperatorTok{\textless{}}\NormalTok{ k }\ControlFlowTok{else}\NormalTok{ (v,u)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(C) }\OperatorTok{==}\NormalTok{ k}\OperatorTok{*}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k):}
+        \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(x}\OperatorTok{==}\NormalTok{u }\ControlFlowTok{for}\NormalTok{ x,y }\KeywordTok{in}\NormalTok{ O.values()) }\OperatorTok{\textless{}=}\NormalTok{ k}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(\{C[e] }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ C }\ControlFlowTok{if}\NormalTok{ u }\KeywordTok{in}\NormalTok{ e\}) }\OperatorTok{==} \DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{{-}}\DecValTok{1}
+    \ControlFlowTok{return}\NormalTok{ C,O}
+
+
+\KeywordTok{def}\NormalTok{ distinct(lists):}
+    \KeywordTok{def}\NormalTok{ rec(i, used):}
+        \ControlFlowTok{if}\NormalTok{ i }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(lists):}
+            \ControlFlowTok{return}\NormalTok{ []}
+        \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(lists[i]}\OperatorTok{{-}}\NormalTok{used):}
+\NormalTok{            tail }\OperatorTok{=}\NormalTok{ rec(i}\OperatorTok{+}\DecValTok{1}\NormalTok{, used}\OperatorTok{|}\NormalTok{\{c\})}
+            \ControlFlowTok{if}\NormalTok{ tail }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{:}
+                \ControlFlowTok{return}\NormalTok{ [c]}\OperatorTok{+}\NormalTok{tail}
+        \ControlFlowTok{return} \VariableTok{None}
+\NormalTok{    out}\OperatorTok{=}\NormalTok{rec(}\DecValTok{0}\NormalTok{,}\BuiltInTok{set}\NormalTok{())}
+    \ControlFlowTok{assert}\NormalTok{ out }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{, lists}
+    \ControlFlowTok{return}\NormalTok{ out}
+
+
+\KeywordTok{def}\NormalTok{ acyclic(arcs, W):}
+\NormalTok{    W}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(W)}
+    \ControlFlowTok{while}\NormalTok{ W:}
+\NormalTok{        src}\OperatorTok{=}\NormalTok{[v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ W }\ControlFlowTok{if} \KeywordTok{not} \BuiltInTok{any}\NormalTok{(y}\OperatorTok{==}\NormalTok{v }\KeywordTok{and}\NormalTok{ x }\KeywordTok{in}\NormalTok{ W }\ControlFlowTok{for}\NormalTok{ x,y }\KeywordTok{in}\NormalTok{ arcs)]}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ src:}
+            \ControlFlowTok{return} \VariableTok{False}
+\NormalTok{        W.remove(src[}\DecValTok{0}\NormalTok{])}
+    \ControlFlowTok{return} \VariableTok{True}
+
+
+\KeywordTok{def}\NormalTok{ extend(k, Ns, oriented}\OperatorTok{=}\VariableTok{False}\NormalTok{, allow\_k3}\OperatorTok{=}\VariableTok{False}\NormalTok{):}
+\NormalTok{    C,O}\OperatorTok{=}\NormalTok{clique\_seed(k)}
+\NormalTok{    H}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k))}
+\NormalTok{    P}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{if}\NormalTok{ oriented:}
+        \ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ H:}
+\NormalTok{            P[u]}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k))}\OperatorTok{{-}}\NormalTok{\{C[e] }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ O }\ControlFlowTok{if}\NormalTok{ O[e][}\DecValTok{0}\NormalTok{]}\OperatorTok{==}\NormalTok{u\}}
+            \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(P[u])}\OperatorTok{\textgreater{}=}\NormalTok{k}
+    \ControlFlowTok{for}\NormalTok{ x,N }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(Ns,}\DecValTok{2}\OperatorTok{*}\NormalTok{k):}
+\NormalTok{        N}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(N)}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(N)}\OperatorTok{\textless{}=}\NormalTok{k }\KeywordTok{and} \BuiltInTok{all}\NormalTok{(v}\OperatorTok{\textless{}}\NormalTok{x }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ N)}
+        \ControlFlowTok{if}\NormalTok{ oriented:}
+            \ControlFlowTok{assert}\NormalTok{ acyclic(}\BuiltInTok{list}\NormalTok{(O.values()),N)}
+\NormalTok{            W}\OperatorTok{=}\BuiltInTok{sorted}\NormalTok{(N)}
+\NormalTok{            L}\OperatorTok{=}\NormalTok{[P[v]}\OperatorTok{{-}}\NormalTok{\{C[e] }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ O }\ControlFlowTok{if}\NormalTok{ O[e][}\DecValTok{1}\NormalTok{]}\OperatorTok{==}\NormalTok{v }\KeywordTok{and}\NormalTok{ O[e][}\DecValTok{0}\NormalTok{] }\KeywordTok{in}\NormalTok{ N\}}
+               \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ W]}
+\NormalTok{            cols}\OperatorTok{=}\NormalTok{distinct(L)}
+        \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{            A,B}\OperatorTok{=}\BuiltInTok{sorted}\NormalTok{(N}\OperatorTok{\&}\NormalTok{H),}\BuiltInTok{sorted}\NormalTok{(N}\OperatorTok{{-}}\NormalTok{H)}
+\NormalTok{            t}\OperatorTok{=}\BuiltInTok{len}\NormalTok{(A)}
+\NormalTok{            h}\OperatorTok{=}\BuiltInTok{sum}\NormalTok{(}\BuiltInTok{len}\NormalTok{(neighbors(}\BuiltInTok{set}\NormalTok{(C),w)}\OperatorTok{\&}\NormalTok{H) }\ControlFlowTok{for}\NormalTok{ w }\KeywordTok{in}\NormalTok{ B)}
+            \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ t }\KeywordTok{or}\NormalTok{ h}\OperatorTok{\textless{}=}\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{t}\OperatorTok{+}\DecValTok{1} \KeywordTok{or}\NormalTok{ (allow\_k3 }\KeywordTok{and}\NormalTok{ k}\OperatorTok{==}\DecValTok{3}\NormalTok{)}
+\NormalTok{            L}\OperatorTok{=}\NormalTok{[]}
+            \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ A:}
+\NormalTok{                ok}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k))}
+                \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k):}
+\NormalTok{                    F}\OperatorTok{=}\NormalTok{\{e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ C }\ControlFlowTok{if}\NormalTok{ C[e]}\OperatorTok{==}\NormalTok{c\}}
+                    \ControlFlowTok{if}\NormalTok{ component(F,v)}\OperatorTok{\&}\NormalTok{(N}\OperatorTok{{-}}\NormalTok{\{v\}):}
+\NormalTok{                        ok.discard(c)}
+\NormalTok{                L.append(ok)}
+\NormalTok{            cols}\OperatorTok{=}\NormalTok{distinct(L)}
+            \ControlFlowTok{for}\NormalTok{ i,w }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(B):}
+\NormalTok{                ban}\OperatorTok{=}\NormalTok{\{C[edge(w,z)] }\ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in}\NormalTok{ B[i}\OperatorTok{+}\DecValTok{1}\NormalTok{:] }\ControlFlowTok{if}\NormalTok{ edge(w,z) }\KeywordTok{in}\NormalTok{ C\}}
+\NormalTok{                options}\OperatorTok{=}\NormalTok{P[w]}\OperatorTok{{-}}\NormalTok{ban}\OperatorTok{{-}}\BuiltInTok{set}\NormalTok{(cols)}
+                \ControlFlowTok{assert}\NormalTok{ options}
+\NormalTok{                cols.append(}\BuiltInTok{min}\NormalTok{(options))}
+\NormalTok{            W}\OperatorTok{=}\NormalTok{A}\OperatorTok{+}\NormalTok{B}
+        \ControlFlowTok{for}\NormalTok{ v,c }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(W,cols):}
+\NormalTok{            e}\OperatorTok{=}\NormalTok{edge(v,x)}
+\NormalTok{            C[e]}\OperatorTok{=}\NormalTok{c}
+\NormalTok{            O[e]}\OperatorTok{=}\NormalTok{(x,v)}
+\NormalTok{        P[x]}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k))}\OperatorTok{{-}}\BuiltInTok{set}\NormalTok{(cols)}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(P[x])}\OperatorTok{\textgreater{}=}\NormalTok{k}
+\NormalTok{        check(}\BuiltInTok{set}\NormalTok{(C),C,}\DecValTok{2}\OperatorTok{*}\NormalTok{k,oriented)}
+    \ControlFlowTok{return} \BuiltInTok{len}\NormalTok{(Ns)}
+
+
+\KeywordTok{def}\NormalTok{ slot\_indices(arcs, G, a):}
+    \CommentTok{\# The merged{-}slot bipartite edge{-}coloring constraints, for tau=1.}
+    \CommentTok{\# Finite check by exact backtracking (the proof uses Konig\textquotesingle{}s theorem).}
+\NormalTok{    arcs}\OperatorTok{=}\BuiltInTok{sorted}\NormalTok{(arcs)}
+\NormalTok{    n}\OperatorTok{=}\BuiltInTok{len}\NormalTok{(arcs)}
+\NormalTok{    A}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(arcs)}
+\NormalTok{    adj}\OperatorTok{=}\NormalTok{[}\BuiltInTok{set}\NormalTok{() }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in}\NormalTok{ arcs]}
+    \KeywordTok{def}\NormalTok{ conflict(i,j):}
+        \ControlFlowTok{if}\NormalTok{ i}\OperatorTok{!=}\NormalTok{j:}
+\NormalTok{            adj[i].add(j)}\OperatorTok{;}\NormalTok{ adj[j].add(i)}
+    \ControlFlowTok{for}\NormalTok{ i,(x,y) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(arcs):}
+        \ControlFlowTok{for}\NormalTok{ j,(z,w) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(arcs[:i]):}
+            \ControlFlowTok{if}\NormalTok{ x}\OperatorTok{==}\NormalTok{z }\KeywordTok{or}\NormalTok{ (y}\OperatorTok{==}\NormalTok{w }\KeywordTok{and}\NormalTok{ edge(x,z) }\KeywordTok{in}\NormalTok{ G):}
+\NormalTok{                conflict(i,j)}
+\NormalTok{    seen}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ x,y }\KeywordTok{in}\NormalTok{ arcs:}
+        \ControlFlowTok{for}\NormalTok{ z,w }\KeywordTok{in}\NormalTok{ arcs:}
+            \ControlFlowTok{if}\NormalTok{ z}\OperatorTok{==}\NormalTok{y }\KeywordTok{and}\NormalTok{ w}\OperatorTok{!=}\NormalTok{x }\KeywordTok{and}\NormalTok{ (w,x) }\KeywordTok{in}\NormalTok{ A:}
+\NormalTok{                T}\OperatorTok{=}\BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(((x,y),(y,w),(w,x))))}
+\NormalTok{                seen.add(T)}
+    \ControlFlowTok{for}\NormalTok{ T }\KeywordTok{in}\NormalTok{ seen:}
+\NormalTok{        i,j}\OperatorTok{=}\BuiltInTok{map}\NormalTok{(arcs.index,T[:}\DecValTok{2}\NormalTok{])}
+\NormalTok{        conflict(i,j)}
+\NormalTok{    cols}\OperatorTok{=}\NormalTok{[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{]}\OperatorTok{*}\NormalTok{n}
+    \KeywordTok{def}\NormalTok{ rec():}
+        \ControlFlowTok{if} \OperatorTok{{-}}\DecValTok{1} \KeywordTok{not} \KeywordTok{in}\NormalTok{ cols:}
+            \ControlFlowTok{return} \VariableTok{True}
+\NormalTok{        i}\OperatorTok{=}\BuiltInTok{max}\NormalTok{((i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ cols[i]}\OperatorTok{\textless{}}\DecValTok{0}\NormalTok{),}
+\NormalTok{              key}\OperatorTok{=}\KeywordTok{lambda}\NormalTok{ i:(}\BuiltInTok{len}\NormalTok{(\{cols[j] }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ adj[i] }\ControlFlowTok{if}\NormalTok{ cols[j]}\OperatorTok{\textgreater{}=}\DecValTok{0}\NormalTok{\}),}
+                            \BuiltInTok{len}\NormalTok{(adj[i]),}\OperatorTok{{-}}\NormalTok{i))}
+        \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(a):}
+            \ControlFlowTok{if} \BuiltInTok{all}\NormalTok{(cols[j]}\OperatorTok{!=}\NormalTok{c }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ adj[i]):}
+\NormalTok{                cols[i]}\OperatorTok{=}\NormalTok{c}
+                \ControlFlowTok{if}\NormalTok{ rec():}
+                    \ControlFlowTok{return} \VariableTok{True}
+\NormalTok{                cols[i]}\OperatorTok{={-}}\DecValTok{1}
+        \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{assert}\NormalTok{ rec()}
+    \ControlFlowTok{return} \BuiltInTok{dict}\NormalTok{(}\BuiltInTok{zip}\NormalTok{(arcs,cols))}
+
+
+\KeywordTok{def}\NormalTok{ general\_indices(A,G,a,tau):}
+\NormalTok{    arcs}\OperatorTok{=}\BuiltInTok{sorted}\NormalTok{(A)}
+\NormalTok{    C}\OperatorTok{=}\NormalTok{\{e:}\BuiltInTok{set}\NormalTok{() }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ arcs\}}
+    \KeywordTok{def}\NormalTok{ pair(e,f):}
+\NormalTok{        C[e].add(f)}\OperatorTok{;}\NormalTok{ C[f].add(e)}
+    \ControlFlowTok{for}\NormalTok{ (u,v),(w,z) }\KeywordTok{in}\NormalTok{ combinations(arcs,}\DecValTok{2}\NormalTok{):}
+        \ControlFlowTok{if}\NormalTok{ u}\OperatorTok{==}\NormalTok{w }\KeywordTok{or}\NormalTok{ (v}\OperatorTok{==}\NormalTok{z }\KeywordTok{and}\NormalTok{ edge(u,w) }\KeywordTok{in}\NormalTok{ G):}
+\NormalTok{            pair((u,v),(w,z))}
+\NormalTok{    T}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ arcs:}
+        \ControlFlowTok{for}\NormalTok{ w,z }\KeywordTok{in}\NormalTok{ arcs:}
+            \ControlFlowTok{if}\NormalTok{ w}\OperatorTok{==}\NormalTok{v }\KeywordTok{and}\NormalTok{ z}\OperatorTok{!=}\NormalTok{u }\KeywordTok{and}\NormalTok{ (z,u) }\KeywordTok{in}\NormalTok{ A:}
+\NormalTok{                T.add(}\BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(((u,v),(v,z),(z,u)))))}
+    \ControlFlowTok{for}\NormalTok{ e,f,g }\KeywordTok{in}\NormalTok{ T:}
+\NormalTok{        pair(e,f)}
+    \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{len}\NormalTok{,C.values()))}\OperatorTok{\textless{}=}\NormalTok{a}\OperatorTok{{-}}\DecValTok{1}\OperatorTok{+}\NormalTok{tau}
+\NormalTok{    cols}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ arcs:}
+\NormalTok{        cols[e]}\OperatorTok{=}\BuiltInTok{min}\NormalTok{(}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(a}\OperatorTok{+}\NormalTok{tau))}\OperatorTok{{-}}\NormalTok{\{cols[f] }\ControlFlowTok{for}\NormalTok{ f }\KeywordTok{in}\NormalTok{ C[e] }\ControlFlowTok{if}\NormalTok{ f }\KeywordTok{in}\NormalTok{ cols\})}
+    \ControlFlowTok{return}\NormalTok{ cols}
+
+
+\KeywordTok{def}\NormalTok{ odd\_cycles(I):}
+\NormalTok{    cycles}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}
+\NormalTok{    nxt}\OperatorTok{=}\BuiltInTok{dict}\NormalTok{(I)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(nxt)}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(I)}
+    \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ nxt:}
+\NormalTok{        path}\OperatorTok{=}\NormalTok{[]}
+        \ControlFlowTok{while}\NormalTok{ x }\KeywordTok{in}\NormalTok{ nxt }\KeywordTok{and}\NormalTok{ x }\KeywordTok{not} \KeywordTok{in}\NormalTok{ path:}
+\NormalTok{            path.append(x)}\OperatorTok{;}\NormalTok{ x}\OperatorTok{=}\NormalTok{nxt[x]}
+        \ControlFlowTok{if}\NormalTok{ x }\KeywordTok{in}\NormalTok{ path:}
+\NormalTok{            V}\OperatorTok{=}\NormalTok{path[path.index(x):]}
+            \ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(V)}\OperatorTok{\%}\DecValTok{2}\NormalTok{:}
+\NormalTok{                cycles.add(}\BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{((v,nxt[v]) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ V)))}
+    \ControlFlowTok{return} \BuiltInTok{sorted}\NormalTok{(cycles)}
+
+
+\KeywordTok{def}\NormalTok{ is\_forest(E):}
+\NormalTok{    seen}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{().union(}\OperatorTok{*}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{set}\NormalTok{,E))) }\ControlFlowTok{if}\NormalTok{ E }\ControlFlowTok{else}\NormalTok{ []:}
+        \ControlFlowTok{if}\NormalTok{ v }\KeywordTok{not} \KeywordTok{in}\NormalTok{ seen:}
+\NormalTok{            W}\OperatorTok{=}\NormalTok{component(E,v)}\OperatorTok{;}\NormalTok{seen}\OperatorTok{|=}\NormalTok{W}
+            \ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(}\BuiltInTok{set}\NormalTok{(e)}\OperatorTok{\textless{}=}\NormalTok{W }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E)}\OperatorTok{!=}\BuiltInTok{len}\NormalTok{(W)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{:}
+                \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \VariableTok{True}
+
+
+\KeywordTok{def}\NormalTok{ forest\_shades(G,E,tau):}
+    \ControlFlowTok{assert}\NormalTok{ is\_forest(E)}
+\NormalTok{    seen}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}\OperatorTok{;}\NormalTok{ C}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{().union(}\OperatorTok{*}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{set}\NormalTok{,E))) }\ControlFlowTok{if}\NormalTok{ E }\ControlFlowTok{else}\NormalTok{ []:}
+        \ControlFlowTok{if}\NormalTok{ r }\KeywordTok{in}\NormalTok{ seen:}
+            \ControlFlowTok{continue}
+\NormalTok{        seen.add(r)}
+\NormalTok{        todo}\OperatorTok{=}\NormalTok{[(r,}\VariableTok{None}\NormalTok{,}\VariableTok{None}\NormalTok{)]}
+        \ControlFlowTok{while}\NormalTok{ todo:}
+\NormalTok{            u,p,c}\OperatorTok{=}\NormalTok{todo.pop()}
+\NormalTok{            children}\OperatorTok{=}\BuiltInTok{sorted}\NormalTok{(neighbors(E,u)}\OperatorTok{{-}}\NormalTok{(\{p\} }\ControlFlowTok{if}\NormalTok{ p }\KeywordTok{is} \KeywordTok{not} \VariableTok{None} \ControlFlowTok{else} \BuiltInTok{set}\NormalTok{()))}
+\NormalTok{            used}\OperatorTok{=}\NormalTok{\{\}}
+            \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ children:}
+\NormalTok{                ban}\OperatorTok{=}\NormalTok{\{c\}}\OperatorTok{|}\NormalTok{\{used[w] }\ControlFlowTok{for}\NormalTok{ w }\KeywordTok{in}\NormalTok{ used }\ControlFlowTok{if}\NormalTok{ edge(v,w) }\KeywordTok{in}\NormalTok{ G\}}
+\NormalTok{                q}\OperatorTok{=}\BuiltInTok{min}\NormalTok{(}\BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(tau}\OperatorTok{+}\DecValTok{2}\NormalTok{))}\OperatorTok{{-}}\NormalTok{ban)}
+\NormalTok{                C[edge(u,v)]}\OperatorTok{=}\NormalTok{q}
+\NormalTok{                used[v]}\OperatorTok{=}\NormalTok{q}
+\NormalTok{                seen.add(v)}
+\NormalTok{                todo.append((v,u,q))}
+    \ControlFlowTok{return}\NormalTok{ C}
+
+
+\KeywordTok{def}\NormalTok{ functional\_shades(A):}
+\NormalTok{    nxt}\OperatorTok{=}\BuiltInTok{dict}\NormalTok{(A)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(nxt)}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(A)}
+\NormalTok{    D}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(A):}
+        \ControlFlowTok{if}\NormalTok{ u }\KeywordTok{in}\NormalTok{ D:}
+            \ControlFlowTok{continue}
+\NormalTok{        path}\OperatorTok{=}\NormalTok{[]}
+        \ControlFlowTok{while}\NormalTok{ u }\KeywordTok{in}\NormalTok{ nxt }\KeywordTok{and}\NormalTok{ u }\KeywordTok{not} \KeywordTok{in}\NormalTok{ path }\KeywordTok{and}\NormalTok{ u }\KeywordTok{not} \KeywordTok{in}\NormalTok{ D:}
+\NormalTok{            path.append(u)}\OperatorTok{;}\NormalTok{u}\OperatorTok{=}\NormalTok{nxt[u]}
+        \ControlFlowTok{if}\NormalTok{ u }\KeywordTok{in}\NormalTok{ path:}
+\NormalTok{            i}\OperatorTok{=}\NormalTok{path.index(u)}
+            \ControlFlowTok{assert}\NormalTok{ (}\BuiltInTok{len}\NormalTok{(path)}\OperatorTok{{-}}\NormalTok{i)}\OperatorTok{\%}\DecValTok{2}\OperatorTok{==}\DecValTok{0}
+            \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(i,}\BuiltInTok{len}\NormalTok{(path)):}
+\NormalTok{                D[path[j]]}\OperatorTok{=}\NormalTok{(j}\OperatorTok{{-}}\NormalTok{i)}\OperatorTok{\%}\DecValTok{2}
+\NormalTok{            path}\OperatorTok{=}\NormalTok{path[:i]}
+\NormalTok{        c}\OperatorTok{=}\NormalTok{D.get(u,}\DecValTok{1}\NormalTok{)}
+        \ControlFlowTok{for}\NormalTok{ w }\KeywordTok{in} \BuiltInTok{reversed}\NormalTok{(path):}
+\NormalTok{            c}\OperatorTok{=}\DecValTok{1}\OperatorTok{{-}}\NormalTok{c}\OperatorTok{;}\NormalTok{D[w]}\OperatorTok{=}\NormalTok{c}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(v }\KeywordTok{not} \KeywordTok{in}\NormalTok{ nxt }\KeywordTok{or}\NormalTok{ D[u]}\OperatorTok{!=}\NormalTok{D[v] }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ A)}
+    \ControlFlowTok{return}\NormalTok{ \{(u,v):D[u] }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ A\}}
+
+
+\KeywordTok{def}\NormalTok{ triangle\_test():}
+    \CommentTok{\# Two odd directed cycles, one directed triangle; one even cycle.}
+\NormalTok{    V}\OperatorTok{=}\NormalTok{[[}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{,}\DecValTok{4}\NormalTok{],[}\DecValTok{4}\NormalTok{,}\DecValTok{5}\NormalTok{,}\DecValTok{6}\NormalTok{,}\DecValTok{7}\NormalTok{,}\DecValTok{8}\NormalTok{],[}\DecValTok{8}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{10}\NormalTok{],[}\DecValTok{11}\NormalTok{,}\DecValTok{12}\NormalTok{,}\DecValTok{13}\NormalTok{,}\DecValTok{14}\NormalTok{]]}
+\NormalTok{    A}\OperatorTok{=}\NormalTok{\{(v[i],v[(i}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{\%}\BuiltInTok{len}\NormalTok{(v)]) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ V }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(v))\}}
+\NormalTok{    G}\OperatorTok{=}\NormalTok{\{edge(}\OperatorTok{*}\NormalTok{e) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ A\}}
+\NormalTok{    Aidx}\OperatorTok{=}\NormalTok{slot\_indices(A,G,}\DecValTok{2}\NormalTok{)}
+\NormalTok{    cycles}\OperatorTok{=}\NormalTok{[]}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{):}
+\NormalTok{        I}\OperatorTok{=}\NormalTok{[e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{if}\NormalTok{ Aidx[e]}\OperatorTok{==}\NormalTok{i]}
+\NormalTok{        cy}\OperatorTok{=}\NormalTok{odd\_cycles(I)}
+        \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{len}\NormalTok{(c)}\OperatorTok{\textgreater{}=}\DecValTok{5} \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ cy)}
+\NormalTok{        cycles.extend(cy)}
+\NormalTok{    R}\OperatorTok{=}\BuiltInTok{next}\NormalTok{(}\BuiltInTok{set}\NormalTok{(T) }\ControlFlowTok{for}\NormalTok{ T }\KeywordTok{in}\NormalTok{ product(}\OperatorTok{*}\NormalTok{cycles)}
+           \ControlFlowTok{if}\NormalTok{ is\_forest(\{edge(}\OperatorTok{*}\NormalTok{e) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ T\}))}
+\NormalTok{    C}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{):}
+\NormalTok{        I}\OperatorTok{=}\NormalTok{[e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{if}\NormalTok{ Aidx[e]}\OperatorTok{==}\NormalTok{i }\KeywordTok{and}\NormalTok{ e }\KeywordTok{not} \KeywordTok{in}\NormalTok{ R]}
+        \ControlFlowTok{for}\NormalTok{ e,c }\KeywordTok{in}\NormalTok{ functional\_shades(I).items():}
+\NormalTok{            C[edge(}\OperatorTok{*}\NormalTok{e)]}\OperatorTok{=}\DecValTok{2}\OperatorTok{*}\NormalTok{i}\OperatorTok{+}\NormalTok{c}
+    \ControlFlowTok{for}\NormalTok{ e,c }\KeywordTok{in}\NormalTok{ forest\_shades(G,\{edge(}\OperatorTok{*}\NormalTok{e) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ R\},}\DecValTok{1}\NormalTok{).items():}
+\NormalTok{        C[e]}\OperatorTok{=}\DecValTok{4}\OperatorTok{+}\NormalTok{c}
+\NormalTok{    check(G,C,}\DecValTok{7}\NormalTok{,}\VariableTok{True}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ cycles}
+    \CommentTok{\# A fixed{-}ambient forest: the missing edge is a chord.}
+\NormalTok{    E}\OperatorTok{=}\NormalTok{\{(}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{),(}\DecValTok{0}\NormalTok{,}\DecValTok{2}\NormalTok{),(}\DecValTok{0}\NormalTok{,}\DecValTok{3}\NormalTok{),(}\DecValTok{0}\NormalTok{,}\DecValTok{4}\NormalTok{)\}}
+\NormalTok{    G}\OperatorTok{=}\NormalTok{E}\OperatorTok{|}\NormalTok{\{(}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{),(}\DecValTok{3}\NormalTok{,}\DecValTok{4}\NormalTok{)\}}
+\NormalTok{    C}\OperatorTok{=}\NormalTok{forest\_shades(G,E,}\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ C[(}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{)]}\OperatorTok{!=}\NormalTok{C[(}\DecValTok{0}\NormalTok{,}\DecValTok{2}\NormalTok{)] }\KeywordTok{and}\NormalTok{ C[(}\DecValTok{0}\NormalTok{,}\DecValTok{3}\NormalTok{)]}\OperatorTok{!=}\NormalTok{C[(}\DecValTok{0}\NormalTok{,}\DecValTok{4}\NormalTok{)]}
+\NormalTok{    check(E,C,}\DecValTok{3}\NormalTok{,}\VariableTok{True}\NormalTok{,G)}
+    \CommentTok{\# General triangle{-}multiplicity conflict bound on K4, tau=2.}
+\NormalTok{    E,O}\OperatorTok{=}\NormalTok{clique\_seed(}\DecValTok{2}\NormalTok{)}
+\NormalTok{    G}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(E)}\OperatorTok{;}\NormalTok{A}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(O.values())}
+\NormalTok{    I}\OperatorTok{=}\NormalTok{general\_indices(A,G,}\DecValTok{2}\NormalTok{,}\DecValTok{2}\NormalTok{)}
+\NormalTok{    C}\OperatorTok{=}\NormalTok{\{\}}
+    \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{4}\NormalTok{):}
+\NormalTok{        F}\OperatorTok{=}\NormalTok{[e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{if}\NormalTok{ I[e]}\OperatorTok{==}\NormalTok{j]}
+        \ControlFlowTok{assert}\NormalTok{ odd\_cycles(F)}\OperatorTok{==}\NormalTok{[]}
+        \ControlFlowTok{for}\NormalTok{ e,c }\KeywordTok{in}\NormalTok{ functional\_shades(F).items():}
+\NormalTok{            C[edge(}\OperatorTok{*}\NormalTok{e)]}\OperatorTok{=}\DecValTok{2}\OperatorTok{*}\NormalTok{j}\OperatorTok{+}\NormalTok{c}
+\NormalTok{    check(G,C,}\DecValTok{8}\NormalTok{,}\VariableTok{True}\NormalTok{)}
+    \ControlFlowTok{return} \BuiltInTok{len}\NormalTok{(cycles),}\BuiltInTok{len}\NormalTok{(R)}
+
+
+\KeywordTok{def}\NormalTok{ cap(a,tau):}
+    \ControlFlowTok{if}\NormalTok{ a}\OperatorTok{==}\DecValTok{1}\NormalTok{:}
+        \ControlFlowTok{return}\NormalTok{ tau}\OperatorTok{+}\DecValTok{2}
+\NormalTok{    q}\OperatorTok{=}\NormalTok{a }\ControlFlowTok{if}\NormalTok{ tau}\OperatorTok{==}\DecValTok{1} \ControlFlowTok{else}\NormalTok{ a}\OperatorTok{+}\NormalTok{tau}
+    \ControlFlowTok{return} \BuiltInTok{min}\NormalTok{(a}\OperatorTok{*}\NormalTok{(tau}\OperatorTok{+}\DecValTok{2}\NormalTok{),}\DecValTok{2}\OperatorTok{*}\NormalTok{q}\OperatorTok{+}\NormalTok{cap((a}\OperatorTok{+}\DecValTok{4}\NormalTok{)}\OperatorTok{//}\DecValTok{5}\NormalTok{,tau))}
+
+
+\KeywordTok{def}\NormalTok{ log5ceil(a):}
+\NormalTok{    l,p}\OperatorTok{=}\DecValTok{0}\NormalTok{,}\DecValTok{1}
+    \ControlFlowTok{while}\NormalTok{ p}\OperatorTok{\textless{}}\NormalTok{a:}
+\NormalTok{        l}\OperatorTok{+=}\DecValTok{1}\OperatorTok{;}\NormalTok{p}\OperatorTok{*=}\DecValTok{5}
+    \ControlFlowTok{return}\NormalTok{ l}
+
+
+\KeywordTok{def}\NormalTok{ witness(k,N):}
+\NormalTok{    d}\OperatorTok{=}\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{{-}}\DecValTok{1}
+    \CommentTok{\# The stronger two{-}hub triangle{-}sparse example.}
+\NormalTok{    x,y}\OperatorTok{=}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{N,}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{N}\OperatorTok{+}\DecValTok{1}
+\NormalTok{    E}\OperatorTok{=}\BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(N):}
+\NormalTok{        L}\OperatorTok{=}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{i,}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{i}\OperatorTok{+}\NormalTok{d)}
+\NormalTok{        R}\OperatorTok{=}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{i}\OperatorTok{+}\NormalTok{d,}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{(i}\OperatorTok{+}\DecValTok{1}\NormalTok{))}
+\NormalTok{        E.update(edge(u,v) }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ L }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ R)}
+\NormalTok{        E.update((edge(x,L[}\DecValTok{0}\NormalTok{]),edge(y,L[}\DecValTok{1}\NormalTok{])))}
+    \ControlFlowTok{assert} \BuiltInTok{min}\NormalTok{(}\BuiltInTok{len}\NormalTok{(neighbors(E,v)) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(y}\OperatorTok{+}\DecValTok{1}\NormalTok{))}\OperatorTok{\textgreater{}=}\NormalTok{d}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(neighbors(E,x))}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(neighbors(E,y))}\OperatorTok{==}\NormalTok{N}\OperatorTok{\textgreater{}}\DecValTok{2}\OperatorTok{*}\NormalTok{k}
+\NormalTok{    W}\OperatorTok{=}\NormalTok{[}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{*}\NormalTok{i}\OperatorTok{+}\NormalTok{d }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(N)]}
+\NormalTok{    z}\OperatorTok{=}\NormalTok{y}\OperatorTok{+}\DecValTok{1}\OperatorTok{;}\NormalTok{E}\OperatorTok{|=}\NormalTok{\{edge(}\DecValTok{0}\NormalTok{,z),edge(d,z)\}}
+    \ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ combinations(W,}\DecValTok{2}\NormalTok{):}
+\NormalTok{        z}\OperatorTok{+=}\DecValTok{1}\OperatorTok{;}\NormalTok{E}\OperatorTok{|=}\NormalTok{\{edge(u,z),edge(v,z)\}}
+    \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{len}\NormalTok{(neighbors(E,u)}\OperatorTok{\&}\NormalTok{neighbors(E,v)) }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in}\NormalTok{ E)}\OperatorTok{==}\DecValTok{1}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{,d}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{,d}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+            \ControlFlowTok{assert}\NormalTok{ r}\OperatorTok{*}\NormalTok{s}\OperatorTok{\textless{}=}\NormalTok{k}\OperatorTok{*}\NormalTok{(r}\OperatorTok{+}\NormalTok{s}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ d}\OperatorTok{*}\NormalTok{d}\OperatorTok{\textgreater{}}\NormalTok{(k}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{d}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{return} \BuiltInTok{len}\NormalTok{(E)}
+
+
+\NormalTok{rng}\OperatorTok{=}\NormalTok{Random(}\DecValTok{391}\NormalTok{)}
+\NormalTok{total}\OperatorTok{=}\DecValTok{0}
+\ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in}\NormalTok{ (}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{,}\DecValTok{4}\NormalTok{,}\DecValTok{5}\NormalTok{):}
+    \ControlFlowTok{for}\NormalTok{ trial }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{10}\NormalTok{):}
+\NormalTok{        Ns}\OperatorTok{=}\NormalTok{[]}
+\NormalTok{        C,O}\OperatorTok{=}\NormalTok{clique\_seed(k)}
+        \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k,}\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{12}\NormalTok{):}
+\NormalTok{            t}\OperatorTok{=}\BuiltInTok{min}\NormalTok{(}\DecValTok{2}\NormalTok{,rng.randrange(k}\OperatorTok{+}\DecValTok{1}\NormalTok{))}
+\NormalTok{            A}\OperatorTok{=}\NormalTok{rng.sample(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k),t)}
+\NormalTok{            s}\OperatorTok{=}\NormalTok{rng.randrange(}\BuiltInTok{min}\NormalTok{(k}\OperatorTok{{-}}\NormalTok{t,x}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{k)}\OperatorTok{+}\DecValTok{1}\NormalTok{)}
+\NormalTok{            B}\OperatorTok{=}\NormalTok{rng.sample(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{k,x),s)}
+\NormalTok{            Ns.append(A}\OperatorTok{+}\NormalTok{B)}
+\NormalTok{        total}\OperatorTok{+=}\NormalTok{extend(k,Ns)}
+\NormalTok{        total}\OperatorTok{+=}\NormalTok{extend(k,Ns,oriented}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+\CommentTok{\# k=3 special mixed step with two prior core{-}degree{-}three vertices.}
+\NormalTok{total}\OperatorTok{+=}\NormalTok{extend(}\DecValTok{3}\NormalTok{,[[}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{],[}\DecValTok{1}\NormalTok{,}\DecValTok{4}\NormalTok{,}\DecValTok{5}\NormalTok{],[}\DecValTok{0}\NormalTok{,}\DecValTok{6}\NormalTok{,}\DecValTok{7}\NormalTok{]],allow\_k3}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+\CommentTok{\# All{-}core attachment with acyclic predecessor orientation, then mixed}
+\CommentTok{\# high{-}core{-}degree neighbors (outside the uniform h\textless{}=2 sufficient case).}
+\NormalTok{total}\OperatorTok{+=}\NormalTok{extend(}\DecValTok{4}\NormalTok{,[[}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{],[}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{],[}\DecValTok{8}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{3}\NormalTok{]],oriented}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+\NormalTok{cycles,removed}\OperatorTok{=}\NormalTok{triangle\_test()}
+\NormalTok{bounds}\OperatorTok{=}\DecValTok{0}
+\ControlFlowTok{for}\NormalTok{ tau }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{,}\DecValTok{7}\NormalTok{):}
+    \ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{,}\DecValTok{501}\NormalTok{):}
+\NormalTok{        l}\OperatorTok{=}\NormalTok{log5ceil(a)}
+\NormalTok{        c}\OperatorTok{=}\NormalTok{cap(a,tau)}
+        \ControlFlowTok{assert}\NormalTok{ c}\OperatorTok{\textless{}=}\NormalTok{a}\OperatorTok{*}\NormalTok{(tau}\OperatorTok{+}\DecValTok{2}\NormalTok{)}
+        \ControlFlowTok{assert} \DecValTok{2}\OperatorTok{*}\NormalTok{c}\OperatorTok{\textless{}=}\DecValTok{5}\OperatorTok{*}\NormalTok{a}\OperatorTok{+}\DecValTok{4}\OperatorTok{*}\NormalTok{(tau}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{l}\OperatorTok{+}\DecValTok{2}\OperatorTok{*}\NormalTok{(tau}\OperatorTok{+}\DecValTok{2}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ tau}\OperatorTok{==}\DecValTok{1}\NormalTok{:}
+            \ControlFlowTok{assert} \DecValTok{2}\OperatorTok{*}\NormalTok{c}\OperatorTok{\textless{}=}\DecValTok{5}\OperatorTok{*}\NormalTok{a}\OperatorTok{+}\DecValTok{4}\OperatorTok{*}\NormalTok{l}\OperatorTok{+}\DecValTok{6}
+\NormalTok{        bounds}\OperatorTok{+=}\DecValTok{1}
+\ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{,}\DecValTok{8}\NormalTok{):}
+\NormalTok{    witness(k,}\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{3}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"BCGM Conjecture 2: exact illustrative checks"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"ordered extensions verified:"}\NormalTok{,total)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"odd directed cycles / representatives:"}\NormalTok{,cycles,removed)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"fixed{-}ambient sibling{-}chord and general conflict checks: PASS"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"integer recurrence bounds:"}\NormalTok{,bounds)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"two{-}hub triangle{-}sparse examples:"}\NormalTok{,}\DecValTok{5}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"All checks passed; the general proofs are in the note."}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{References}\label{references}
+
+{[}1{]} T. Bartnicki, S. Czerwiński, J. Grytczuk and Z. Miechowicz,
+\emph{Strong Arboricity of Graphs}, Graphs and Combinatorics 41 (2025),
+article 80. DOI: \url{https://doi.org/10.1007/s00373-025-02934-5}. Final
+version, pp.~2--3, Theorem 4 p.~6, Conjecture 2 p.~8. Preprint:
+\url{https://arxiv.org/abs/2303.08771}.
+
+{[}2{]} M. Axenovich, P. Dörr, J. Rollin and T. Ueckerdt, \emph{Induced
+and weak induced arboricities}, Discrete Mathematics 342(2) (2019),
+511--519. DOI: \url{https://doi.org/10.1016/j.disc.2018.10.018}.
+Preprint: \url{https://arxiv.org/abs/1803.02152}, Definition 2, the
+partition observation, Theorems 7 and 8, and proof of Theorem 7.
+
+{[}3{]} P. Hall, \emph{On Representatives of Subsets}, Journal of the
+London Mathematical Society s1-10(1) (1935), 26--30. DOI:
+\url{https://doi.org/10.1112/jlms/s1-10.37.26}.
+
+{[}4{]} V. G. Vizing, \emph{On an estimate of the chromatic class of a
+p-graph}, Diskretnyi Analiz 3 (1964), 25--30. Original bibliographic
+record: \url{https://cir.nii.ac.jp/crid/1571980075458819456}.
+
+{[}5{]} R. Rado, \emph{A Theorem on Independence Relations}, Quarterly
+Journal of Mathematics os-13(1) (1942), 83--89. DOI:
+\url{https://doi.org/10.1093/qmath/os-13.1.83}.
+
+\end{document}
