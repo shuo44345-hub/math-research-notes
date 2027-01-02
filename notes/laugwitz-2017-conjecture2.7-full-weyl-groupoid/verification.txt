@@ -1,0 +1,7 @@
+exact exponent-matrix checks
+prime bound 151: 630 distinct-prime products, 35 odd squares; modulus 8
+composite moduli 6..2000: 1695 divisor-lift checks
+full ambient checks through 100: 73
+sample prime reflection steps through 31: 298
+modulus 4: 12 exponent matrices, 6 diagrams, 36 transitions
+all exact finite checks passed
