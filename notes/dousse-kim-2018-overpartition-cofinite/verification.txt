@@ -1,0 +1,12 @@
+m= 4 period=   3 rows=    3 Newton=     6 max=    -4 direct=6
+m= 5 period=  30 rows=   30 Newton=    90 max=    -8 direct=26
+m= 6 period=  15 rows=   30 Newton=   120 max=   -20 direct=50
+m= 7 period= 210 rows=  420 Newton=  2100 max=   -58 direct=48
+m= 8 period= 105 rows=  315 Newton=  1890 max=  -182 direct=69
+m= 9 period= 630 rows= 1890 Newton= 13230 max=  -596 direct=66
+m=10 period= 315 rows= 1260 Newton= 10080 max= -2092 direct=84
+m=11 period=6930 rows=27720 Newton=249480 max= -7662 direct=80
+m=12 period=3465 rows=17325 Newton=173250 max=-29200 direct=95
+Totals: 48993 residue/offset rows; 450246 Newton coefficients; 524 direct comparisons.
+Sanity checks: 294 finite rectangles; 36 scaled curvature sums.
+PASS: exact bounded-width Newton certificates; no finite-exception claim.
