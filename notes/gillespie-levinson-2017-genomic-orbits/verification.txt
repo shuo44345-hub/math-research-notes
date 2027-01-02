@@ -1,0 +1,5 @@
+Isolated hooks a,b=2..8: marker-first states=24258, literal return steps=369143, complete orbits=3421
+Both phase inequalities, first-return rotations, lengths and exact costs: PASS
+Detached rows: lower partition pairs=1484, states=6372, transition tests=12744
+Equal leading part: eligible=4209, ineligible=2163; strict leading part=6372; both costs: PASS
+Four-singleton base: all eight states; two 4-cycles, costs (5,3), (3,5): PASS
