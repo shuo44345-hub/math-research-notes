@@ -1,0 +1,7 @@
+Literal versus weighted transfer: 126 cases, 38760 words
+Near-capacity tail states/horizons: 10938
+Meter-one comparisons: 405
+Meter-one exact vector/ratio checks: n=4,...,1000
+Exact conditional terminal-run/hazard checks: 62
+Wide-street rational cutoff checks: t=1,...,1000
+All exact finite illustrations passed; unbounded statements are proved in the note.
