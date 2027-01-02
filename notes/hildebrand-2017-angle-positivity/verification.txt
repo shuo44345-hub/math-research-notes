@@ -1,0 +1,4 @@
+Path Chebyshev: 2550 matrices, 6533100 exact entry checks.
+Modular envelopes: 3906 cases (992 direct central), 88688 active and 38722 cancelled exact index checks.
+Rational cell samples: 26 inside, 182 outside, 13 odd terminal; 4147 exact coefficients.
+PASS: exact finite fusion, modular residues and certified rational angle-cell samples.
