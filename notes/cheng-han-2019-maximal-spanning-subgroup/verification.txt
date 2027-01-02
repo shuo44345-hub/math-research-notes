@@ -1,0 +1,8 @@
+Stable two-row Kronecker character-sum checks: 549
+Young-subgroup factor multiplicities: 704
+Complete restriction norms: 64
+Wreath r=4: d=24, distinct offdiagonal weights=552, diagonal rank=24, regular standard multiplicity=3
+Wreath r=5: d=120, distinct offdiagonal weights=14280, diagonal rank=120, regular standard multiplicity=4
+Actual wreath r=3 orbit vectors: 4374
+Actual rank modulo 13: 36
+ALL EXACT CHECKS PASSED
