@@ -1,0 +1,9 @@
+Binary exact secular brackets and determinant tests: 63
+Exact rational roots encountered: 2
+Strict binary monotonicity interval comparisons: 62
+Higher-support exact positive-definiteness blocks: 22
+Total tested higher-support block dimensions: 275
+Reset occupancy parameter pairs: 32
+Complete sparse transition rows: 9404
+Nonzero transition entries: 113746
+ALL EXACT CHECKS PASSED
