@@ -1,0 +1,701 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The four-color interval Schur number is 41},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The four-color interval Schur number is 41}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\subsection{Abstract}\label{abstract}
+
+Aragão, Chapman, Ortega and Souza, Conjecture 6.4 of \emph{On the number
+of monochromatic solutions to multiplicative equations} (Combinatorica
+45 (2025), article 64), predicts that the interval Schur number \(I(r)\)
+equals the ordinary Schur number \(S(r)\) for every number of colors
+\(r\). Their earlier estimates give \(41=S^*(4)\leq I(4)\leq S(4)=45\).
+We prove the exact value
+
+\[
+\boxed{I(4)=41<45=S(4).}
+\]
+
+The upper bound is a finite rational obstruction: the 161 numbers
+\(j/4\) for \(4\leq j\leq 164\) cannot be partitioned into four sum-free
+sets. We give a complete, deterministic integer-arithmetic enumeration
+of this obstruction, using all 10,496 four-color partitions of the
+half-grid anchor interval up to color renaming. The old strong integer
+coloring provides the matching lower bound for the entire half-open real
+interval \([1,41)\). Thus the computation settles a question about
+arbitrary real colorings, not just colorings on a particular mesh. The
+conjecture is false at four colors. We make no claim about the remaining
+interval Schur numbers or the sharp exponent for the five-color
+multiplicative problem.
+
+\subsection{1. The conjecture and its exact
+conventions}\label{the-conjecture-and-its-exact-conventions}
+
+For positive integers \(m\leq N\), write
+\([m,N]_{\mathbb Z}=\{m,m+1,\ldots,N\}\). A set of positive real numbers
+is sum-free if it contains no triple \(x,y,z\) with \(x+y=z\). We allow
+\(x=y\), so in particular a number and its double cannot be in the same
+color class. An \(r\)-coloring is any assignment of one of \(r\) labels
+to each element; some classes may be empty. No regularity condition is
+required for real colorings.
+
+We use the notation and least-forcing convention of {[}1, Introduction
+and Sections 4.1, 6.3{]}:
+
+\begin{itemize}
+\tightlist
+\item
+  \(S(r)\) is the least positive integer \(N\) for which
+  \([1,N]_{\mathbb Z}\) has no sum-free \(r\)-coloring.
+\item
+  \(S^*(r)\) is the least positive integer \(N\) for which
+  \([1,N]_{\mathbb Z}\) has no \(r\)-coloring simultaneously avoiding
+  monochromatic \(x+y=z\) and \(x+y+1=z\).
+\item
+  \(I(r)\) is the infimum of real \(T\geq1\) such that each
+  \(r\)-coloring of the closed real interval \([1,T]\) contains a
+  monochromatic solution of \(x+y=z\).
+\end{itemize}
+
+Some older Schur-number sources use the largest colorable endpoint, one
+less than \(S(r)\). In that convention the four-color Schur number is 44
+{[}3, 4{]}; throughout this note we use \(S(4)=45\).
+
+The ordinary integer embedding gives \(I(r)\leq S(r)\). Lemma 4.2 of
+{[}1{]} also shows \(S^*(r)\leq I(r)\) by lifting a strongly sum-free
+integer coloring to half-open unit intervals. Lemma 4.1 establishes the
+half-open formulation, including existence of a sum-free coloring of
+\([1,I(r))\). Their Lemma 4.3 determines \(I(1),I(2),I(3)\) as
+\(2,5,14\), respectively, equal to the corresponding Schur numbers.
+Section 4.2 establishes \(S^*(4)=41\) by computer search, whereas the
+old ordinary value is \(S(4)=45\). Their Conjecture 6.4 in Section 6.3
+asserts equality \(I(r)=S(r)\) in general.
+
+\textbf{Theorem 1 (real four-color number).} Every four-coloring of the
+closed real interval \([1,41]\) has a monochromatic solution to
+\(x+y=z\), while the half-open interval \([1,41)\) admits a sum-free
+four-coloring. Consequently \(I(4)=41\) and Conjecture 6.4 of {[}1{]} is
+false.
+
+We will prove the closed-interval assertion by the following more
+specific statement.
+
+\textbf{Theorem 2 (finite rational obstruction).} There is no sum-free
+four-coloring of \([4,164]_{\mathbb Z}\).
+
+The proof of Theorem 2 is computational, by a complete search with a
+proved invariant and explicit symmetry reduction. All arithmetic is
+exact. The code at the end of this note is identical to the accompanying
+standalone verifier. Its terminal counts are reproducible; they are not
+inferred from a numerical relaxation or a solver's opaque status.
+
+\subsection{2. The previously known lower
+bound}\label{the-previously-known-lower-bound}
+
+For clarity, an explicit specialization of the published strong-color
+templates {[}1, Equation (4.7){]} is
+
+\[
+\begin{aligned}
+R={}&\{1,4,7,10,13,16,19,22,25,28,31,34,37,40\},\\
+B={}&\{2,3,11,12,20,21,29,30,38,39\},\\
+G={}&\{5,6,8,9,32,33,35,36\},\\
+P={}&\{14,15,17,18,23,24,26,27\}.
+\end{aligned}
+\]
+
+These four classes partition \([1,40]_{\mathbb Z}\). For \(R\), all
+residues modulo three are one, so neither a sum nor a sum plus one can
+again be in \(R\). For \(B\), the residues modulo nine are two or three,
+and the residues of the two possible expressions lie between four and
+seven. For \(G\), the residues modulo 27 are in \(\{5,6,8,9\}\), whereas
+the two possible expressions have residues between ten and nineteen. For
+\(P\), a sum of two elements is at least 28 while its maximum is 27.
+Thus every class avoids both expressions.
+
+Give a real number \(x\in[1,41)\) the color of \(\lfloor x\rfloor\) in
+this partition. If \(x+y=z\), then
+
+\[
+\lfloor z\rfloor=\lfloor x\rfloor+\lfloor y\rfloor
+\quad\text{or}\quad
+\lfloor z\rfloor=\lfloor x\rfloor+\lfloor y\rfloor+1.
+\]
+
+No equality can be monochromatic. In particular every smaller closed
+interval \([1,T]\) with \(T<41\) is colorable, so \(I(4)\geq41\). This
+lower bound, including its lifting mechanism, is due to {[}1{]}, not a
+new part of the result. We give the explicit partition so that the lower
+certificate and its half-open endpoint can be checked independently.
+
+\subsection{3. An exact search for the upper
+bound}\label{an-exact-search-for-the-upper-bound}
+
+\subsubsection{3.1. The anchor reduction}\label{the-anchor-reduction}
+
+Suppose that the integers \(4,5,\ldots,164\) have a sum-free
+four-coloring. The even elements give a sum-free coloring of
+\(2,3,\ldots,82\) by dividing their arguments by two. Conversely, to
+exclude the large interval it suffices to enumerate every sum-free
+coloring of \([2,82]_{\mathbb Z}\) up to global color permutation,
+double the values in each such coloring, and test all ways of coloring
+the remaining odd elements of \([4,164]_{\mathbb Z}\).
+
+This reduction discards no coloring: the restriction of a sum-free
+coloring to any subset is sum-free, and multiplication or division by
+two respects all additive equations, including those with equal
+summands. If the restricted labeled coloring is a permutation of an
+enumerated anchor, apply that same permutation to the full coloring. It
+would then be an extension of the corresponding tested anchor. The
+extension tests may use all four labels, whether or not every label
+occurs in an anchor.
+
+The main enumeration treats the smaller interval with no prescribed
+colors. The extension search treats the 81 even values as prescribed and
+the 80 odd values as unassigned. Both searches use the same exact
+recursive procedure described next.
+
+\subsubsection{3.2. Exact invariant of the recursive
+procedure}\label{exact-invariant-of-the-recursive-procedure}
+
+Fix an integer interval \(V=[m,N]_{\mathbb Z}\) with \(m\geq1\). For
+each color label \(c\) from zero to three, let \(C_c\) be the set of
+values already assigned that label. Let \(U\) be the unassigned set.
+Require all \(C_c\) to be sum-free. A value \(v\in U\) is forbidden in
+color \(c\) precisely when adding \(v\) to \(C_c\) would create an
+additive triple in that class.
+
+For each label use the following integer masks:
+
+\[
+G_c=\sum_{x\in C_c}2^x,\qquad
+R_c=\sum_{x\in C_c}2^{N-x}.
+\]
+
+The mask \(B_c\) encodes the set of forbidden values on \(U\). Its bits
+on already assigned values and outside \(V\) are immaterial. Initially
+all masks are zero and \(U=V\).
+
+When an allowable unassigned value \(v\) is placed in color \(c\), the
+class acquires \(v\). The newly forbidden unassigned values in that
+color must complete a triple with \(v\) and one or more already assigned
+values. They are exactly the following candidates, restricted to the
+unassigned domain:
+
+\[
+v+x,\quad x-v,\quad v-x\quad(x\in C_c),
+\qquad 2v,\quad v/2\ \text{if }v\text{ is even}.
+\]
+
+The first three types arise from a sum with distinct assigned operands
+or its rearrangements, and the last two cover the repeated-summand
+equations. The old forbidden values remain forbidden. The class
+containing the new value remains sum-free because \(v\) was allowable.
+No other color mask changes.
+
+In the bit operations of the verifier the sum candidates are \(G_c\)
+shifted left by \(v\), the differences \(x-v\) are \(G_c\) shifted right
+by \(v\), and the differences \(v-x\) are \(R_c\) shifted right by
+\(N-v\). A right shift discards negative exponents. The explicit mask
+for \(2v\) and the integral \(v/2\) accounts for equal summands. All
+those operations use the masks \emph{before} adding \(v\). Their bitwise
+union with the old \(B_c\) implements exactly the preceding candidate
+set. Updating \(G_c\) and \(R_c\) then records the new assigned value.
+This proves the invariant inductively. The computation subsequently
+reads forbidden bits only for values in \(U\); no truncation of the sum
+and difference masks is required.
+
+To restore a branch, the procedure restores the three previous masks of
+the one changed color. The unassigned mask is passed as an integer to
+the recursive call, with the selected bit removed. Thus other states are
+unaffected and the invariant also holds on backtracking.
+
+\subsubsection{3.3. Exhaustiveness and
+symmetry}\label{exhaustiveness-and-symmetry}
+
+If \(U\) is empty, the assignment is complete. If some element of \(U\)
+is forbidden in all four colors, no extension is possible and the branch
+terminates. Otherwise choose an unassigned element with the fewest
+allowable colors, breaking ties by the least integer. The implementation
+finds it by the masks of values forbidden in at least three, at least
+two, and at least one color, in that order, using \(U\) itself if none
+of those sets is nonempty.
+
+With prescribed anchors we allow all four color labels. Without
+prescribed colors, we have initially used zero labels; at each step we
+try every allowable previously used label, and at most the next new
+label. To see why this is exhaustive, consider any extension to a full
+valid partition. If the selected value belongs to a previously used
+color, that branch is tested. If it belongs to a color not yet used,
+permute the unused labels so that it belongs to the next one. This
+permutation fixes the assignments made so far. Since the
+variable-selection rule is invariant under color permutations (it counts
+forbidden labels), this procedure also gives exactly one search path for
+each valid partition modulo renaming. At any node the same argument
+applies to each of its complete extensions. Each recursive step removes
+one unassigned value, so the search terminates. This establishes
+correctness independently of the choice of branch order.
+
+In anchor enumeration mode a complete assignment is collected rather
+than used to stop the search. After a branch is undone the search
+continues through all its other allowable labels. In extension mode a
+complete assignment would immediately return success. Initialization of
+a prescribed anchor uses the same exact mask updates, with each assigned
+value removed from \(U\).
+
+We record recursive-call counts, not just complete assignments. Those
+counts depend on the search order; the enumeration of normalized
+complete anchors and the nonexistence of an extension are invariant.
+There is no timeout, randomization, cutoff, or heuristic deletion of any
+legal branch.
+
+\subsubsection{3.4. Exact enumeration and
+replay}\label{exact-enumeration-and-replay}
+
+The deterministic code in Section 6 gives the following counts:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Search
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Recursive calls
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Complete normalized anchors or successful extensions
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+All colorings of \([2,82]_{\mathbb Z}\) & 10,314,604 & 10,496 \\
+Extensions of their doubled anchors on \([4,164]_{\mathbb Z}\) & 323,013
+& 0 \\
+\end{longtable}
+
+In addition to the enumeration, every collected anchor is independently
+checked in the code by directly testing all pairs in each color class.
+The code checks that the 10,496 anchors are pairwise distinct as
+unlabeled partitions. The extension phase initializes every one of these
+anchors in the larger domain. It terminates only after every
+prescribed-anchor search has returned failure. Hence the reported zero,
+together with the invariant and exhaustiveness proved above, establishes
+Theorem 2.
+
+For an internal cross-check, the computation was also carried out with
+two separate implementations and differing search orders. One used
+explicit constraints for distinct triples and for the pairs consisting
+of a value and its double, eliminating forbidden colors by singleton
+propagation. That search found all 10,496 normalized anchors in
+1,886,694 recursive calls and no successful doubled-anchor extension in
+44,980 calls. Another used an optimized sum-and-difference mask search,
+obtaining the same number of anchors in 3,807,481 calls and zero
+extensions in 110,952 calls. These are independent implementation
+checks, not independent published or peer-reviewed results. The complete
+runnable certificate provided here is the search above, without
+dependence on either of the other implementations or on external data
+files.
+
+\subsection{4. From the finite obstruction to the real
+number}\label{from-the-finite-obstruction-to-the-real-number}
+
+Let \(c\) be an arbitrary four-coloring of the closed interval
+\([1,41]\). Restrict it to the finite subset
+
+\[
+\left\{\frac j4:4\leq j\leq164,\ j\in\mathbb Z\right\}.
+\]
+
+Define the integer coloring \(d(j)=c(j/4)\) on \([4,164]_{\mathbb Z}\).
+By Theorem 2 there exist integers \(u,v,w\) of the same color with
+\(u+v=w\). Then \(u/4+v/4=w/4\) is monochromatic in the original real
+coloring. This proof requires no measurability or interval structure of
+\(c\).
+
+Therefore the endpoint 41 itself is forcing. Section 2 gives a sum-free
+four-coloring on the entire half-open interval below that endpoint, so
+\(I(4)=41\). Since \(S(4)=45\) in the convention of {[}1{]}, their
+Conjecture 6.4 fails at \(r=4\). In particular the separation is
+witnessed by a finite subset of rational numbers, but the result
+concerns all real colorings.
+
+We can also express the result using the least-forcing integer endpoint
+\(D_r(m)\), defined by
+
+\[
+D_r(m)=\min\{N\geq m:\ [m,N]_{\mathbb Z}
+\text{ has no sum-free }r\text{-coloring}\}.
+\]
+
+The floor-extension coloring of Section 2 restricts after scaling to a
+coloring of \([4,163]_{\mathbb Z}\). Together with Theorem 2, this gives
+\(D_4(4)=164\). As a small additional check, the accompanying code
+verifies an explicit ordinary coloring of \([2,83]_{\mathbb Z}\) and
+excludes \([2,84]_{\mathbb Z}\) by extending the same anchors without
+doubling (10,496 recursive calls, zero extensions), so \(D_4(2)=84\).
+This last ordinary coloring is not a certificate for a full real
+interval beyond 41, and we use no such inference.
+
+\subsection{5. Historical relation and
+scope}\label{historical-relation-and-scope}
+
+Abbott and Hanson {[}2, Section 4{]} already study the truncated integer
+problem, using as parameter the largest colorable interval length rather
+than its least forcing endpoint. Their function \(f(m,r)\) is the
+largest nonnegative integer \(L\) for which \([m,m+L]_{\mathbb Z}\) is
+sum-free \(r\)-colorable. Thus, when the endpoint exists,
+\(D_r(m)=m+f(m,r)+1\). Their bounds, in our notation, give
+\(mS^*(r)\leq D_r(m)\leq mS(r)\) (see their equation (4.1) and Theorem
+4.2). Their strong Schur-number recurrence, Theorem 4.1, is credited
+explicitly in {[}1, Theorem 6.3{]}. The associated discretization and
+strong-color lifting are old, and no priority is claimed for them.
+
+There is a source-access caveat concerning {[}2, p.~183{]}. The
+searchable text of the old scanned paper contains an apparently
+incompatible statement of equality in the upper bound for \(m=1,2,3\).
+Taken literally for arbitrary numbers of colors, its \(m=2\) instance
+with four colors would imply \(D_4(2)=90\), whereas the exact integer
+checks here give \(D_4(2)=84\). We have not been able to inspect the
+underlying scan visually or the earlier thesis cited in that paragraph,
+and cannot determine whether that indexed wording is a printed variable
+error, a transcription error, or needs a qualification. We do not rely
+on it, claim a corrected printed reading, or claim definitive historical
+priority. The accessible 2025 primary source {[}1, Sections 4.2 and
+6.3{]} explicitly treats the interval value at four colors as lying
+between 41 and 45 and poses the general equality as a conjecture.
+
+A bounded review of the cited sources and later searches for the exact
+four-color real interval problem did not identify an earlier matching
+quarter-grid proof or exact value. Adjacent work includes the ordinary
+integer Schur-number computations {[}3, 4{]} and, for instance,
+two-color off-diagonal continuous Rado numbers {[}5{]}. The numerical
+conventions, endpoints, number of colors and additive equations matter
+in comparing such results. The search does not establish absolute
+originality, and the current note has not undergone external refereeing.
+
+The new conclusion here is the exact interval constant at four colors
+and the negative answer to the all-colors equality conjecture. It does
+not determine \(I(r)\) for \(r\geq5\). It also does not settle the sharp
+exponent in the five-color multiplicative counting problem of {[}1{]}:
+their Theorem 1.1 already gives a lower bound with exponent \(1/45\),
+while Section 4.2 and Equation (4.8) already give a coloring with an
+upper bound of order \(N^{1/41}\log N\). The equality \(I(4)=41\) fixes
+the parameter in their general interval-based upper bound, but supplies
+no new numerical improvement to these exponent bounds.
+
+\subsection{6. Reproducible exact
+verifier}\label{reproducible-exact-verifier}
+
+Run the accompanying script with Python 3, using the standard library
+only:
+
+\texttt{python3\ verify.py}
+
+The script enumerates all anchors and all their extensions, checks the
+explicit lower certificates, and prints the exact counts. The exhaustive
+proof is the correspondence between search and colorings from Sections 3
+and 4. The script is not a floating-point experiment or a sample of
+colorings. It reads no input files, uses no network access, and requires
+no solver package. Run it without the Python optimization flag, so its
+assertions remain enabled.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{"""Exact standard{-}library certificate for the four{-}color quarter{-}grid obstruction."""}
+
+
+\KeywordTok{def}\NormalTok{ interval\_mask(m, n):}
+    \ControlFlowTok{return}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (n }\OperatorTok{+} \DecValTok{1}\NormalTok{)) }\OperatorTok{{-}}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ m)}
+
+
+\KeywordTok{class}\NormalTok{ Search:}
+    \KeywordTok{def} \FunctionTok{\_\_init\_\_}\NormalTok{(}\VariableTok{self}\NormalTok{, m, n):}
+        \VariableTok{self}\NormalTok{.U0 }\OperatorTok{=}\NormalTok{ interval\_mask(m, n)}
+        \VariableTok{self}\NormalTok{.reverse }\OperatorTok{=}\NormalTok{ [}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ v) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n }\OperatorTok{+} \DecValTok{1}\NormalTok{)]}
+        \VariableTok{self}\NormalTok{.double\_half }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{            ((}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (}\DecValTok{2} \OperatorTok{*}\NormalTok{ v)) }\OperatorTok{|}
+\NormalTok{             ((}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (v }\OperatorTok{//} \DecValTok{2}\NormalTok{)) }\ControlFlowTok{if}\NormalTok{ v }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0} \ControlFlowTok{else} \DecValTok{0}\NormalTok{)) }\OperatorTok{\&} \VariableTok{self}\NormalTok{.U0}
+            \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n }\OperatorTok{+} \DecValTok{1}\NormalTok{)}
+\NormalTok{        ]}
+        \VariableTok{self}\NormalTok{.n }\OperatorTok{=}\NormalTok{ n}
+        \VariableTok{self}\NormalTok{.nodes }\OperatorTok{=} \DecValTok{0}
+        \VariableTok{self}\NormalTok{.G }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \DecValTok{4}
+        \VariableTok{self}\NormalTok{.R }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \DecValTok{4}
+        \VariableTok{self}\NormalTok{.B }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \DecValTok{4}
+
+    \KeywordTok{def}\NormalTok{ put(}\VariableTok{self}\NormalTok{, c, v):}
+\NormalTok{        g, r, b }\OperatorTok{=} \VariableTok{self}\NormalTok{.G[c], }\VariableTok{self}\NormalTok{.R[c], }\VariableTok{self}\NormalTok{.B[c]}
+\NormalTok{        bit }\OperatorTok{=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ v}
+        \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ b }\OperatorTok{\&}\NormalTok{ bit}
+        \VariableTok{self}\NormalTok{.G[c] }\OperatorTok{=}\NormalTok{ g }\OperatorTok{|}\NormalTok{ bit}
+        \VariableTok{self}\NormalTok{.R[c] }\OperatorTok{=}\NormalTok{ r }\OperatorTok{|} \VariableTok{self}\NormalTok{.reverse[v]}
+        \VariableTok{self}\NormalTok{.B[c] }\OperatorTok{=}\NormalTok{ (b }\OperatorTok{|}\NormalTok{ (g }\OperatorTok{\textless{}\textless{}}\NormalTok{ v) }\OperatorTok{|}\NormalTok{ (g }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ v)}
+                     \OperatorTok{|}\NormalTok{ (r }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ (}\VariableTok{self}\NormalTok{.n }\OperatorTok{{-}}\NormalTok{ v)) }\OperatorTok{|} \VariableTok{self}\NormalTok{.double\_half[v])}
+        \ControlFlowTok{return}\NormalTok{ g, r, b}
+
+    \KeywordTok{def}\NormalTok{ undo(}\VariableTok{self}\NormalTok{, c, previous):}
+        \VariableTok{self}\NormalTok{.G[c], }\VariableTok{self}\NormalTok{.R[c], }\VariableTok{self}\NormalTok{.B[c] }\OperatorTok{=}\NormalTok{ previous}
+
+    \KeywordTok{def}\NormalTok{ dfs(}\VariableTok{self}\NormalTok{, U, used, collect}\OperatorTok{=}\VariableTok{None}\NormalTok{):}
+        \VariableTok{self}\NormalTok{.nodes }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ U:}
+            \ControlFlowTok{if}\NormalTok{ collect }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{:}
+\NormalTok{                collect.append(}\BuiltInTok{tuple}\NormalTok{(}\VariableTok{self}\NormalTok{.G))}
+                \ControlFlowTok{return} \VariableTok{False}  \CommentTok{\# enumerate every complete assignment}
+            \ControlFlowTok{return} \VariableTok{True}
+
+\NormalTok{        b0, b1, b2, b3 }\OperatorTok{=} \VariableTok{self}\NormalTok{.B}
+        \ControlFlowTok{if}\NormalTok{ U }\OperatorTok{\&}\NormalTok{ b0 }\OperatorTok{\&}\NormalTok{ b1 }\OperatorTok{\&}\NormalTok{ b2 }\OperatorTok{\&}\NormalTok{ b3:}
+            \ControlFlowTok{return} \VariableTok{False}
+        \CommentTok{\# Choose a value with the fewest available colors, ties by value.}
+\NormalTok{        S }\OperatorTok{=}\NormalTok{ U }\OperatorTok{\&}\NormalTok{ ((b0 }\OperatorTok{\&}\NormalTok{ b1 }\OperatorTok{\&}\NormalTok{ b2) }\OperatorTok{|}\NormalTok{ (b0 }\OperatorTok{\&}\NormalTok{ b1 }\OperatorTok{\&}\NormalTok{ b3) }\OperatorTok{|}
+\NormalTok{                 (b0 }\OperatorTok{\&}\NormalTok{ b2 }\OperatorTok{\&}\NormalTok{ b3) }\OperatorTok{|}\NormalTok{ (b1 }\OperatorTok{\&}\NormalTok{ b2 }\OperatorTok{\&}\NormalTok{ b3))}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ S:}
+\NormalTok{            S }\OperatorTok{=}\NormalTok{ U }\OperatorTok{\&}\NormalTok{ ((b0 }\OperatorTok{\&}\NormalTok{ b1) }\OperatorTok{|}\NormalTok{ (b0 }\OperatorTok{\&}\NormalTok{ b2) }\OperatorTok{|}\NormalTok{ (b0 }\OperatorTok{\&}\NormalTok{ b3) }\OperatorTok{|}
+\NormalTok{                     (b1 }\OperatorTok{\&}\NormalTok{ b2) }\OperatorTok{|}\NormalTok{ (b1 }\OperatorTok{\&}\NormalTok{ b3) }\OperatorTok{|}\NormalTok{ (b2 }\OperatorTok{\&}\NormalTok{ b3))}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ S:}
+\NormalTok{            S }\OperatorTok{=}\NormalTok{ U }\OperatorTok{\&}\NormalTok{ (b0 }\OperatorTok{|}\NormalTok{ b1 }\OperatorTok{|}\NormalTok{ b2 }\OperatorTok{|}\NormalTok{ b3)}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ S:}
+\NormalTok{            S }\OperatorTok{=}\NormalTok{ U}
+\NormalTok{        bit }\OperatorTok{=}\NormalTok{ S }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{S}
+\NormalTok{        v }\OperatorTok{=}\NormalTok{ bit.bit\_length() }\OperatorTok{{-}} \DecValTok{1}
+        \CommentTok{\# Previously unused color labels are interchangeable.}
+        \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{min}\NormalTok{(}\DecValTok{4}\NormalTok{, used }\OperatorTok{+} \DecValTok{1}\NormalTok{)):}
+            \ControlFlowTok{if} \VariableTok{self}\NormalTok{.B[c] }\OperatorTok{\&}\NormalTok{ bit:}
+                \ControlFlowTok{continue}
+\NormalTok{            previous }\OperatorTok{=} \VariableTok{self}\NormalTok{.put(c, v)}
+\NormalTok{            ok }\OperatorTok{=} \VariableTok{self}\NormalTok{.dfs(U }\OperatorTok{\^{}}\NormalTok{ bit, }\BuiltInTok{max}\NormalTok{(used, c }\OperatorTok{+} \DecValTok{1}\NormalTok{), collect)}
+            \VariableTok{self}\NormalTok{.undo(c, previous)}
+            \ControlFlowTok{if}\NormalTok{ ok:}
+                \ControlFlowTok{return} \VariableTok{True}
+        \ControlFlowTok{return} \VariableTok{False}
+
+    \KeywordTok{def}\NormalTok{ extend(}\VariableTok{self}\NormalTok{, anchor, scale):}
+        \CommentTok{\# Prescribe the entire (scaled) anchor, then search the other values.}
+        \ControlFlowTok{assert} \VariableTok{self}\NormalTok{.G }\OperatorTok{==} \VariableTok{self}\NormalTok{.R }\OperatorTok{==} \VariableTok{self}\NormalTok{.B }\OperatorTok{==}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \DecValTok{4}
+\NormalTok{        U }\OperatorTok{=} \VariableTok{self}\NormalTok{.U0}
+\NormalTok{        initial }\OperatorTok{=}\NormalTok{ []}
+        \ControlFlowTok{for}\NormalTok{ c, mask }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(anchor):}
+            \ControlFlowTok{while}\NormalTok{ mask:}
+\NormalTok{                bit }\OperatorTok{=}\NormalTok{ mask }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{mask}
+\NormalTok{                mask }\OperatorTok{\^{}=}\NormalTok{ bit}
+\NormalTok{                v }\OperatorTok{=}\NormalTok{ scale }\OperatorTok{*}\NormalTok{ (bit.bit\_length() }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+\NormalTok{                bit\_v }\OperatorTok{=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ v}
+                \ControlFlowTok{assert}\NormalTok{ U }\OperatorTok{\&}\NormalTok{ bit\_v}
+\NormalTok{                initial.append((c, }\VariableTok{self}\NormalTok{.put(c, v)))}
+\NormalTok{                U }\OperatorTok{\^{}=}\NormalTok{ bit\_v}
+\NormalTok{        result }\OperatorTok{=} \VariableTok{self}\NormalTok{.dfs(U, }\DecValTok{4}\NormalTok{)}
+        \ControlFlowTok{for}\NormalTok{ c, previous }\KeywordTok{in} \BuiltInTok{reversed}\NormalTok{(initial):}
+            \VariableTok{self}\NormalTok{.undo(c, previous)}
+        \ControlFlowTok{assert} \VariableTok{self}\NormalTok{.G }\OperatorTok{==} \VariableTok{self}\NormalTok{.R }\OperatorTok{==} \VariableTok{self}\NormalTok{.B }\OperatorTok{==}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \DecValTok{4}
+        \ControlFlowTok{return}\NormalTok{ result}
+
+
+\KeywordTok{def}\NormalTok{ check\_coloring(m, n, parts, strong}\OperatorTok{=}\VariableTok{False}\NormalTok{):}
+\NormalTok{    flat }\OperatorTok{=}\NormalTok{ [x }\ControlFlowTok{for}\NormalTok{ part }\KeywordTok{in}\NormalTok{ parts }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ part]}
+    \ControlFlowTok{assert} \BuiltInTok{sorted}\NormalTok{(flat) }\OperatorTok{==} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(m, n }\OperatorTok{+} \DecValTok{1}\NormalTok{))}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(parts) }\OperatorTok{==} \DecValTok{4}
+    \ControlFlowTok{for}\NormalTok{ part }\KeywordTok{in}\NormalTok{ parts:}
+\NormalTok{        S }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(part)}
+        \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ S:}
+            \ControlFlowTok{for}\NormalTok{ y }\KeywordTok{in}\NormalTok{ S:  }\CommentTok{\# includes x=y}
+                \ControlFlowTok{assert}\NormalTok{ x }\OperatorTok{+}\NormalTok{ y }\KeywordTok{not} \KeywordTok{in}\NormalTok{ S}
+                \ControlFlowTok{if}\NormalTok{ strong:}
+                    \ControlFlowTok{assert}\NormalTok{ x }\OperatorTok{+}\NormalTok{ y }\OperatorTok{+} \DecValTok{1} \KeywordTok{not} \KeywordTok{in}\NormalTok{ S}
+
+
+\CommentTok{\# The published strong integer lower certificate, giving [1,41).}
+\NormalTok{lower }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{    [}\DecValTok{1}\NormalTok{, }\DecValTok{4}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{16}\NormalTok{, }\DecValTok{19}\NormalTok{, }\DecValTok{22}\NormalTok{, }\DecValTok{25}\NormalTok{, }\DecValTok{28}\NormalTok{, }\DecValTok{31}\NormalTok{, }\DecValTok{34}\NormalTok{, }\DecValTok{37}\NormalTok{, }\DecValTok{40}\NormalTok{],}
+\NormalTok{    [}\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{, }\DecValTok{11}\NormalTok{, }\DecValTok{12}\NormalTok{, }\DecValTok{20}\NormalTok{, }\DecValTok{21}\NormalTok{, }\DecValTok{29}\NormalTok{, }\DecValTok{30}\NormalTok{, }\DecValTok{38}\NormalTok{, }\DecValTok{39}\NormalTok{],}
+\NormalTok{    [}\DecValTok{5}\NormalTok{, }\DecValTok{6}\NormalTok{, }\DecValTok{8}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{32}\NormalTok{, }\DecValTok{33}\NormalTok{, }\DecValTok{35}\NormalTok{, }\DecValTok{36}\NormalTok{],}
+\NormalTok{    [}\DecValTok{14}\NormalTok{, }\DecValTok{15}\NormalTok{, }\DecValTok{17}\NormalTok{, }\DecValTok{18}\NormalTok{, }\DecValTok{23}\NormalTok{, }\DecValTok{24}\NormalTok{, }\DecValTok{26}\NormalTok{, }\DecValTok{27}\NormalTok{],}
+\NormalTok{]}
+\NormalTok{check\_coloring(}\DecValTok{1}\NormalTok{, }\DecValTok{40}\NormalTok{, lower, strong}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+
+\CommentTok{\# Ordinary (not strong) lower certificate for the half{-}grid integer problem.}
+\NormalTok{half\_lower }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{    [}\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{16}\NormalTok{, }\DecValTok{17}\NormalTok{, }\DecValTok{22}\NormalTok{, }\DecValTok{23}\NormalTok{, }\DecValTok{29}\NormalTok{, }\DecValTok{30}\NormalTok{, }\DecValTok{36}\NormalTok{, }\DecValTok{37}\NormalTok{, }\DecValTok{42}\NormalTok{, }\DecValTok{43}\NormalTok{,}
+     \DecValTok{48}\NormalTok{, }\DecValTok{49}\NormalTok{, }\DecValTok{55}\NormalTok{, }\DecValTok{56}\NormalTok{, }\DecValTok{62}\NormalTok{, }\DecValTok{63}\NormalTok{, }\DecValTok{68}\NormalTok{, }\DecValTok{69}\NormalTok{, }\DecValTok{75}\NormalTok{, }\DecValTok{76}\NormalTok{, }\DecValTok{82}\NormalTok{, }\DecValTok{83}\NormalTok{],}
+\NormalTok{    [}\DecValTok{4}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{6}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{18}\NormalTok{, }\DecValTok{19}\NormalTok{, }\DecValTok{20}\NormalTok{, }\DecValTok{21}\NormalTok{, }\DecValTok{34}\NormalTok{, }\DecValTok{35}\NormalTok{, }\DecValTok{50}\NormalTok{, }\DecValTok{51}\NormalTok{, }\DecValTok{64}\NormalTok{, }\DecValTok{65}\NormalTok{, }\DecValTok{66}\NormalTok{,}
+     \DecValTok{67}\NormalTok{, }\DecValTok{78}\NormalTok{, }\DecValTok{79}\NormalTok{, }\DecValTok{80}\NormalTok{, }\DecValTok{81}\NormalTok{],}
+\NormalTok{    [}\DecValTok{8}\NormalTok{, }\DecValTok{11}\NormalTok{, }\DecValTok{12}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{14}\NormalTok{, }\DecValTok{15}\NormalTok{, }\DecValTok{31}\NormalTok{, }\DecValTok{32}\NormalTok{, }\DecValTok{33}\NormalTok{, }\DecValTok{52}\NormalTok{, }\DecValTok{53}\NormalTok{, }\DecValTok{54}\NormalTok{, }\DecValTok{70}\NormalTok{, }\DecValTok{71}\NormalTok{,}
+     \DecValTok{72}\NormalTok{, }\DecValTok{73}\NormalTok{, }\DecValTok{74}\NormalTok{, }\DecValTok{77}\NormalTok{],}
+\NormalTok{    [}\DecValTok{24}\NormalTok{, }\DecValTok{25}\NormalTok{, }\DecValTok{26}\NormalTok{, }\DecValTok{27}\NormalTok{, }\DecValTok{28}\NormalTok{, }\DecValTok{38}\NormalTok{, }\DecValTok{39}\NormalTok{, }\DecValTok{40}\NormalTok{, }\DecValTok{41}\NormalTok{, }\DecValTok{44}\NormalTok{, }\DecValTok{45}\NormalTok{, }\DecValTok{46}\NormalTok{, }\DecValTok{47}\NormalTok{, }\DecValTok{57}\NormalTok{,}
+     \DecValTok{58}\NormalTok{, }\DecValTok{59}\NormalTok{, }\DecValTok{60}\NormalTok{, }\DecValTok{61}\NormalTok{],}
+\NormalTok{]}
+\NormalTok{check\_coloring(}\DecValTok{2}\NormalTok{, }\DecValTok{83}\NormalTok{, half\_lower)}
+
+\NormalTok{anchors }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{S }\OperatorTok{=}\NormalTok{ Search(}\DecValTok{2}\NormalTok{, }\DecValTok{82}\NormalTok{)}
+\ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ S.dfs(S.U0, }\DecValTok{0}\NormalTok{, anchors)}
+\ControlFlowTok{assert}\NormalTok{ S.nodes }\OperatorTok{==} \DecValTok{10314604}
+\ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(anchors) }\OperatorTok{==} \DecValTok{10496}
+\ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{all}\NormalTok{(a) }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ anchors)}
+\CommentTok{\# Explicit distinctness of the partitions after ignoring color names.}
+\ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(\{}\BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(a)) }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ anchors\}) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(anchors)}
+\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ anchors:}
+\NormalTok{    parts }\OperatorTok{=}\NormalTok{ [[v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{, }\DecValTok{83}\NormalTok{) }\ControlFlowTok{if}\NormalTok{ mask }\OperatorTok{\&}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ v)]}
+             \ControlFlowTok{for}\NormalTok{ mask }\KeywordTok{in}\NormalTok{ a]}
+\NormalTok{    check\_coloring(}\DecValTok{2}\NormalTok{, }\DecValTok{82}\NormalTok{, parts)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Published strong coloring of [1,40]: PASS"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Normalized [2,82] anchors:"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(anchors))}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Anchor enumeration recursive calls:"}\NormalTok{, S.nodes)}
+
+\NormalTok{Q }\OperatorTok{=}\NormalTok{ Search(}\DecValTok{4}\NormalTok{, }\DecValTok{164}\NormalTok{)}
+\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ anchors:}
+    \ControlFlowTok{if}\NormalTok{ Q.extend(a, }\DecValTok{2}\NormalTok{):}
+        \ControlFlowTok{raise} \PreprocessorTok{AssertionError}\NormalTok{(}\StringTok{"Unexpected coloring of quarter grid"}\NormalTok{)}
+\ControlFlowTok{assert}\NormalTok{ Q.nodes }\OperatorTok{==} \DecValTok{323013}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Quarter{-}grid extension recursive calls:"}\NormalTok{, Q.nodes)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Colorable [4,164] extensions: 0"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Exact real interval Schur number I(4) = 41"}\NormalTok{)}
+
+\NormalTok{H }\OperatorTok{=}\NormalTok{ Search(}\DecValTok{2}\NormalTok{, }\DecValTok{84}\NormalTok{)}
+\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ anchors:}
+    \ControlFlowTok{if}\NormalTok{ H.extend(a, }\DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{raise} \PreprocessorTok{AssertionError}\NormalTok{(}\StringTok{"Unexpected coloring of half grid"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Half{-}grid extension recursive calls:"}\NormalTok{, H.nodes)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Colorable [2,84] extensions: 0; [2,83] witness: PASS"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Exact ordinary integer endpoints D\_4(2)=84, D\_4(4)=164"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{References}\label{references}
+
+{[}1{]} L. Aragão, J. Chapman, M. Ortega and V. Souza, \emph{On the
+number of monochromatic solutions to multiplicative equations},
+Combinatorica 45 (2025), article 64. DOI:
+\url{https://doi.org/10.1007/s00493-025-00183-x}. Preprint:
+\url{https://arxiv.org/abs/2311.18742}. In the final version:
+Introduction, Theorems 1.1 and 1.4, Lemmas 4.1--4.3, Section 4.2,
+Equations (4.7) and (4.8), Theorem 6.3 and Conjecture 6.4.
+
+{[}2{]} H. L. Abbott and D. Hanson, \emph{A problem of Schur and its
+generalizations}, Acta Arithmetica 20(2) (1972), 175--187. DOI:
+\url{https://doi.org/10.4064/aa-20-2-175-187}. Section 4, pp.~183--185.
+Indexed text:
+\url{https://matwbn.icm.edu.pl/ksiazki/aa/aa20/aa2028.pdf\#page=5}. The
+limitation of access to the old scan is explained in Section 5 above.
+
+{[}3{]} S. W. Golomb and L. D. Baumert, \emph{Backtrack programming},
+Journal of the ACM 12(4) (1965), 516--524. DOI:
+\url{https://doi.org/10.1145/321296.321300}.
+
+{[}4{]} M. J. H. Heule, \emph{Schur Number Five}, Proceedings of the
+AAAI Conference on Artificial Intelligence 32(1) (2018), 6598--6606.
+DOI: \url{https://doi.org/10.1609/aaai.v32i1.12209}. Preprint:
+\url{https://arxiv.org/abs/1711.08076}. In particular the integer
+convention and earlier four-color value at p.~6598.
+
+{[}5{]} D. Vestal and J. Sax, \emph{Off-Diagonal Continuous Rado
+Numbers} \(x_1+x_2+\dots+x_k=x_0\), preprint arXiv:2511.20528v1 (2025),
+\url{https://arxiv.org/abs/2511.20528}. Related two-color problem, not
+the four-color interval result.
+
+\end{document}

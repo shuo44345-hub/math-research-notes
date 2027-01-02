@@ -1,0 +1,9 @@
+Published strong coloring of [1,40]: PASS
+Normalized [2,82] anchors: 10496
+Anchor enumeration recursive calls: 10314604
+Quarter-grid extension recursive calls: 323013
+Colorable [4,164] extensions: 0
+Exact real interval Schur number I(4) = 41
+Half-grid extension recursive calls: 10496
+Colorable [2,84] extensions: 0; [2,83] witness: PASS
+Exact ordinary integer endpoints D_4(2)=84, D_4(4)=164
