@@ -1,0 +1,12 @@
+C^T C = 81 I_8 (64 integer checks)
+squarefree 56 x 56 determinant = 2^18 * 3^148; Bareiss swaps 15
+independent mod 1009 determinant = 897; nonzero pivots 56
+normalized squarefree determinant = 2^74 / 3^76
+complete cubic 120 x 120 determinant (integer columns) = 2^74 * 3^148; Bareiss swaps 70
+complete mod 1009 determinant = 841; nonzero pivots 120
+all 15 directions unit; 15 tangencies; 7 retained-basis slot differences of squared norm 2
+exact kernel: 512 tensor coordinates and 224 wedge-tensor coordinates vanish
+D=3, n=8, R=15: Veronese injective; Segre noninjective
+exact direct tensor formula checks: 35; trace sums: 10; wedge/slot identities: 5
+negative-equicorrelation cubic trial: 5 exact Gram checks
+All exact checks passed.
