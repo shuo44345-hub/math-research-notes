@@ -1,0 +1,14 @@
+size inequalities n=3..128: even 63, odd 63, tests 4032
+Katz types n=3: 3, odd subsets per type=4
+Katz types n=4: 4, odd subsets per type=8
+Katz types n=5: 6, odd subsets per type=16
+Katz types n=6: 8, odd subsets per type=32
+Katz types n=7: 11, odd subsets per type=64
+Katz types n=8: 14, odd subsets per type=128
+Katz types n=9: 19, odd subsets per type=256
+Katz types n=10: 24, odd subsets per type=512
+Katz representatives=89, actual odd-set checks=20044
+even smaller-hull upper witnesses verified at n=4,6,8,10
+explicit cutoff N=185302018885184100, net cap=43046721, replicas=4304672100
+strict squared inequalities: 10/3<121/36 and 7/300<1/36
+PASS: exact rational checks for both parities and cutoff constants

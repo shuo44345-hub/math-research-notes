@@ -1,0 +1,700 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={A uniform separation of the O'Meara--Pereira contraction parameters},
+  pdfauthor={AI-assisted mathematical research note (internal independent checks)},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{A uniform separation of the O'Meara--Pereira contraction
+parameters}
+\author{AI-assisted mathematical research note (internal independent
+checks)}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\subsection{Abstract}\label{abstract}
+
+O'Meara and Pereira (Linear and Multilinear Algebra 61, 2013, 23--34)
+conjectured equality of the radial contraction parameters \(\lambda_n\)
+for the convex hull of squared-entry Hermitian unitaries inside the
+symmetric bistochastic matrices and \(\rho_n\) for the real cut polytope
+inside the elliptope. We prove \[
+\lambda_n\ge
+\begin{cases}
+(n-2)/(2(n-1)),&n\ge4\text{ even},\\
+2(n-1)/(5n),&n\ge3\text{ odd}.
+\end{cases}
+\] Edmonds' matching polytope gives the even estimate; in odd dimension
+we add a permutation-average of a Fourier-conjugated diagonal Hermitian
+unitary, then use the same polytope. By the classical complete-graph
+Grothendieck estimates, \(\rho_n=\Theta(1/\log n)\). It follows that the
+conjectured equality fails for every sufficiently large dimension, of
+either parity. A quantitative adaptation of the earlier Grothendieck
+net-and-replication argument gives the explicit, nonoptimized cutoff
+\(n\ge100\cdot3^{32}\) for strict separation. The full values of
+\(\lambda_n\) are not determined.
+
+\subsection{1. The precise conjecture}\label{the-precise-conjecture}
+
+For \(n\ge1\) write \(I_n\) for the identity, \(J_n\) for the all-ones
+matrix, and \(W_n=J_n/n\). Let \[
+\begin{aligned}
+\mathcal B_n^{\mathrm{sym}}
+&=\{M\in\mathbb R_{\ge0}^{n\times n}:M=M^T,\ M\mathbf1=\mathbf1\},\\
+\mathcal B_n^h
+&=\operatorname{conv}\{ (|U_{ij}|^2)_{i,j=1}^n:
+ U=U^*,\ U^*U=I_n\},\\
+\mathcal E_n
+&=\{C\in\mathbb R^{n\times n}: C=C^T,\ C\succeq0,\ C_{ii}=1\},\\
+\mathcal Q_n
+&=\operatorname{conv}\{ss^T:s\in\{-1,1\}^n\}.
+\end{aligned}
+\] Here a Hermitian unitary can be complex. Its squared-entry matrix is
+symmetric bistochastic. The real symmetric matrices in \(\mathcal E_n\)
+are correlation (Gram) matrices of real unit vectors; \(\mathcal Q_n\)
+uses the real sign rank-one correlation matrices.
+
+The intended parameters of O'Meara and Pereira {[}1{]} are \[
+\begin{aligned}
+\lambda_n&=\max\{\alpha\in[0,1]:
+ \alpha\mathcal B_n^{\mathrm{sym}}+(1-\alpha)W_n
+ \subseteq\mathcal B_n^h\},\\
+\rho_n&=\max\{\alpha\in[0,1]:
+ \alpha\mathcal E_n+(1-\alpha)I_n
+ \subseteq\mathcal Q_n\}.
+\end{aligned}
+\] Conjecture 1 in Section 6 of their 2012 author manuscript {[}1, v2,
+p.~10{]}, corresponding to the paper published in 2013, asserts
+\(\lambda_n=\rho_n\) for all \(n\). The correct maximization conventions
+and the correct first target set follow directly from Problem 1 and
+Theorem 3 {[}1, v2, p.~3{]}. The Section 6 summary instead prints
+``smallest'' for these parameters, and prints the symmetric bistochastic
+set rather than the convex hull of the H-unistochastic matrices on the
+right of the first inclusion. Taken literally these summary conventions
+do not agree with the problem or any of its nontrivial values. We
+address the intended, nontrivial conjecture, not those typographical
+errors.
+
+Theorem 3 of {[}1{]} gives \(\lambda_1=\lambda_2=1\) and
+\(\lambda_3=\lambda_4=2/3\). The correlation constants
+\(\rho_1=\rho_2=1\) and \(\rho_3=\cdots=\rho_6=2/3\) are credited there
+to Marshall {[}2{]}; the already known \(\rho_7=2/3\) also follows from
+Laurent and Varvitsiotis {[}4{]} (the remark after Theorem 3.6).
+Proposition 5 of {[}1, v2, p.~8{]} addresses a symmetric bistochastic
+extreme point with Katz blocks all of the same size, at their rank-two
+correlation contraction parameter \(\rho_{n,2}\). Their Corollary 8
+gives the general correlation rank bound \(1/r\) for rank \(r\). We do
+not reassert these as new results.
+
+In contrast, our bounds on \(\lambda_n\) hold for \emph{every} symmetric
+bistochastic matrix, with no restriction on its extreme-point blocks.
+They stay bounded away from zero as the dimension grows.
+
+The author manuscript {[}1{]} was read directly; the final journal
+bibliography and abstract were checked against the publisher's indexed
+record (the full publisher text was not accessible directly here). A
+bounded exact GitHub priority search returned archival metadata and a
+related sparse Schur-channel length discussion, not a claim about the
+equality of these contraction parameters. Targeted current title and
+abstract searches, including the original title, H-unistochastic
+matrices, matching polytopes and Grothendieck constants, did not surface
+an earlier same-core result. This is not a claim of absolute priority.
+The note has internal independent mathematical/source and
+reproducibility checks; it has not been externally peer reviewed or
+accepted by a journal.
+
+\subsection{2. The matching-polytope
+reduction}\label{the-matching-polytope-reduction}
+
+Let \(\mathcal I_n\) be the convex hull of the symmetric permutation
+matrices of size \(n\). A symmetric permutation matrix is the matrix of
+an involution of \([n]\): each transposition is an edge of a matching in
+the loopless complete graph, and each unmatched vertex is a fixed point.
+Since the permutation matrix is itself a real Hermitian unitary,
+\(\mathcal I_n\subseteq\mathcal B_n^h\).
+
+For a symmetric bistochastic matrix \(A\) define, for \(S\subseteq[n]\),
+\[
+b_A(S)=\sum_{i\in S}A_{ii}+\sum_{i\in S,\ j\notin S}A_{ij}.
+\] From its row sums and symmetry, \[
+2\sum_{\{i,j\}\subseteq S,\ i<j}A_{ij}=|S|-b_A(S).
+\] The off-diagonal entries \(A_{ij}\), \(i<j\), are nonnegative and
+have incident edge sum \(1-A_{ii}\le1\) at each vertex. Edmonds'
+matching polytope theorem {[}3, p.~126, Theorem (P){]} says that a
+vector on the edges of a finite loopless graph belongs to the convex
+hull of matching indicators if and only if it is nonnegative, satisfies
+each vertex degree bound one, and satisfies the odd-set inequalities \[
+\sum_{\{i,j\}\subseteq S,\ i<j}A_{ij}\le\frac{|S|-1}{2}
+\qquad(|S|\text{ odd},\ |S|\ge3).
+\] Thus in our setting \[
+A\in\mathcal I_n\ \Longleftrightarrow\
+b_A(S)\ge1\quad\text{for every odd }S.
+\] The singleton inequalities hold automatically because
+\(b_A(\{i\})=1\). This equivalence follows from Edmonds' theorem on
+off-diagonal entries; restoring the diagonal as one minus the
+off-diagonal row sum is an affine map and sends each matching indicator
+to the corresponding symmetric permutation matrix. No perfect-matching
+assumption is made.
+
+In particular put \(s=|S|\). The two exchangeable matrices satisfy \[
+b_{W_n}(S)=\frac{s(n-s+1)}{n},
+\qquad b_{I_n}(S)=s.
+\] Both formulas will be used to obtain positive uniform contractions.
+
+\subsection{3. The even-dimensional
+bound}\label{the-even-dimensional-bound}
+
+\textbf{Theorem 1.} For every even \(n\ge4\), \[
+\lambda_n\ge \frac{n-2}{2(n-1)}.
+\]
+
+\textbf{Proof.} Let \(M\in\mathcal B_n^{\mathrm{sym}}\) be arbitrary,
+put \(a=(n-2)/(2(n-1))\) and \(A=aM+(1-a)W_n\). It is enough to show
+\(A\in\mathcal I_n\).
+
+An odd set \(S\) of size \(s\ge3\) has \(3\le s\le n-1\). The function
+\(s(n-s+1)\) is concave in \(s\), so its minimum over the displayed
+interval is at one of the endpoints. Those two endpoint values are
+\(3(n-2)\) and \(2(n-1)\), of which the latter is no greater for
+\(n\ge4\). Thus \[
+b_A(S)\ge (1-a)b_{W_n}(S)
+\ge \frac{n}{2(n-1)}\frac{2(n-1)}n=1,
+\] using entrywise nonnegativity of \(M\). Singleton sets satisfy the
+constraint as well. Section 2 now gives \(A\in\mathcal I_n
+\subseteq\mathcal B_n^h\).
+
+In fact the bound of Theorem 1 is the exact universal contraction
+constant for the \emph{smaller} hull \(\mathcal I_n\) when \(n\) is
+even, \(n\ge4\). To see this, take \(M\) to be the direct sum of
+one-half the adjacency matrix of the cycle of length \(n-1\) and the
+\(1\) by \(1\) identity block. The set \(S\) consisting of the cycle
+vertices is odd and satisfies \(b_M(S)=0\), so its odd-set inequality
+forces \[
+(1-a)b_{W_n}(S)=(1-a)\frac{2(n-1)}n\ge1.
+\] This proves the matching upper bound for \(\mathcal I_n\) only. In
+odd dimension \(n\ge3\), the smaller-hull universal contraction constant
+is zero: take \(M\) to be one-half the adjacency matrix of the entire
+odd cycle and \(S=[n]\), so \(b_M(S)=0\) and \(b_{W_n}(S)=1\). The zero
+endpoint is feasible by Section 2. These smaller-hull statements do not
+claim optimality of either bound on \(\lambda_n\).
+
+\subsection{4. The odd-dimensional
+bound}\label{the-odd-dimensional-bound}
+
+The smaller hull cannot by itself give a positive contraction in odd
+dimension. The H-unistochastic hull contains another useful exchangeable
+point.
+
+\textbf{Theorem 2.} For every odd \(n\ge3\), \[
+\lambda_n\ge \frac{2(n-1)}{5n}.
+\]
+
+\textbf{Proof.} Let \(F_n\) be the normalized complex Fourier matrix,
+with entries \(n^{-1/2}\exp(2\pi i jk/n)\) for \(0\le j,k<n\). Choose a
+list of \(n\) signs \(\varepsilon_k\) having sum one (possible since
+\(n\) is odd). Then \[
+U=F_n\operatorname{diag}(\varepsilon_0,\ldots,\varepsilon_{n-1})F_n^*
+\] is Hermitian and unitary. Because all Fourier entries have squared
+modulus \(1/n\), each \(U_{jj}\) is \(1/n\). Let \(Q_n\) be the average
+of the squared-entry matrix of \(U\) under all simultaneous permutation
+similarities of its rows and columns. Each summand is H-unistochastic
+(the corresponding unitary is obtained by the same permutation
+similarity of \(U\)), so \(Q_n\in\mathcal B_n^h\). Its diagonal is
+constant \(1/n^2\), and by permutation symmetry and its unit row sums
+its off-diagonal entry is \((n+1)/n^2\). Equivalently, \[
+Q_n=(1+1/n)W_n-I_n/n.
+\] This use of a permutation average is finite and exact; it does not
+assume the existence of a real Hadamard matrix.
+
+For an arbitrary \(M\in\mathcal B_n^{\mathrm{sym}}\) form \[
+C=\frac{2(n-1)}{3n}M+\frac13 W_n+\frac{2}{3n}I_n.
+\] The coefficients are nonnegative and sum to one. Hence \(C\) is
+symmetric bistochastic. For an odd set \(S\) with \(3\le s\le n\), its
+latter two summands give \[
+b_C(S)\ \ge\ \frac{s(n-s+1)}{3n}+\frac{2s}{3n}
+=\frac{s(n-s+3)}{3n}\ge1.
+\] For the last inequality, subtracting \(3n\) from the numerator gives
+the nonnegative product \((s-3)(n-s)\). Singletons again give equality
+automatically. Section 2 yields
+\(C\in\mathcal I_n\subseteq\mathcal B_n^h\).
+
+Finally the exact convex combination \[
+\begin{aligned}
+\frac25 Q_n+\frac35 C
+&= \frac{2(n-1)}{5n}M
+ +\left(\frac35+\frac{2}{5n}\right)W_n\\
+&=\frac{2(n-1)}{5n}M+
+ \left(1-\frac{2(n-1)}{5n}\right)W_n
+\end{aligned}
+\] belongs to \(\mathcal B_n^h\). As \(M\) was arbitrary, this proves
+Theorem 2.
+
+\subsection{5. Separation from the real correlation
+parameter}\label{separation-from-the-real-correlation-parameter}
+
+The known order of magnitude of \(\rho_n\) supplies the other side of
+the comparison. For completeness we give the precise identification with
+the real graph-theoretic Grothendieck constant. For the loopless
+complete graph \(K_n\), write \(\pi\) for projection onto one coordinate
+for each unordered off-diagonal pair \(i<j\); write
+\[E=\pi(\mathcal E_n),\qquad P=\pi(\mathcal Q_n).\] Because all diagonal
+entries are one, membership in either original matrix set is determined
+by its projected coordinates. In particular
+\(\rho\mathcal E_n+(1-\rho)I_n\subseteq\mathcal Q_n\) is equivalent to
+\(\rho E\subseteq P\). For \(n\ge2\), the cut polytope \(P\) contains
+the origin in its interior: the equal-weight average of the sign
+products is zero, and for a nonzero edge coefficient vector \(w\) the
+quadratic form \(\sum_{i<j}w_{ij}s_i s_j\) is not identically zero, by
+orthogonality of the distinct sign monomials under the uniform sign
+measure. Its mean is zero, so it takes both positive and negative
+values. This also shows all nonzero support denominators below are
+positive.
+
+By support-function comparison, or equivalently Laurent--Varvitsiotis
+{[}4, Lemma 2.1{]}, \[
+\begin{aligned}
+\rho_n&=\frac1{\kappa(K_n)},\\
+\kappa(K_n)&=\sup_{w\ne0}
+\frac{\displaystyle\max_{v_1,\ldots,v_n\in S^{n-1}}
+  \sum_{i<j}w_{ij}\langle v_i,v_j\rangle}
+{\displaystyle\max_{s_1,\ldots,s_n\in\{-1,1\}}
+  \sum_{i<j}w_{ij}s_i s_j}.
+\end{aligned}
+\] Here \(S^{n-1}\subseteq\mathbb R^n\), and the Gram representation is
+equivalent to the real elliptope. This is the \textbf{one-sided}
+Grothendieck constant for the loopless complete graph, not the classical
+real bipartite Grothendieck constant and not the absolute-value or
+positive-semidefinite-only versions.
+
+Alon, K. Makarychev, Y. Makarychev and Naor {[}5, Definition 2.1,
+Theorem 4.2 and the upper estimate in Section 3{]} proved
+\(\kappa(K_n)=\Theta(\log n)\). Consequently \(\rho_n=\Theta(1/\log n)\)
+and in particular \(\rho_n\to0\). This is established earlier work, not
+a novelty of our note.
+
+\textbf{Corollary.} O'Meara--Pereira Conjecture 1 is false. Indeed, the
+even lower bounds of Theorem 1 tend to \(1/2\), and the odd lower bounds
+of Theorem 2 tend to \(2/5\). Therefore \[
+\liminf_{n\to\infty}\lambda_n\ge\frac25,
+\qquad
+\lim_{n\to\infty}\rho_n=0.
+\] For every sufficiently large \(n\) the inequality
+\(\lambda_n>\rho_n\) holds, not merely for an infinite subsequence.
+Neither exact general value of \(\lambda_n\) nor the smallest
+counterexample dimension is claimed.
+
+\subsection{6. An explicit, nonoptimized
+cutoff}\label{an-explicit-nonoptimized-cutoff}
+
+For an optional numerical dimension bound we give a short quantitative
+adaptation of the earlier net and replication method in Alon et
+al.~{[}5, Section 4{]}. This is included only to make the strict
+separation dimension explicit, not as a new Grothendieck theorem
+independent of the earlier work.
+
+\textbf{Lemma.} For \(n\ge100\cdot3^{32}\), one has \(\rho_n<3/10\).
+
+Choose a finite maximal \(1\)-separated set \(X\) on the real unit
+sphere \(S^{15}\subseteq\mathbb R^{16}\), with distinct elements at
+Euclidean distance greater than one. A greedy construction terminates:
+the open radius-\(1/2\) balls centered on its points are disjoint and
+lie in the ball of radius \(3/2\) around the origin. Comparing volumes
+gives \(H:=|X|\le3^{16}\). Maximality implies that every unit vector is
+within distance one of an element of \(X\), so for every unit \(y\)
+there is an \(x\in X\) with \(\langle x,y\rangle\ge1/2\).
+
+Set \(k=100\cdot3^{16}\) and \(N_0=Hk\). Take the Gram matrix of \(N_0\)
+unit vectors obtained by making \(k\) labeled copies of every
+\(x\in X\). If \(n>N_0\), adjoin extra orthogonal unit vectors to obtain
+a correlation matrix of size \(n\) (there is no rank limitation).
+Suppose \(\rho=\rho_n\ge3/10\). By the definition of \(\rho_n\), the
+contracted Gram matrix lies in \(\mathcal Q_n\), so it is realized by a
+finite probability distribution of signs. Restrict this distribution to
+the \(N_0\) labeled copies. Realize its finitely many outcomes on a
+probability interval \([0,1]\) with Lebesgue measure; write their sign
+functions as \(\sigma_{x,i}(t)\) for \(x\in X\) and \(1\le i\le k\).
+Define the real functions \[
+f_x=\frac{1}{k\sqrt\rho}\sum_{i=1}^k\sigma_{x,i}
+\quad\text{in }L^2[0,1].
+\] For distinct \(x,y\) every sign-coordinate pair has expectation
+\(\rho\langle x,y\rangle\). For each \(x\), the off-diagonal pairs of
+distinct copies of \(x\) have expectation \(\rho\) and the \(k\)
+diagonal pairs have expectation one. Therefore \[
+\langle f_x,f_y\rangle=
+\begin{cases}
+\langle x,y\rangle,&x\ne y,\\
+1+\epsilon,&x=y,
+\end{cases}
+\qquad
+\epsilon=\frac{1/\rho-1}{k}\in[0,7/(3k)].
+\] Pointwise \(|f_x|\le1/\sqrt\rho\le\sqrt{10/3}\).
+
+Let \(u_x=x\oplus\sqrt\epsilon\,e_x\) in
+\(\mathbb R^{16}\oplus\mathbb R^H\), where \(e_x\) are its second
+summand's standard basis vectors. Their Gram matrix is exactly the above
+Gram matrix of \(f_x\). Equality of the Gram matrices defines a linear
+isometry of the span of the \(u_x\) onto the span of the \(f_x\), since
+all linear relations have the same squared norm on the two sides. Extend
+it to a linear isometry from the whole finite-dimensional ambient space
+into the infinite-dimensional real \(L^2[0,1]\) by choosing additional
+orthonormal functions in the complementary subspace. Write \(T\) for its
+restriction to the first summand \(\mathbb R^{16}\). Then, for all
+\(x\in X\), \[
+\|f_x-Tx\|_2^2=\epsilon.
+\]
+
+The sixteen coordinate functions \(\psi_j=T(e_j)\) are orthonormal.
+Choose measurable versions and put
+\(g(t)=(\psi_1(t),\ldots,\psi_{16}(t))\). Since \(X\) is finite, all
+identities \(Tx(t)=\langle x,g(t)\rangle\) hold simultaneously almost
+everywhere. By the net property, also when \(g(t)=0\), \[
+\max_{x\in X}|Tx(t)|\ge\tfrac12\|g(t)\|,
+\qquad
+\left\|\max_{x\in X}|Tx|\right\|_2\ge\tfrac12\sqrt{16}=2.
+\] On the other hand the triangle inequality, the pointwise bound on
+\(f_x\), and the elementary bound of a maximum of squares by their sum
+give \[
+\begin{aligned}
+\left\|\max_{x\in X}|Tx|\right\|_2
+&\le \left\|\max_{x\in X}|f_x|\right\|_2
+ +\left\|\max_{x\in X}|Tx-f_x|\right\|_2\\
+&\le \sqrt{10/3}+\sqrt{\sum_{x\in X}\|Tx-f_x\|_2^2}\\
+&\le \sqrt{10/3}+\sqrt{7/300}\\
+&< 11/6+1/6=2.
+\end{aligned}
+\] The penultimate bound uses \(H/k\le1/100\). The strict last line
+follows by squaring the two respective positive bounds. This is a
+contradiction and proves the lemma.
+
+For even \(n\ge4\) and odd \(n\ge5\) our lower bounds exceed \(3/10\).
+Thus the lemma gives the explicit statement \[
+\lambda_n>\rho_n
+\qquad\text{for every integer }n\ge
+100\cdot3^{32}=185302018885184100.
+\] This coarse cutoff is a proof bound only, not an estimate of the
+first dimension where equality fails. The earlier exact
+small-dimensional values are unaffected. In particular the argument does
+not require constructing or storing a matrix of this enormous order.
+
+\subsection{7. Reproducibility}\label{reproducibility}
+
+The following standalone Python program uses only exact integer and
+rational arithmetic. It checks the scalar odd-set inequalities for both
+parity formulas, the precise mixing coefficients, the exchangeable
+Fourier average's diagonal and off-diagonal identities, and a finite set
+of illustrative Katz extreme-point types (all allowed size partitions
+for \(3\le n\le10\)). For these representatives it checks every actual
+odd subset, and the matching upper witnesses in the even case. The
+cutoff arithmetic is also checked exactly; the argument in Section 6 is
+analytical, not a finite search at that dimension. The theorem relies on
+the published matching-polytope result and the analytic proofs above,
+not extrapolation from the finite checks. The identical source is in
+\texttt{verify.py} and its captured output is in
+\texttt{verification.txt}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact arithmetic checks supporting the OP contraction proof."""}
+
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction }\ImportTok{as}\NormalTok{ F}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ comb}
+
+
+\KeywordTok{def}\NormalTok{ even\_alpha(n):}
+    \ControlFlowTok{return}\NormalTok{ F(n }\OperatorTok{{-}} \DecValTok{2}\NormalTok{, }\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{))}
+
+
+\KeywordTok{def}\NormalTok{ odd\_alpha(n):}
+    \ControlFlowTok{return}\NormalTok{ F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), }\DecValTok{5} \OperatorTok{*}\NormalTok{ n)}
+
+
+\KeywordTok{def}\NormalTok{ loop\_cross(A, S):}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(A)}
+\NormalTok{    S }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(S)}
+    \ControlFlowTok{return} \BuiltInTok{sum}\NormalTok{(A[i][i] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ S) }\OperatorTok{+} \BuiltInTok{sum}\NormalTok{(}
+\NormalTok{        A[i][j] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ S }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ j }\KeywordTok{not} \KeywordTok{in}\NormalTok{ S)}
+
+
+\KeywordTok{def}\NormalTok{ stochastic(A):}
+    \ControlFlowTok{return}\NormalTok{ (}\BuiltInTok{all}\NormalTok{(v }\OperatorTok{\textgreater{}=} \DecValTok{0} \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ row)}
+            \KeywordTok{and} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(row) }\OperatorTok{==} \DecValTok{1} \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ A)}
+            \KeywordTok{and} \BuiltInTok{all}\NormalTok{(A[i][j] }\OperatorTok{==}\NormalTok{ A[j][i]}
+                    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(A)) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(A))))}
+
+
+\KeywordTok{def}\NormalTok{ diagonal(n):}
+    \ControlFlowTok{return}\NormalTok{ [[F(i }\OperatorTok{==}\NormalTok{ j) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+
+
+\KeywordTok{def}\NormalTok{ uniform(n):}
+    \ControlFlowTok{return}\NormalTok{ [[F(}\DecValTok{1}\NormalTok{, n)] }\OperatorTok{*}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+
+
+\KeywordTok{def}\NormalTok{ linear(}\OperatorTok{*}\NormalTok{terms):}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(terms[}\DecValTok{0}\NormalTok{][}\DecValTok{1}\NormalTok{])}
+    \ControlFlowTok{return}\NormalTok{ [[}\BuiltInTok{sum}\NormalTok{(c }\OperatorTok{*}\NormalTok{ A[i][j] }\ControlFlowTok{for}\NormalTok{ c, A }\KeywordTok{in}\NormalTok{ terms)}
+             \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+
+
+\KeywordTok{def}\NormalTok{ katz(parts):}
+    \CommentTok{"""One representative of each specified Katz block type."""}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(parts)}
+\NormalTok{    M }\OperatorTok{=}\NormalTok{ [[F(}\DecValTok{0}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{    base }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in}\NormalTok{ parts:}
+        \ControlFlowTok{if}\NormalTok{ m }\OperatorTok{==} \DecValTok{1}\NormalTok{:}
+\NormalTok{            M[base][base] }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{)}
+        \ControlFlowTok{elif}\NormalTok{ m }\OperatorTok{==} \DecValTok{2}\NormalTok{:}
+\NormalTok{            M[base][base }\OperatorTok{+} \DecValTok{1}\NormalTok{] }\OperatorTok{=}\NormalTok{ M[base }\OperatorTok{+} \DecValTok{1}\NormalTok{][base] }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{)}
+        \ControlFlowTok{else}\NormalTok{:}
+            \ControlFlowTok{assert}\NormalTok{ m }\OperatorTok{\textgreater{}=} \DecValTok{3} \KeywordTok{and}\NormalTok{ m }\OperatorTok{\%} \DecValTok{2}
+            \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m):}
+\NormalTok{                j }\OperatorTok{=}\NormalTok{ (i }\OperatorTok{+} \DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ m}
+\NormalTok{                M[base }\OperatorTok{+}\NormalTok{ i][base }\OperatorTok{+}\NormalTok{ j] }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{)}
+\NormalTok{                M[base }\OperatorTok{+}\NormalTok{ j][base }\OperatorTok{+}\NormalTok{ i] }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{)}
+\NormalTok{        base }\OperatorTok{+=}\NormalTok{ m}
+    \ControlFlowTok{assert}\NormalTok{ stochastic(M)}
+    \ControlFlowTok{return}\NormalTok{ M}
+
+
+\KeywordTok{def}\NormalTok{ partitions(n, low}\OperatorTok{=}\DecValTok{1}\NormalTok{):}
+    \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{==} \DecValTok{0}\NormalTok{:}
+        \ControlFlowTok{yield}\NormalTok{ ()}
+    \ControlFlowTok{else}\NormalTok{:}
+        \ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(low, n }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+            \ControlFlowTok{if}\NormalTok{ m }\OperatorTok{\textless{}=} \DecValTok{2} \KeywordTok{or}\NormalTok{ m }\OperatorTok{\%} \DecValTok{2}\NormalTok{:}
+                \ControlFlowTok{for}\NormalTok{ tail }\KeywordTok{in}\NormalTok{ partitions(n }\OperatorTok{{-}}\NormalTok{ m, m):}
+                    \ControlFlowTok{yield}\NormalTok{ (m,) }\OperatorTok{+}\NormalTok{ tail}
+
+
+\KeywordTok{def}\NormalTok{ check\_all\_sizes():}
+\NormalTok{    ne }\OperatorTok{=}\NormalTok{ no }\OperatorTok{=}\NormalTok{ tests }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, }\DecValTok{129}\NormalTok{):}
+        \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0}\NormalTok{:}
+\NormalTok{            ne }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{            a }\OperatorTok{=}\NormalTok{ even\_alpha(n)}
+            \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, n, }\DecValTok{2}\NormalTok{):}
+                \ControlFlowTok{assert}\NormalTok{ F(s }\OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ s }\OperatorTok{+} \DecValTok{1}\NormalTok{), n) }\OperatorTok{\textgreater{}=}\NormalTok{ F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), n)}
+                \ControlFlowTok{assert}\NormalTok{ (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ a) }\OperatorTok{*}\NormalTok{ F(s }\OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ s }\OperatorTok{+} \DecValTok{1}\NormalTok{), n) }\OperatorTok{\textgreater{}=} \DecValTok{1}
+\NormalTok{                tests }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{assert}\NormalTok{ (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ a) }\OperatorTok{*}\NormalTok{ F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), n) }\OperatorTok{==} \DecValTok{1}
+        \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{            no }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{            a }\OperatorTok{=}\NormalTok{ odd\_alpha(n)}
+            \CommentTok{\# Exact coefficients of the M,W,I decomposition.}
+            \ControlFlowTok{assert}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{) }\OperatorTok{*}\NormalTok{ F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), }\DecValTok{3} \OperatorTok{*}\NormalTok{ n) }\OperatorTok{==}\NormalTok{ a}
+            \ControlFlowTok{assert}\NormalTok{ F(}\DecValTok{2}\NormalTok{, }\DecValTok{5}\NormalTok{) }\OperatorTok{*}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n)) }\OperatorTok{+}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{5}\NormalTok{) }\OperatorTok{==} \DecValTok{1} \OperatorTok{{-}}\NormalTok{ a}
+            \ControlFlowTok{assert} \OperatorTok{{-}}\NormalTok{F(}\DecValTok{2}\NormalTok{, }\DecValTok{5} \OperatorTok{*}\NormalTok{ n) }\OperatorTok{+}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{) }\OperatorTok{*}\NormalTok{ F(}\DecValTok{2}\NormalTok{, }\DecValTok{3} \OperatorTok{*}\NormalTok{ n) }\OperatorTok{==} \DecValTok{0}
+            \CommentTok{\# A sign list of odd length with trace one exists.}
+\NormalTok{            plus, minus }\OperatorTok{=}\NormalTok{ (n }\OperatorTok{+} \DecValTok{1}\NormalTok{) }\OperatorTok{//} \DecValTok{2}\NormalTok{, (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{//} \DecValTok{2}
+            \ControlFlowTok{assert}\NormalTok{ plus }\OperatorTok{+}\NormalTok{ minus }\OperatorTok{==}\NormalTok{ n }\KeywordTok{and}\NormalTok{ plus }\OperatorTok{{-}}\NormalTok{ minus }\OperatorTok{==} \DecValTok{1}
+            \CommentTok{\# Diagonal and off{-}diagonal of the conjugation average Q.}
+\NormalTok{            d, o }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n }\OperatorTok{*}\NormalTok{ n), F(n }\OperatorTok{+} \DecValTok{1}\NormalTok{, n }\OperatorTok{*}\NormalTok{ n)}
+            \ControlFlowTok{assert}\NormalTok{ d }\OperatorTok{+}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{*}\NormalTok{ o }\OperatorTok{==} \DecValTok{1}
+            \ControlFlowTok{assert}\NormalTok{ d }\OperatorTok{==}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n)) }\OperatorTok{/}\NormalTok{ n }\OperatorTok{{-}}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n)}
+            \ControlFlowTok{assert}\NormalTok{ o }\OperatorTok{==}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n)) }\OperatorTok{/}\NormalTok{ n}
+            \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, n }\OperatorTok{+} \DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{):}
+                \ControlFlowTok{assert}\NormalTok{ F(s }\OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ s }\OperatorTok{+} \DecValTok{3}\NormalTok{), }\DecValTok{3} \OperatorTok{*}\NormalTok{ n) }\OperatorTok{\textgreater{}=} \DecValTok{1}
+                \ControlFlowTok{assert}\NormalTok{ s }\OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ s }\OperatorTok{+} \DecValTok{3}\NormalTok{) }\OperatorTok{{-}} \DecValTok{3} \OperatorTok{*}\NormalTok{ n }\OperatorTok{==}\NormalTok{ (s }\OperatorTok{{-}} \DecValTok{3}\NormalTok{) }\OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}}\NormalTok{ s)}
+\NormalTok{                tests }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"size inequalities n=3..128: even }\SpecialCharTok{\{}\NormalTok{ne}\SpecialCharTok{\}}\SpecialStringTok{, odd }\SpecialCharTok{\{}\NormalTok{no}\SpecialCharTok{\}}\SpecialStringTok{, tests }\SpecialCharTok{\{}\NormalTok{tests}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ check\_katz():}
+\NormalTok{    count }\OperatorTok{=}\NormalTok{ checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, }\DecValTok{11}\NormalTok{):}
+\NormalTok{        W, I }\OperatorTok{=}\NormalTok{ uniform(n), diagonal(n)}
+\NormalTok{        types }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(partitions(n))}
+        \ControlFlowTok{for}\NormalTok{ parts }\KeywordTok{in}\NormalTok{ types:}
+\NormalTok{            M }\OperatorTok{=}\NormalTok{ katz(parts)}
+            \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0}\NormalTok{:}
+\NormalTok{                a }\OperatorTok{=}\NormalTok{ even\_alpha(n)}
+\NormalTok{                A }\OperatorTok{=}\NormalTok{ linear((a, M), (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ a, W))}
+\NormalTok{                R }\OperatorTok{=}\NormalTok{ A}
+            \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{                a }\OperatorTok{=}\NormalTok{ odd\_alpha(n)}
+\NormalTok{                A }\OperatorTok{=}\NormalTok{ linear((a, M), (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ a, W))}
+\NormalTok{                Q }\OperatorTok{=}\NormalTok{ linear((}\DecValTok{1} \OperatorTok{+}\NormalTok{ F(}\DecValTok{1}\NormalTok{, n), W), (}\OperatorTok{{-}}\NormalTok{F(}\DecValTok{1}\NormalTok{, n), I))}
+                \ControlFlowTok{assert}\NormalTok{ stochastic(Q)}
+\NormalTok{                R }\OperatorTok{=}\NormalTok{ linear((F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), }\DecValTok{3} \OperatorTok{*}\NormalTok{ n), M),}
+\NormalTok{                           (F(}\DecValTok{1}\NormalTok{, }\DecValTok{3}\NormalTok{), W), (F(}\DecValTok{2}\NormalTok{, }\DecValTok{3} \OperatorTok{*}\NormalTok{ n), I))}
+                \ControlFlowTok{assert}\NormalTok{ A }\OperatorTok{==}\NormalTok{ linear((F(}\DecValTok{2}\NormalTok{, }\DecValTok{5}\NormalTok{), Q), (F(}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{), R))}
+            \ControlFlowTok{assert}\NormalTok{ stochastic(R)}
+            \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, n }\OperatorTok{+} \DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{):}
+                \ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(n), s):}
+                    \ControlFlowTok{assert}\NormalTok{ loop\_cross(R, S) }\OperatorTok{\textgreater{}=} \DecValTok{1}
+\NormalTok{                    checks }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{            count }\OperatorTok{+=} \DecValTok{1}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"Katz types n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{: }\SpecialCharTok{\{}\BuiltInTok{len}\NormalTok{(types)}\SpecialCharTok{\}}\SpecialStringTok{, "}
+              \SpecialStringTok{f"odd subsets per type=}\SpecialCharTok{\{}\DecValTok{2} \OperatorTok{**}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0}\NormalTok{:}
+\NormalTok{            M }\OperatorTok{=}\NormalTok{ katz((n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{, }\DecValTok{1}\NormalTok{))}
+\NormalTok{            S }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{range}\NormalTok{(n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{))}
+            \ControlFlowTok{assert}\NormalTok{ loop\_cross(M, S) }\OperatorTok{==} \DecValTok{0}
+            \ControlFlowTok{assert}\NormalTok{ loop\_cross(W, S) }\OperatorTok{==}\NormalTok{ F(}\DecValTok{2} \OperatorTok{*}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), n)}
+\NormalTok{            a }\OperatorTok{=}\NormalTok{ even\_alpha(n)}
+            \ControlFlowTok{assert}\NormalTok{ loop\_cross(linear((a, M), (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ a, W)), S) }\OperatorTok{==} \DecValTok{1}
+\NormalTok{            b }\OperatorTok{=}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ a) }\OperatorTok{/} \DecValTok{2}
+            \ControlFlowTok{assert}\NormalTok{ loop\_cross(linear((b, M), (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ b, W)), S) }\OperatorTok{\textless{}} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"Katz representatives=}\SpecialCharTok{\{}\NormalTok{count}\SpecialCharTok{\}}\SpecialStringTok{, actual odd{-}set checks=}\SpecialCharTok{\{}\NormalTok{checks}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"even smaller{-}hull upper witnesses verified at n=4,6,8,10"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ cutoff\_arithmetic():}
+\NormalTok{    N }\OperatorTok{=} \DecValTok{100} \OperatorTok{*} \DecValTok{3} \OperatorTok{**} \DecValTok{32}
+\NormalTok{    Hmax }\OperatorTok{=} \DecValTok{3} \OperatorTok{**} \DecValTok{16}
+\NormalTok{    k }\OperatorTok{=} \DecValTok{100} \OperatorTok{*}\NormalTok{ Hmax}
+    \ControlFlowTok{assert}\NormalTok{ Hmax }\OperatorTok{*}\NormalTok{ k }\OperatorTok{==}\NormalTok{ N}
+    \ControlFlowTok{assert}\NormalTok{ F(}\DecValTok{7}\NormalTok{, }\DecValTok{3} \OperatorTok{*}\NormalTok{ k) }\OperatorTok{*}\NormalTok{ Hmax }\OperatorTok{==}\NormalTok{ F(}\DecValTok{7}\NormalTok{, }\DecValTok{300}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ F(}\DecValTok{10}\NormalTok{, }\DecValTok{3}\NormalTok{) }\OperatorTok{\textless{}}\NormalTok{ F(}\DecValTok{11}\NormalTok{, }\DecValTok{6}\NormalTok{) }\OperatorTok{**} \DecValTok{2}
+    \ControlFlowTok{assert}\NormalTok{ F(}\DecValTok{7}\NormalTok{, }\DecValTok{300}\NormalTok{) }\OperatorTok{\textless{}}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{6}\NormalTok{) }\OperatorTok{**} \DecValTok{2}
+    \ControlFlowTok{assert}\NormalTok{ even\_alpha(}\DecValTok{4}\NormalTok{) }\OperatorTok{\textgreater{}}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{10}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ odd\_alpha(}\DecValTok{5}\NormalTok{) }\OperatorTok{\textgreater{}}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{10}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ even\_alpha(N) }\OperatorTok{\textgreater{}}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{10}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ odd\_alpha(N }\OperatorTok{+} \DecValTok{1}\NormalTok{) }\OperatorTok{\textgreater{}}\NormalTok{ F(}\DecValTok{3}\NormalTok{, }\DecValTok{10}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"explicit cutoff N=}\SpecialCharTok{\{}\NormalTok{N}\SpecialCharTok{\}}\SpecialStringTok{, net cap=}\SpecialCharTok{\{}\NormalTok{Hmax}\SpecialCharTok{\}}\SpecialStringTok{, replicas=}\SpecialCharTok{\{}\NormalTok{k}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"strict squared inequalities: 10/3\textless{}121/36 and 7/300\textless{}1/36"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    check\_all\_sizes()}
+\NormalTok{    check\_katz()}
+\NormalTok{    cutoff\_arithmetic()}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"PASS: exact rational checks for both parities and cutoff constants"}\NormalTok{)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{References}\label{references}
+
+{[}1{]} C. O'Meara and R. Pereira, \emph{Self-dual maps and symmetric
+bistochastic matrices}, Linear and Multilinear Algebra \textbf{61}(1)
+(2013), 23--34, DOI:
+\href{https://doi.org/10.1080/03081087.2012.661427}{10.1080/03081087.2012.661427}.
+Author manuscript
+\href{https://arxiv.org/pdf/1210.2579v2}{arXiv:1210.2579v2}, 13 November
+2012; Section 1 (definitions and Katz theorem), Problem 1 and Theorem 3,
+Corollary 8 and Proposition 5, Section 6 Conjecture 1.
+
+{[}2{]} M. Marshall, \emph{Error Estimates in the Optimization of Degree
+Two Polynomials on a Discrete Hypercube}, SIAM Journal on Optimization
+\textbf{16}(1) (2005), 297--309, DOI:
+\href{https://doi.org/10.1137/030602228}{10.1137/030602228}. Earlier
+correlation-parameter results cited in {[}1{]}.
+
+{[}3{]} J. Edmonds, \emph{Maximum Matching and a Polyhedron With
+0,1-Vertices}, Journal of Research of the National Bureau of Standards,
+Section B \textbf{69B}(1--2) (1965), 125--130, DOI:
+\href{https://doi.org/10.6028/JRES.069B.013}{10.6028/JRES.069B.013}.
+\href{https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn1-2p125_A1b.pdf}{Author
+paper, NIST}, p.~126, inequalities (1)--(3) and Theorem (P).
+
+{[}4{]} M. Laurent and A. Varvitsiotis, \emph{Computing the Grothendieck
+constant of some graph classes}, Operations Research Letters
+\textbf{39}(6) (2011), 452--456, DOI:
+\href{https://doi.org/10.1016/j.orl.2011.09.003}{10.1016/j.orl.2011.09.003}.
+\href{https://homepages.cwi.nl/~monique/files/grothendieck_journal.pdf}{Author
+manuscript}, Lemma 2.1 (p.~2), remark after Theorem 3.6 (p.~4).
+
+{[}5{]} N. Alon, K. Makarychev, Y. Makarychev and A. Naor,
+\emph{Quadratic forms on graphs}, Inventiones Mathematicae
+\textbf{163}(3) (2006), 499--522, DOI:
+\href{https://doi.org/10.1007/s00222-005-0465-9}{10.1007/s00222-005-0465-9}.
+\href{https://www.ias.edu/sites/default/files/math/csdm/04-05/nalon_quadratic_forms_on_graphs.pdf}{Author
+manuscript at IAS}, Definition 2.1, Section 3 and Theorem 4.2; original
+net and replication method in Section 4.
+
+\end{document}
