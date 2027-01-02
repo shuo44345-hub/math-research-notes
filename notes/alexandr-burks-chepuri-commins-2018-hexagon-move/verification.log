@@ -1,0 +1,16 @@
+exact sparse polynomial identities: 16
+  S, X, Y, bottom diagonal x, bottom diagonal y, gamma corrected factor, delta factor, literal defect, gamma+delta, gamma+rx, gamma+ry, top diagonal x, top diagonal y, C compensation, F compensation, common gamma shift
+all2 literal A..Q: 3/4, 3/4, 2, 27/8, 27/8, 2, 9/2, 3/4, 27/8, 729/256, 27/8, 3/4, 12, 12, 27/16, 27/16, 1/16
+all2 corrected A..Q: 3/4, 3/4, 2, 13/4, 13/4, 2, 9/2, 3/4, 13/4, 169/62, 13/4, 3/4, 12, 12, 52/31, 52/31, 2/31
+all2 literal L0,tL: 8/15 -> 2889/5360 difference 91/16080
+all2 literal z,L0: 10/3 -> 407/120
+all2 both output tuples strictly positive; corrected 49 entries agree
+all1 and all2 except i=1: literal and corrected responses agree
+deterministic rational inputs: 360
+  corrected expanded vs paired and full responses: 360
+  admissible physical outputs: 306
+  signed direct-edge outputs, algebraic check only: 54
+  literal equal with i=1: 69
+  literal unequal with i!=1: 291
+  admissible alternative common-gamma shifts unequal: 306
+PASS: exact polynomial certificates and rational full-response checks.
