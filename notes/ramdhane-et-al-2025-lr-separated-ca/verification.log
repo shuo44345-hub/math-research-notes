@@ -1,0 +1,14 @@
+offset-matrix finite collisions: 70
+balanced bilinear-star parameter choices: 30
+balanced nonlinear permutation-star finite collisions: 30
+balanced adjacent-site finite collisions: 1444
+  including no-common-collision exponent pairs: 336
+  including genuinely unequal coupling choices: 703
+balanced spaced-correlation choices: 847
+  including no-common-collision exponent pairs: 196
+  F_7,D=4,q=2,r=3 exact difference counts: [121765, 117306, 118335, 115248, 115248, 118335, 117306]
+balanced ternary D=3 tables: 1680
+  additive tables / rules: 96 384
+  nonadditive rules: 6336
+  nonadditive first imbalance by length: {2: 5928, 3: 384, 4: 24}
+PASS: exact finite checks; structural theorems proved separately.
