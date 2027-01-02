@@ -1,0 +1,7 @@
+Even one-chord center differences: 5 1526 175602 24360204
+Finite one-chord formula illustrations: 76
+Finite subset-DP pairs / brute crosschecks / formula crosschecks: 45 10 8
+Exterior graph geometry illustrations: 462
+Finite-grid modular path checks: 19500
+Exact rational sufficient-constant comparisons: PASS
+All finite checks passed; infinite assertions are proved in the note.
