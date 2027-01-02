@@ -1,0 +1,9 @@
+S3: order 6, classes 2, isolated 0, components ((1, 1),), representative pairs 6
+A4: order 12, classes 3, isolated 0, components ((1, 2),), representative pairs 40
+S3 x A4: order 72, classes 11, isolated 5, components ((1, 2), (1, 2)), representative pairs 2227
+F(5,2;4): order 10, classes 3, isolated 0, components ((1, 2),), representative pairs 24
+F(7,3;2): order 21, classes 4, isolated 0, components ((2, 2),), representative pairs 142
+Order 210 product: order 210, classes 19, isolated 7, components ((2, 4), (2, 4)), representative pairs 19852
+F(23,11;2): order 253, classes 12, isolated 0, components ((2, 10),), representative pairs 28986
+Three-factor graph illustration: factors ((2, 1), (2, 2), (2, 10)), components ((4, 40), (4, 40), (8, 20), (8, 20))
+All exact finite checks passed.
