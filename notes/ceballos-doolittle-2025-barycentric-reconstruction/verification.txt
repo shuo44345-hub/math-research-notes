@@ -1,0 +1,8 @@
+Boundary simplex dimension 1 : chambers 6 square incidences 0 braid incidences 0
+Boundary simplex dimension 2 : chambers 24 square incidences 24 braid incidences 24
+Boundary simplex dimension 3 : chambers 120 square incidences 360 braid incidences 240
+Boundary simplex dimension 4 : chambers 720 square incidences 4320 braid incidences 2160
+Torus subdivision: chambers 192 square incidences 192 braid incidences 192
+Braid swap patterns: 8 tested, only zero switches admissible
+Suspension: chambers 240 all cross squares and star components exact
+All illustrative exact checks passed.
