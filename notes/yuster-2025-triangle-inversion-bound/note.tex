@@ -1,0 +1,968 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={A source-subtournament improvement for triangle inversions},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{A source-subtournament improvement for triangle inversions}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+A tournament is an abstract orientation of a complete graph. Let
+\(\operatorname{inv}_3(n)\) be the maximum, over all \(n\)-vertex
+tournaments, of the minimum number of subset inversions of size at most
+three required to obtain a transitive tournament. Yuster's Conjecture
+1.2 (Journal of Graph Theory, 2025) predicts leading constant \(1/12\).
+We prove the strict improvement
+
+\[
+\limsup_{n\to\infty}\frac{\operatorname{inv}_3(n)}{n^2}
+\leq \frac{32887}{331776}
+=0.099124107831790\ldots,
+\]
+
+from the earlier bound \(257/2592=0.099151234567901\ldots\). The gain is
+exactly \(1/36864\). We weight Yuster's local orthogonal-permutation
+construction by the density of induced nine-vertex tournaments with a
+source. An exhaustive, exact integer certificate for the \(6880\)
+isomorphism classes of such tournaments gives a stronger local packing
+bound, and a degree moment inequality gives a positive uniform density
+of this class in every large tournament. The conversion to an asymptotic
+bound uses the established Haxell--Rödl fractional-packing theorem and
+Yuster's four-cycle finishing argument. This is a partial result on the
+first assertion of Conjecture 1.2, not a proof of the conjectured
+constant or an extremizer classification.
+
+\section{1. Setting and previous
+bound}\label{setting-and-previous-bound}
+
+For a tournament \(T\) and a subset \(S\) of its vertices, inverting
+\(S\) reverses every arc whose two endpoints lie in \(S\). A family of
+subsets of size at most \(k\) is \(k\)-decycling if its inversions turn
+\(T\) into a transitive tournament, i.e.~the arcs all point consistently
+with a total order. Write \(\operatorname{inv}_k(T)\) for the minimum
+size of such a family and
+
+\[
+\operatorname{inv}_k(n)=
+\max_{|V(T)|=n}\operatorname{inv}_k(T).
+\]
+
+Only \(k=3\) is considered here. For a rank map
+\(\pi:V(T)\to\{0,\ldots,n-1\}\), let \(G(T,\pi)\) be the undirected
+graph of arcs pointing backward in the order \(\pi\). Reversing exactly
+those arcs yields a transitive tournament. The forward graph in Yuster's
+convention is \(G(T,\pi^{\mathrm{rev}})\), where
+\(\pi^{\mathrm{rev}}(v)=n-1-\pi(v)\). Thus every packing statement can
+be translated by reversing the rank maps.
+
+For an undirected graph \(G\), let \(\nu_3(G)\) be the maximum number of
+pairwise edge-disjoint triangles. A fractional triangle packing assigns
+a nonnegative weight to each triangle, with total weight on any one edge
+at most one. Its maximum total weight is denoted by \(\nu_3^*(G)\).
+
+Yuster's published first assertion of Conjecture 1.2 {[}1{]} is
+
+\[
+\operatorname{inv}_3(n)=(1+o(1))\frac{n^2}{12}.
+\]
+
+His Proposition 1.1 already establishes this asymptotic behavior for a
+random tournament, with probability tending to one. Theorem 1.3 gives
+the universal upper bound
+
+\[
+\operatorname{inv}_3(n)\leq
+\left(\frac{257}{2592}+o(1)\right)n^2.
+\]
+
+We improve this bound, retaining the existing lower bound
+\((1+o(1))n^2/12\). The separate assertion of Conjecture 1.2
+characterizing the asymptotic extremizers by quasirandomness is not
+addressed.
+
+We use one specific established computational result in {[}1{]}. For a
+\(q\)-vertex tournament \(Q\), call a family \(\mathcal P\) of rank maps
+orthogonal if, for each ordered pair of distinct vertices and each
+ordered pair of distinct ranks, precisely one map in the family sends
+that vertex pair to that rank pair. Thus \(|\mathcal P|=q(q-1)\). This
+is equivalent to Definition 3.5 in {[}1{]}, which specifies the
+increasing rank pairs and allows both orders of the vertex pair. Define
+
+\[
+a_{\mathcal P}(Q)=
+\frac{1}{q(q-1)}
+\sum_{\pi\in\mathcal P}\nu_3^*(G(Q,\pi)).
+\]
+
+Table 2 of {[}1{]}, together with the construction of orthogonal
+families and the computation preceding it, establishes that for \(q=9\)
+every tournament \(Q\) has an orthogonal family with
+
+\[
+a_{\mathcal P}(Q)\geq \zeta_0=\frac{67}{18}.
+\]
+
+The earlier Corollary 3.11 takes the minimum local average over all
+\(Q\); its resulting asymptotic coefficient is
+
+\[
+\frac18-\frac{\zeta_0}{2q(q-1)}
+=\frac18-\frac{67}{2592}
+=\frac{257}{2592}.
+\]
+
+We use this general local assertion as a prior theorem. We do not
+independently repeat the full nine-vertex tournament computation from
+{[}1{]}. Instead we give an independent exhaustive certificate for a
+special class, then prove a weighted version of the finite-to-asymptotic
+argument to use the guaranteed density of that class.
+
+\section{2. A stronger local bound for tournaments with a
+source}\label{a-stronger-local-bound-for-tournaments-with-a-source}
+
+A source in a tournament is a vertex all of whose incident arcs point
+outwards. A tournament on at least two vertices has at most one source.
+
+\textbf{Proposition 1 (finite certificate).} For every nine-vertex
+tournament \(Q\) with a source, there is an orthogonal family
+\(\mathcal P\) of \(72\) rank maps such that
+
+\[
+\frac{1}{72}\sum_{\pi\in\mathcal P}\nu_3(G(Q,\pi))
+\geq \frac{276}{72}=\frac{23}{6}.
+\]
+
+In particular the same statement holds with \(\nu_3^*\) in place of
+\(\nu_3\). The verification below is exhaustive for the source class,
+not a random sample of tournaments.
+
+\subsection{2.1. Complete enumeration}\label{complete-enumeration}
+
+Removing the source produces an arbitrary eight-vertex tournament.
+Conversely adjoining a source to any eight-vertex tournament gives a
+unique nine-vertex isomorphism class, and two extensions are isomorphic
+if and only if their eight-vertex remainders are isomorphic.
+
+For each \(m=1,\ldots,8\) we generate the tournament classes
+inductively. On the labeled set \(\{0,\ldots,m-1\}\), encode a
+tournament by a mask on the lexicographically ordered pairs \((i,j)\)
+with \(i<j\); a bit is one exactly when the arc is \(j\to i\). Use the
+same convention when representing the extension.
+
+We use an exact isomorphism-invariant canonicalization. Starting with
+vertex colors equal to their outdegrees, repeatedly refine a color by
+the tuple consisting of its previous color and its outneighbor counts in
+each existing color class, listed in increasing color order. The
+distinct tuples are assigned new consecutive colors in lexicographic
+order. Refinement never merges classes. If the number of classes does
+not increase, stop. The final ordered color classes are invariant under
+isomorphisms. Consider all permutations of the vertices \emph{within
+each} color class, concatenate the resulting lists in increasing color
+order, and compute the orientation mask in that relabeling. The minimum
+of these masks is the canonical representative.
+
+Two isomorphic tournaments have equal canonical masks, because an
+isomorphism identifies the refinement colors and induces a bijection of
+the candidate relabelings. Conversely, equal masks give actual
+relabelings exhibiting an isomorphism. It is therefore unnecessary to
+consider permutations between different final color classes.
+
+Begin with the single one-vertex tournament. From one representative of
+each \((m-1)\)-vertex class generate all \(2^{m-1}\) choices of arcs
+incident with a new vertex, canonicalize, and take the set of distinct
+masks. Every \(m\)-vertex tournament arises: delete any vertex, use an
+isomorphism of its remainder to a previously retained representative,
+and choose precisely the transported arcs incident with the new vertex.
+The canonicalization removes only isomorphic duplicates. Induction
+proves completeness and absence of distinct representatives of one
+class.
+
+The actual class counts for \(m=1,\ldots,8\) are
+
+\[
+1,\ 1,\ 2,\ 4,\ 12,\ 56,\ 456,\ 6880.
+\]
+
+Each eight-vertex representative is relabeled on \(\{1,\ldots,8\}\) and
+extended by a source at vertex \(0\). The arcs \(0\to i\) correspond to
+zero bits in our convention.
+
+\subsection{2.2. Exact orthogonal families and integral
+packings}\label{exact-orthogonal-families-and-integral-packings}
+
+Identify the nine rank labels with the elements of
+\(\mathbb F_9=\mathbb F_3[\iota]/(\iota^2+1)\), encoding \(a+b\iota\) by
+\(a+3b\). The polynomial \(X^2+1\) has no root in \(\mathbb F_3\), so
+this is a field. The \(72\) affine bijections are
+
+\[
+p_{a,b}(x)=ax+b,\qquad
+a\in\mathbb F_9\setminus\{0\},\quad b\in\mathbb F_9.
+\]
+
+For any two distinct inputs \(u,v\) and distinct prescribed outputs
+\(c,d\), there is exactly one choice of \((a,b)\): solve
+\(a=(c-d)/(u-v)\) and \(b=c-au\). They therefore form an orthogonal
+family. Composing all these maps with any fixed permutation \(s\) of the
+nine rank labels preserves this property.
+
+The verifier uses a list of \(100\) such fixed postmaps, recorded
+explicitly as nine-digit tuples. These are search candidates, not a
+restriction on which families may exist. The verifier checks that every
+listed family has exactly the stated pair-rank coverage.
+
+Given a rank map \(\pi\) and orientation mask \(M\), form the
+rank-reversal mask \(R_\pi\), with a one on \((i,j)\) if
+\(\pi(i)>\pi(j)\). The bitwise exclusive-or
+\(M\mathbin{\mathrm{xor}}R_\pi\) is the undirected edge mask of
+\(G(Q,\pi)\): for an arc given by a one in \(M\), it is backward exactly
+when the corresponding rank bit is zero, and conversely for a zero in
+\(M\). This uses the rank convention from Section 1.
+
+In any resulting undirected graph, enumerate the \(84=\binom93\)
+possible triangles in increasing lexicographic order of their three
+vertices. Keep precisely the triangles whose three edges are present.
+Repeatedly select an active triangle meeting the fewest active triangles
+in an edge, counting itself in the number; break ties by its
+lexicographic index. Delete all active triangles sharing an edge with
+the selected triangle. The selected triangles are pairwise edge-disjoint
+by construction. The verifier additionally checks both edge containment
+and absence of overlap at each selection. This is an integral feasible
+packing, not an assumption of optimality or a floating-point
+optimization.
+
+For a fixed source tournament and a postmap \(s\), sum these certified
+packing sizes over all \(72\) affine maps composed with \(s\). The
+verifier tests the postmaps in their recorded order. To give a slightly
+more informative certificate, it stops for a tournament at the first
+family attaining a total of at least \(278\), if there is one among
+these candidates; otherwise it uses the largest total found. It records
+the minimum achieved total over all classes. Computation gives:
+
+\begin{itemize}
+\tightlist
+\item
+  \(6879\) tournaments have a tested family attaining at least \(278\);
+\item
+  the one remaining representative has eight-vertex canonical mask
+  \(74832341\), and a tested family attaining \(276\);
+\item
+  the minimum of the certified totals is \(276\).
+\end{itemize}
+
+All \(6880\) classes are covered. The program is in Appendix A and
+separately supplied as \texttt{verify.py}. It requires only Python 3
+integer arithmetic and standard-library routines. Its actual output is
+in \texttt{verification.txt}. No external enumeration database,
+linear-programming solver, random draw during verification, or numerical
+comparison is required.
+
+The integral packings just described prove Proposition 1. The fact that
+these lower bounds suffice is independent of whether any of the greedy
+packings, or any of the families, are best possible.
+
+\section{3. A weighted local-to-global packing
+estimate}\label{a-weighted-local-to-global-packing-estimate}
+
+We give the weighted form of the local averaging argument, using the
+orthogonality idea of {[}1, Section 3{]}. The proof works directly with
+fractional triangle packs, rather than first choosing a family of
+edge-disjoint induced tournaments.
+
+\textbf{Lemma 2.} Fix \(q\geq3\). For each \(q\)-vertex induced
+subtournament \(Q=T[X]\) of an \(n\)-vertex tournament \(T\), suppose
+there is an orthogonal family \(\mathcal P_X\) with
+\(a_{\mathcal P_X}(Q)\geq a_X\). All \(a_X\) are nonnegative. Set
+
+\[
+\overline a(T)=\frac{1}{\binom nq}
+\sum_{X\in\binom{V(T)}q}a_X.
+\]
+
+For some rank order \(\pi\) of \(V(T)\),
+
+\[
+|E(G(T,\pi))|=\frac{n^2}{4}+o(n^2),\qquad
+\nu_3^*(G(T,\pi))
+\geq\frac{\overline a(T)}{q(q-1)}n^2-o(n^2).
+\]
+
+For fixed \(q\) the error terms are uniform in \(T\) and in the choices
+of the families.
+
+\textbf{Proof.} For each \(X\), choose one such family and for each of
+its rank maps choose a fractional triangle packing achieving its packing
+number. These choices are fixed before taking the random ranks. A
+uniformly random rank order of \(V(T)\) is obtained by attaching
+independent continuous uniform keys to its vertices, with smaller key
+giving smaller rank. Ties have probability zero. Write \(\sigma_X\) for
+the rank map on \(X\) induced by the keys.
+
+Call \(X\) successful if \(\sigma_X\in\mathcal P_X\). For an
+unsuccessful \(X\) set \(W_X=0\); for a successful one take \(W_X\) to
+be the value of the corresponding chosen fractional triangle packing.
+Because the induced order on \(X\) is uniform over \(q!\) maps,
+
+\[
+\mathbb E W_X =
+\frac{1}{q!}\sum_{\sigma\in\mathcal P_X}
+\nu_3^*(G(T[X],\sigma))
+\geq\frac{a_X}{(q-2)!}.
+\]
+
+Set \(W=\sum_XW_X\). Each summand is bounded by a constant depending
+only on \(q\): it is at most \(\binom q2/3\), since the packing consumes
+three edges per unit of weight. For disjoint \(X,Y\) the summands are
+independent. There are at most \(O(n^{2q-1})\) ordered pairs of
+intersecting \(q\)-sets. Hence
+
+\[
+\mathbb E W\geq\frac{\binom nq}{(q-2)!}\overline a(T),
+\qquad
+\operatorname{Var}(W)=O(n^{2q-1}).
+\]
+
+For example, Chebyshev's inequality with deviation \(n^{q-1/8}\) shows
+that, with probability tending to one,
+
+\[
+W\geq\frac{\binom nq}{(q-2)!}\overline a(T)-o(n^q).
+\]
+
+We next control edge loads. For an unordered pair \(e=\{u,v\}\) let
+\(N_e\) count successful \(q\)-sets containing \(e\), and set
+
+\[
+D=\frac{\binom{n-2}{q-2}}{(q-2)!}.
+\]
+
+Condition on the keys of \(u,v\). In each fixed \(q\)-set containing
+them, additionally expose the unordered set of the other \(q-2\) keys.
+The positions of \(u,v\) within the local rank order are now fixed, and
+the assignment of the other keys to their vertices is uniformly random
+over \((q-2)!\) possibilities. By orthogonality exactly one assignment
+gives a successful rank map. Consequently, even conditioning only on the
+endpoint keys,
+
+\[
+\mathbb E(N_e\mid\text{endpoint keys})=D.
+\]
+
+For two \(q\)-sets containing \(e\) which share no additional vertex,
+the success indicators are conditionally independent given the endpoint
+keys. The number of pairs sharing an additional vertex is
+\(O(n^{2q-5})\), and the summands are indicators. Also the conditional
+mean is constant. It follows that the unconditional variance is
+
+\[
+\operatorname{Var}(N_e)=O(n^{2q-5}).
+\]
+
+With the choice \(\delta_n=n^{-1/8}\), Chebyshev's inequality gives
+
+\[
+\Pr(N_e>(1+\delta_n)D)=O(n^{-3/4}).
+\]
+
+The expected number of such bad pairs is \(O(n^{5/4})\). By Markov's
+inequality there are at most \(n^{3/2}=o(n^2)\) bad pairs with
+probability tending to one. Deterministically, even for a bad pair we
+have
+
+\[
+N_e\leq\binom{n-2}{q-2}=(q-2)!\,D.
+\]
+
+Every local packing for a successful set is a packing of triangles in
+the same global graph \(G(T,\pi)\), since the induced order is the
+restriction of \(\pi\). Add all their weights, divided by \(D\). The
+result is a nonnegative triangle weighting of total value \(W/D\) and
+edge load at most \(N_e/D\). Discard every triangle weight touching a
+bad pair. This loses at most the sum of their loads, which is \(o(n^2)\)
+by the deterministic bound just proved. Every remaining edge load is at
+most \(1+\delta_n\). Divide the remaining weights by \(1+\delta_n\) to
+obtain a genuine fractional triangle packing, of value at least
+
+\[
+\begin{aligned}
+\frac{W/D-o(n^2)}{1+\delta_n}
+&\geq
+\frac{\binom nq}{\binom{n-2}{q-2}}\overline a(T)-o(n^2)\\
+&=\frac{\overline a(T)}{q(q-1)}n^2-o(n^2).
+\end{aligned}
+\]
+
+Here the class averages are bounded by \(\binom q2/3\), so the final
+errors are uniform.
+
+Finally the backward-edge count has mean \(\binom n2/2\), and variance
+\(O(n^3)\), since the indicators of distinct pairs with disjoint
+endpoints are independent. Thus with probability tending to one it
+equals \(n^2/4+o(n^2)\). The three high-probability events may be
+imposed simultaneously. This proves the lemma. \(\square\)
+
+\section{4. Density of the stronger local
+class}\label{density-of-the-stronger-local-class}
+
+For an \(n\)-vertex tournament \(T\), denote its outdegrees by
+\(d^+(v)\), and let \(S_9(T)\) count the nine-element vertex sets
+inducing a tournament with a source. The source, if present, is unique.
+Thus
+
+\[
+S_9(T)=\sum_{v\in V(T)}\binom{d^+(v)}8.
+\]
+
+The average outdegree is \((n-1)/2\). Uniformly for integer
+\(0\leq d<n\) we have \(\binom d8=d^8/8!+O(n^7)\); summation gives an
+additive \(O(n^8)\) error. By convexity of \(x^8\),
+
+\[
+\begin{aligned}
+S_9(T)&\geq
+\frac{n}{8!}\left(\frac{n-1}{2}\right)^8-O(n^8),\\
+\frac{S_9(T)}{\binom n9}&\geq
+\frac{9}{2^8}-o(1).
+\end{aligned}
+\]
+
+The error is uniform in the tournament. This lower bound does not assert
+that sources exist in the global tournament; it concerns the induced
+nine-vertex subtournaments.
+
+Apply Lemma 2 with \(q=9\). Use the established local bound
+\(\zeta_0=67/18\) for every tournament from {[}1{]}, and Proposition 1
+with \(\zeta_1=23/6\) on the source class. Since
+\(\zeta_1-\zeta_0=1/9\), they give
+
+\[
+\overline a(T)\geq
+\frac{67}{18}+\frac19\frac9{256}-o(1)
+=\frac{67}{18}+\frac1{256}-o(1).
+\]
+
+In particular there is an order \(\pi\) for which
+
+\[
+\begin{aligned}
+|E(G(T,\pi))|&=\frac{n^2}4+o(n^2),\\
+\nu_3^*(G(T,\pi))
+&\geq
+\left(\frac{67/18+1/256}{72}-o(1)\right)n^2.
+\end{aligned}
+\]
+
+This is a strictly improved lower bound for the size of a fractional
+triangle packing in a suitable backward-edge graph, for every large
+tournament.
+
+\section{5. Conversion to triangle
+inversions}\label{conversion-to-triangle-inversions}
+
+We use the Haxell--Rödl theorem {[}2{]}, stated in Yuster's Lemma 2.2,
+that for a fixed graph to be packed, integral and fractional packing
+numbers in an \(n\)-vertex graph differ by \(o(n^2)\), uniformly in the
+host graph. Applied to triangles, it gives
+
+\[
+\nu_3(G(T,\pi))
+\geq \nu_3^*(G(T,\pi))-o(n^2).
+\]
+
+Consequently choose an integral packing of \(b\) edge-disjoint triangles
+in the graph of backward arcs, with
+
+\[
+b\geq
+\left(\frac{67/18+1/256}{72}-o(1)\right)n^2.
+\]
+
+Invert all three vertices of each packed triangle. Because each triangle
+has exactly three backward arcs and the triangles are edge-disjoint,
+each inversion eliminates its three backward arcs and changes no other
+arc. This costs \(b\) inversions. The remaining backward graph has
+\(m=|E(G(T,\pi))|-3b\) edges.
+
+For completeness, the established four-cycle finishing step in {[}1,
+Lemma 3.1 and Corollary 3.2{]} works as follows. In a four-cycle
+\(u,v,w,z,u\) of the backward graph, invert the two triples
+\(\{u,v,w\}\) and \(\{u,w,z\}\). Their common diagonal \(uw\) is
+reversed twice and the four cycle edges are reversed once. No other arc
+changes. Hence two inversions eliminate four backward edges. Repeating
+until the backward graph is four-cycle-free leaves \(O(n^{3/2})\) edges:
+in a four-cycle-free graph with degrees \(d(v)\), every pair of vertices
+has at most one common neighbor, so
+
+\[
+\sum_v\binom{d(v)}2\leq \binom n2,
+\]
+
+which implies the claimed edge bound by Cauchy--Schwarz. Invert each
+remaining edge individually. The finishing cost is at most
+\(m/2+O(n^{3/2})\).
+
+Combining the triangle and finishing stages yields, uniformly in \(T\),
+
+\[
+\begin{aligned}
+\operatorname{inv}_3(T)
+&\leq b+\frac{|E(G(T,\pi))|-3b}{2}+O(n^{3/2})\\
+&=\frac{|E(G(T,\pi))|}{2}-\frac b2+O(n^{3/2})\\
+&\leq
+\left(\frac18-\frac{67/18+1/256}{144}+o(1)\right)n^2\\
+&=
+\left(\frac{257}{2592}-\frac1{36864}+o(1)\right)n^2\\
+&=
+\left(\frac{32887}{331776}+o(1)\right)n^2.
+\end{aligned}
+\]
+
+Taking the maximum over all tournaments proves the asserted universal
+asymptotic upper bound.
+
+\section{6. Scope and sources}\label{scope-and-sources}
+
+The improvement is modest but applies in the unbounded order parameter;
+it is not an assertion about only nine-vertex tournaments. Its finite
+component is the complete certificate of Proposition 1 for a special
+induced class, not a recomputation of the general finite packing result
+in {[}1{]}. The weighted averaging, density estimate, and established
+packing conversion provide the all-large-order conclusion. The
+conjectured value \(1/12\) and the separate quasirandom extremizer
+assertion remain unresolved here.
+
+The note was developed with collaborative AI-assisted mathematical and
+computational work. The finite certificate has independently reproduced
+implementations. This is an internal research note with reproducible
+checks, not an externally peer-reviewed paper. Targeted academic
+title/abstract searches and a bounded repository metadata search did not
+reveal the same improved coefficient; this is a limited priority check
+and not a claim of absolute priority.
+
+{[}1{]} R. Yuster, \emph{On Tournament Inversion}, Journal of Graph
+Theory 110(1) (2025), 82--91.
+\href{https://doi.org/10.1002/jgt.23251}{DOI}.
+\href{https://math.haifa.ac.il/raphy/papers/inversion.pdf}{Author's full
+PDF} and \href{https://arxiv.org/abs/2312.01910}{arXiv:2312.01910}. In
+the author PDF: Proposition 1.1, Conjecture 1.2 and Theorem 1.3, p.~2;
+Lemma 2.2 and Corollary 3.2, p.~4; Definitions 3.4--3.5 and the
+orthogonal-family argument, pp.~6--10; Corollary 3.11, p.~10; the
+computational method and Table 2, pp.~11--12. We explicitly use the
+previously established local average \(67/18\) on general nine-vertex
+tournaments, as well as the orthogonality method and finishing bound.
+
+{[}2{]} P. E. Haxell and V. Rödl, \emph{Integer and Fractional Packings
+in Dense Graphs}, Combinatorica 21(1) (2001), 13--38.
+\href{https://doi.org/10.1007/s004930170003}{DOI}.
+Fractional-to-integral graph packing theorem.
+
+{[}3{]} K. Lum, \emph{Extremal Structural Results for Feedback Arc Sets
+and Graph Inversions}, MIT PRIMES preprint, 12 January 2026.
+\href{https://math.mit.edu/research/highschool/primes/materials/2025/Lum.pdf}{Institutional
+PDF}. Theorems 1.9--1.11 concern the improved \(\operatorname{inv}_4\)
+and general-\(k\) bounds; they do not give a smaller coefficient here
+for \(k=3\).
+
+\section{Appendix A. Exact verifier}\label{appendix-a.-exact-verifier}
+
+The following standalone verifier regenerates the complete canonical
+source class and checks the claimed packing totals using fixed integer
+recodings. It ends with exact rational arithmetic for the asymptotic
+coefficient. The program verifies the finite part of the proof; the
+asymptotic argument is in Sections 3--5.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact finite source{-}tournament certificate for the weighted q=9 bound."""}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations, permutations, product}
+\ImportTok{from}\NormalTok{ collections }\ImportTok{import}\NormalTok{ Counter}
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction}
+
+
+\KeywordTok{def}\NormalTok{ decode(mask, n):}
+    \CommentTok{"""Orientation bit 1 on lex pair (a,b) means b {-}\textgreater{} a."""}
+\NormalTok{    row }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*}\NormalTok{ n}
+    \ControlFlowTok{for}\NormalTok{ j, (a, b) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(combinations(}\BuiltInTok{range}\NormalTok{(n), }\DecValTok{2}\NormalTok{)):}
+        \ControlFlowTok{if}\NormalTok{ mask }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ j }\OperatorTok{\&} \DecValTok{1}\NormalTok{:}
+\NormalTok{            row[b] }\OperatorTok{|=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ a}
+        \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{            row[a] }\OperatorTok{|=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ b}
+    \ControlFlowTok{return}\NormalTok{ row}
+
+
+\KeywordTok{def}\NormalTok{ canonical(row):}
+    \CommentTok{"""Isomorphism{-}invariant color refinement and exact residual search."""}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(row)}
+\NormalTok{    pairs }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(combinations(}\BuiltInTok{range}\NormalTok{(n), }\DecValTok{2}\NormalTok{))}
+\NormalTok{    colors }\OperatorTok{=}\NormalTok{ [x.bit\_count() }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ row]}
+    \ControlFlowTok{while} \VariableTok{True}\NormalTok{:}
+\NormalTok{        palette }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{(colors))}
+\NormalTok{        classes }\OperatorTok{=}\NormalTok{ [}
+            \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ colors[i] }\OperatorTok{==}\NormalTok{ k)}
+            \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in}\NormalTok{ palette}
+\NormalTok{        ]}
+\NormalTok{        sig }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{            (colors[i], }\BuiltInTok{tuple}\NormalTok{((row[i] }\OperatorTok{\&}\NormalTok{ s).bit\_count() }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ classes))}
+            \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)}
+\NormalTok{        ]}
+\NormalTok{        d }\OperatorTok{=}\NormalTok{ \{s: i }\ControlFlowTok{for}\NormalTok{ i, s }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{(sig)))\}}
+\NormalTok{        colors }\OperatorTok{=}\NormalTok{ [d[s] }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ sig]}
+        \ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(d) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(palette):}
+            \ControlFlowTok{break}
+\NormalTok{    groups }\OperatorTok{=}\NormalTok{ [}
+        \BuiltInTok{tuple}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i, c }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(colors) }\ControlFlowTok{if}\NormalTok{ c }\OperatorTok{==}\NormalTok{ k)}
+        \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{(colors))}
+\NormalTok{    ]}
+\NormalTok{    best }\OperatorTok{=} \VariableTok{None}
+    \ControlFlowTok{for}\NormalTok{ ps }\KeywordTok{in}\NormalTok{ product(}\OperatorTok{*}\NormalTok{(permutations(g) }\ControlFlowTok{for}\NormalTok{ g }\KeywordTok{in}\NormalTok{ groups)):}
+\NormalTok{        p }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(ps, ())}
+\NormalTok{        m }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(}
+\NormalTok{            ((row[p[b]] }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ p[a]) }\OperatorTok{\&} \DecValTok{1}\NormalTok{) }\OperatorTok{\textless{}\textless{}}\NormalTok{ j}
+            \ControlFlowTok{for}\NormalTok{ j, (a, b) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(pairs)}
+\NormalTok{        )}
+        \ControlFlowTok{if}\NormalTok{ best }\KeywordTok{is} \VariableTok{None} \KeywordTok{or}\NormalTok{ m }\OperatorTok{\textless{}}\NormalTok{ best:}
+\NormalTok{            best }\OperatorTok{=}\NormalTok{ m}
+    \ControlFlowTok{return}\NormalTok{ best}
+
+
+\KeywordTok{def}\NormalTok{ tournament\_classes():}
+\NormalTok{    C }\OperatorTok{=}\NormalTok{ \{}\DecValTok{0}\NormalTok{\}}
+\NormalTok{    counts }\OperatorTok{=}\NormalTok{ [}\DecValTok{1}\NormalTok{]}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{, }\DecValTok{9}\NormalTok{):}
+\NormalTok{        R }\OperatorTok{=} \BuiltInTok{set}\NormalTok{()}
+        \ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in}\NormalTok{ C:}
+\NormalTok{            row }\OperatorTok{=}\NormalTok{ decode(m, n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+            \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)):}
+                \CommentTok{\# s encodes arcs from the new vertex to old vertices.}
+\NormalTok{                ext }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{                    r }\OperatorTok{|}\NormalTok{ ((}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ (s }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{)) }\OperatorTok{\textless{}\textless{}}\NormalTok{ (n }\OperatorTok{{-}} \DecValTok{1}\NormalTok{))}
+                    \ControlFlowTok{for}\NormalTok{ i, r }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(row)}
+\NormalTok{                ] }\OperatorTok{+}\NormalTok{ [s]}
+\NormalTok{                R.add(canonical(ext))}
+\NormalTok{        C }\OperatorTok{=}\NormalTok{ R}
+\NormalTok{        counts.append(}\BuiltInTok{len}\NormalTok{(C))}
+    \ControlFlowTok{assert}\NormalTok{ counts }\OperatorTok{==}\NormalTok{ [}\DecValTok{1}\NormalTok{, }\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{, }\DecValTok{4}\NormalTok{, }\DecValTok{12}\NormalTok{, }\DecValTok{56}\NormalTok{, }\DecValTok{456}\NormalTok{, }\DecValTok{6880}\NormalTok{]}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Tournament isomorphism classes n=1..8:"}\NormalTok{, counts)}
+    \ControlFlowTok{return}\NormalTok{ C}
+
+
+\KeywordTok{def}\NormalTok{ add(a, b):}
+    \ControlFlowTok{return}\NormalTok{ (a }\OperatorTok{\%} \DecValTok{3} \OperatorTok{+}\NormalTok{ b }\OperatorTok{\%} \DecValTok{3}\NormalTok{) }\OperatorTok{\%} \DecValTok{3} \OperatorTok{+} \DecValTok{3} \OperatorTok{*}\NormalTok{ ((a }\OperatorTok{//} \DecValTok{3} \OperatorTok{+}\NormalTok{ b }\OperatorTok{//} \DecValTok{3}\NormalTok{) }\OperatorTok{\%} \DecValTok{3}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ mul(a, b):}
+    \CommentTok{\# a = a0 + a1*i, b = b0 + b1*i, i\^{}2 = {-}1 in GF(3).}
+    \ControlFlowTok{return}\NormalTok{ ((a }\OperatorTok{\%} \DecValTok{3}\NormalTok{) }\OperatorTok{*}\NormalTok{ (b }\OperatorTok{\%} \DecValTok{3}\NormalTok{) }\OperatorTok{{-}}\NormalTok{ (a }\OperatorTok{//} \DecValTok{3}\NormalTok{) }\OperatorTok{*}\NormalTok{ (b }\OperatorTok{//} \DecValTok{3}\NormalTok{)) }\OperatorTok{\%} \DecValTok{3} \OperatorTok{+} \DecValTok{3} \OperatorTok{*}\NormalTok{ (}
+\NormalTok{        ((a }\OperatorTok{//} \DecValTok{3}\NormalTok{) }\OperatorTok{*}\NormalTok{ (b }\OperatorTok{\%} \DecValTok{3}\NormalTok{) }\OperatorTok{+}\NormalTok{ (a }\OperatorTok{\%} \DecValTok{3}\NormalTok{) }\OperatorTok{*}\NormalTok{ (b }\OperatorTok{//} \DecValTok{3}\NormalTok{)) }\OperatorTok{\%} \DecValTok{3}
+\NormalTok{    )}
+
+
+\NormalTok{E }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{), }\DecValTok{2}\NormalTok{))}
+\NormalTok{EI }\OperatorTok{=}\NormalTok{ \{e: j }\ControlFlowTok{for}\NormalTok{ j, e }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(E)\}}
+\NormalTok{P }\OperatorTok{=}\NormalTok{ [}
+    \BuiltInTok{tuple}\NormalTok{(add(mul(a, i), b) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{))}
+    \ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{9}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ b }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{)}
+\NormalTok{]}
+\CommentTok{\# Fixed recodings from the constructive search, recorded explicitly}
+\CommentTok{\# rather than relying on the shuffle behavior of any Python version.}
+\NormalTok{RECODINGS }\OperatorTok{=} \StringTok{"""}
+\StringTok{751342086}
+\StringTok{203861457}
+\StringTok{203865741}
+\StringTok{768204351}
+\StringTok{165024873}
+\StringTok{248307561}
+\StringTok{230864715}
+\StringTok{567034281}
+\StringTok{307284651}
+\StringTok{380721456}
+\StringTok{627158340}
+\StringTok{803245761}
+\StringTok{015782463}
+\StringTok{867230451}
+\StringTok{376215840}
+\StringTok{432851706}
+\StringTok{236847510}
+\StringTok{328764015}
+\StringTok{142860537}
+\StringTok{356820714}
+\StringTok{215364870}
+\StringTok{320814675}
+\StringTok{167308452}
+\StringTok{816243570}
+\StringTok{852307146}
+\StringTok{783612405}
+\StringTok{032167854}
+\StringTok{132405786}
+\StringTok{087436125}
+\StringTok{182345760}
+\StringTok{645318072}
+\StringTok{561423708}
+\StringTok{278105436}
+\StringTok{732481056}
+\StringTok{806275413}
+\StringTok{528403671}
+\StringTok{630275841}
+\StringTok{583216704}
+\StringTok{712348605}
+\StringTok{023714856}
+\StringTok{386457120}
+\StringTok{638412705}
+\StringTok{738021465}
+\StringTok{536287140}
+\StringTok{521387064}
+\StringTok{278460315}
+\StringTok{607348125}
+\StringTok{234065781}
+\StringTok{508327461}
+\StringTok{403587216}
+\StringTok{742368015}
+\StringTok{456082371}
+\StringTok{450826731}
+\StringTok{018437562}
+\StringTok{230416587}
+\StringTok{763214085}
+\StringTok{127038546}
+\StringTok{746520831}
+\StringTok{014735682}
+\StringTok{312567408}
+\StringTok{201586743}
+\StringTok{376421580}
+\StringTok{501832647}
+\StringTok{463057182}
+\StringTok{578104326}
+\StringTok{251486370}
+\StringTok{357216480}
+\StringTok{512408763}
+\StringTok{370246815}
+\StringTok{625307814}
+\StringTok{618405273}
+\StringTok{327165804}
+\StringTok{753102468}
+\StringTok{724650381}
+\StringTok{421803567}
+\StringTok{348726051}
+\StringTok{534781602}
+\StringTok{826475103}
+\StringTok{248751630}
+\StringTok{837260145}
+\StringTok{306125784}
+\StringTok{250763841}
+\StringTok{705426138}
+\StringTok{486157302}
+\StringTok{027341568}
+\StringTok{648025731}
+\StringTok{874132560}
+\StringTok{634520817}
+\StringTok{240853167}
+\StringTok{614803725}
+\StringTok{265183470}
+\StringTok{817065324}
+\StringTok{781405263}
+\StringTok{281657340}
+\StringTok{863017254}
+\StringTok{356102784}
+\StringTok{308517246}
+\StringTok{401372586}
+\StringTok{678430512}
+\StringTok{610735842}
+\StringTok{"""}\NormalTok{.split()}
+
+
+\KeywordTok{def}\NormalTok{ families():}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(RECODINGS) }\OperatorTok{==} \DecValTok{100}
+\NormalTok{    fam }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ text }\KeywordTok{in}\NormalTok{ RECODINGS:}
+\NormalTok{        s }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{int}\NormalTok{, text))}
+        \ControlFlowTok{assert} \BuiltInTok{sorted}\NormalTok{(s) }\OperatorTok{==} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{))}
+\NormalTok{        maps }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{tuple}\NormalTok{(s[p[a]] }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ P]}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(maps)) }\OperatorTok{==} \DecValTok{72}
+        \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(p) }\OperatorTok{==} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ maps)}
+        \ControlFlowTok{for}\NormalTok{ i, j }\KeywordTok{in}\NormalTok{ E:}
+            \CommentTok{\# Each of the 72 distinct ordered rank pairs exactly once.}
+            \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(\{(p[i], p[j]) }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ maps\}) }\OperatorTok{==} \DecValTok{72}
+\NormalTok{        fam.append([}
+            \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ j }\ControlFlowTok{for}\NormalTok{ j, (a, b) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(E) }\ControlFlowTok{if}\NormalTok{ p[a] }\OperatorTok{\textgreater{}}\NormalTok{ p[b])}
+            \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ maps}
+\NormalTok{        ])}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Orthogonal families:"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(fam), }\StringTok{"of 72 ranks each"}\NormalTok{)}
+    \ControlFlowTok{return}\NormalTok{ fam}
+
+
+\NormalTok{T }\OperatorTok{=}\NormalTok{ [}
+    \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ EI[e] }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ combinations(t, }\DecValTok{2}\NormalTok{))}
+    \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{), }\DecValTok{3}\NormalTok{)}
+\NormalTok{]}
+\NormalTok{CON }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ j }\ControlFlowTok{for}\NormalTok{ j, u }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(T) }\ControlFlowTok{if}\NormalTok{ t }\OperatorTok{\&}\NormalTok{ u) }\ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ T]}
+
+
+\KeywordTok{def}\NormalTok{ score(g):}
+    \CommentTok{"""Greedy integral triangle packing of the undirected edge mask g."""}
+\NormalTok{    M }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ i }\ControlFlowTok{for}\NormalTok{ i, t }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(T) }\ControlFlowTok{if}\NormalTok{ t }\OperatorTok{\&}\NormalTok{ g }\OperatorTok{==}\NormalTok{ t)}
+\NormalTok{    count }\OperatorTok{=} \DecValTok{0}
+\NormalTok{    used }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{while}\NormalTok{ M:}
+\NormalTok{        m }\OperatorTok{=}\NormalTok{ M}
+\NormalTok{        i\_best }\OperatorTok{=} \VariableTok{None}
+\NormalTok{        val }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(T) }\OperatorTok{+} \DecValTok{1}
+        \ControlFlowTok{while}\NormalTok{ m:}
+\NormalTok{            b }\OperatorTok{=}\NormalTok{ m }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{m}
+\NormalTok{            i }\OperatorTok{=}\NormalTok{ b.bit\_length() }\OperatorTok{{-}} \DecValTok{1}
+\NormalTok{            m }\OperatorTok{\^{}=}\NormalTok{ b}
+\NormalTok{            c }\OperatorTok{=}\NormalTok{ (M }\OperatorTok{\&}\NormalTok{ CON[i]).bit\_count()}
+            \ControlFlowTok{if}\NormalTok{ c }\OperatorTok{\textless{}}\NormalTok{ val:}
+\NormalTok{                val }\OperatorTok{=}\NormalTok{ c}
+\NormalTok{                i\_best }\OperatorTok{=}\NormalTok{ i}
+\NormalTok{        t }\OperatorTok{=}\NormalTok{ T[i\_best]}
+        \CommentTok{\# Explicitly verify each selected triangle and pairwise disjointness.}
+        \ControlFlowTok{assert}\NormalTok{ t }\OperatorTok{\&}\NormalTok{ g }\OperatorTok{==}\NormalTok{ t }\KeywordTok{and}\NormalTok{ t }\OperatorTok{\&}\NormalTok{ used }\OperatorTok{==} \DecValTok{0}
+\NormalTok{        used }\OperatorTok{|=}\NormalTok{ t}
+\NormalTok{        M }\OperatorTok{\&=} \OperatorTok{\textasciitilde{}}\NormalTok{CON[i\_best]}
+\NormalTok{        count }\OperatorTok{+=} \DecValTok{1}
+    \ControlFlowTok{return}\NormalTok{ count}
+
+
+\KeywordTok{def}\NormalTok{ add\_source(mask):}
+    \ControlFlowTok{return} \BuiltInTok{sum}\NormalTok{(}
+\NormalTok{        ((mask }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ j) }\OperatorTok{\&} \DecValTok{1}\NormalTok{) }\OperatorTok{\textless{}\textless{}}\NormalTok{ EI[(a }\OperatorTok{+} \DecValTok{1}\NormalTok{, b }\OperatorTok{+} \DecValTok{1}\NormalTok{)]}
+        \ControlFlowTok{for}\NormalTok{ j, (a, b) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{8}\NormalTok{), }\DecValTok{2}\NormalTok{))}
+\NormalTok{    )}
+
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    C }\OperatorTok{=}\NormalTok{ tournament\_classes()}
+\NormalTok{    fam }\OperatorTok{=}\NormalTok{ families()}
+\NormalTok{    H }\OperatorTok{=}\NormalTok{ Counter()}
+\NormalTok{    exceptional }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{    minimum }\OperatorTok{=} \DecValTok{1000}
+    \ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(C):}
+\NormalTok{        g }\OperatorTok{=}\NormalTok{ add\_source(m)}
+\NormalTok{        best }\OperatorTok{=} \DecValTok{0}
+        \ControlFlowTok{for}\NormalTok{ r, ff }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(fam):}
+\NormalTok{            v }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(score(g }\OperatorTok{\^{}}\NormalTok{ s) }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ ff)}
+\NormalTok{            best }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(best, v)}
+            \ControlFlowTok{if}\NormalTok{ v }\OperatorTok{\textgreater{}=} \DecValTok{278}\NormalTok{:}
+\NormalTok{                H[r] }\OperatorTok{+=} \DecValTok{1}
+                \ControlFlowTok{break}
+        \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{            exceptional.append((m, best))}
+\NormalTok{        minimum }\OperatorTok{=} \BuiltInTok{min}\NormalTok{(minimum, best)}
+    \ControlFlowTok{assert}\NormalTok{ exceptional }\OperatorTok{==}\NormalTok{ [(}\DecValTok{74832341}\NormalTok{, }\DecValTok{276}\NormalTok{)]}
+    \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(H.values()) }\OperatorTok{==} \DecValTok{6879} \KeywordTok{and}\NormalTok{ minimum }\OperatorTok{==} \DecValTok{276}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Source tournament classes checked:"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(C))}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"First family attaining 278, histogram:"}\NormalTok{, }\BuiltInTok{sorted}\NormalTok{(H.items()))}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Exceptional mask and best total:"}\NormalTok{, exceptional)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Certified minimum of achieved totals:"}\NormalTok{, minimum)}
+\NormalTok{    z0 }\OperatorTok{=}\NormalTok{ Fraction(}\DecValTok{67}\NormalTok{, }\DecValTok{18}\NormalTok{)}
+\NormalTok{    z1 }\OperatorTok{=}\NormalTok{ Fraction(minimum, }\DecValTok{72}\NormalTok{)}
+\NormalTok{    source\_density }\OperatorTok{=}\NormalTok{ Fraction(}\DecValTok{9}\NormalTok{, }\DecValTok{256}\NormalTok{)}
+\NormalTok{    old }\OperatorTok{=}\NormalTok{ Fraction(}\DecValTok{1}\NormalTok{, }\DecValTok{8}\NormalTok{) }\OperatorTok{{-}}\NormalTok{ z0 }\OperatorTok{/} \DecValTok{144}
+\NormalTok{    new }\OperatorTok{=}\NormalTok{ Fraction(}\DecValTok{1}\NormalTok{, }\DecValTok{8}\NormalTok{) }\OperatorTok{{-}}\NormalTok{ (z0 }\OperatorTok{+}\NormalTok{ source\_density }\OperatorTok{*}\NormalTok{ (z1 }\OperatorTok{{-}}\NormalTok{ z0)) }\OperatorTok{/} \DecValTok{144}
+    \ControlFlowTok{assert}\NormalTok{ z1 }\OperatorTok{==}\NormalTok{ Fraction(}\DecValTok{23}\NormalTok{, }\DecValTok{6}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ old }\OperatorTok{==}\NormalTok{ Fraction(}\DecValTok{257}\NormalTok{, }\DecValTok{2592}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ old }\OperatorTok{{-}}\NormalTok{ new }\OperatorTok{==}\NormalTok{ Fraction(}\DecValTok{1}\NormalTok{, }\DecValTok{36864}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ new }\OperatorTok{==}\NormalTok{ Fraction(}\DecValTok{32887}\NormalTok{, }\DecValTok{331776}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Source family average:"}\NormalTok{, z1)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Coefficient old:"}\NormalTok{, old, }\StringTok{"new:"}\NormalTok{, new, }\StringTok{"gain:"}\NormalTok{, old }\OperatorTok{{-}}\NormalTok{ new)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All exact checks passed."}\NormalTok{)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

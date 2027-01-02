@@ -1,0 +1,9 @@
+Tournament isomorphism classes n=1..8: [1, 1, 2, 4, 12, 56, 456, 6880]
+Orthogonal families: 100 of 72 ranks each
+Source tournament classes checked: 6880
+First family attaining 278, histogram: [(0, 6712), (1, 114), (2, 29), (3, 8), (4, 4), (5, 1), (6, 1), (7, 2), (8, 1), (9, 1), (10, 2), (22, 1), (30, 1), (54, 1), (89, 1)]
+Exceptional mask and best total: [(74832341, 276)]
+Certified minimum of achieved totals: 276
+Source family average: 23/6
+Coefficient old: 257/2592 new: 32887/331776 gain: 1/36864
+All exact checks passed.
