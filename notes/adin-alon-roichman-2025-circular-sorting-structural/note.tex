@@ -1,0 +1,810 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Four structural exclusions for the Adin--Alon--Roichman circular-sorting conjecture},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Four structural exclusions for the Adin--Alon--Roichman
+circular-sorting conjecture}
+\author{}
+\date{2027-01-02}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+For a permutation \(f\) of \(\mathbb Z_n\), the circular-sorting number
+is the minimum number of arbitrary transpositions required to turn \(f\)
+into a cyclic shift of the identity. Adin, Alon and Roichman conjectured
+that its maximum is \(n-2\) only for prime \(n\). The recent work of
+Bastide, Bishnoi, Groenland, Gijswijt and Joshi proves the composite
+upper bound when \(2\mid n\) or \(3\mid n\), and for permutations in a
+proper congruence-preserving wreath-product class. Their prime-square
+question remains open in general.
+
+We prove four structural exclusions, none requiring a global
+congruence-preserving hypothesis: a local coset with at most one
+misplaced image is excluded, and a coset with two misplaced images
+reduces a putative extremizer to one at the smaller modulus; a Hamming
+neighbourhood of an affine permutation is excluded by translating a
+proper short cycle; on \(p^2\) points, two families of digit-defined
+permutations are excluded through carry and borrow sums. The latter
+families have uniform incidence between input and output residue classes
+and therefore cannot be congruence-preserving modulo \(p\). One allows
+arbitrary centrally odd permutations of the two families of digit fibres
+and the other permits low-total-degree digit polynomials. An explicit
+infinite family of strong complete mappings outside both proper
+congruences illustrates the affine stability result. These are
+structural partial results, not a proof for all composite \(n\) or all
+\(p^2\).
+
+This is AI-assisted exploratory mathematics, independently checked
+within the research team. The proofs are supplied in full below; the
+finite exact-arithmetic verifier illustrates their mechanisms, rather
+than establishing the universal assertions by experiments. No external
+peer review or absolute priority is claimed.
+
+\section{1. Setup and earlier results}\label{setup-and-earlier-results}
+
+Write \(\mathbb Z_n\) additively, and let \(c(x)=x+1\). For a
+permutation \(f\), put
+
+\[
+T(f)=n-\max_{t\in\mathbb Z_n}\operatorname{cyc}(f+t),
+\qquad
+t(n)=\max_{f\in S(\mathbb Z_n)}T(f),
+\]
+
+where \((f+t)(x)=f(x)+t\) and \(\operatorname{cyc}\) counts all cycles,
+including fixed points. This is the arbitrary-transposition distance to
+the cyclic shifts: the ordinary transposition length of a permutation
+\(\sigma\) is \(n-\operatorname{cyc}(\sigma)\). The permutations
+\(c^t f\) and \(f c^t\) are conjugate, so our output-shift convention
+gives exactly the circular-sorting number in {[}1{]}.
+
+Adin, Alon and Roichman {[}1, Conjecture 3.4{]} ask whether \(t(n)=n-2\)
+if and only if \(n\) is prime. They establish the prime case {[}1,
+Corollary 3.3{]}. Bastide et al.~{[}2, Theorem 3{]} establish
+\(t(n)\le n-3\) if \(n\ge4\) is divisible by \(2\) or \(3\). They also
+prove this upper bound for all permutations of wreath form associated
+with a proper divisor {[}2, Lemma 26{]} and, in particular, for
+permutations induced by a polynomial over \(\mathbb Z_n\) {[}2,
+Proposition 6 and Section 5{]}. Their Section 6.1 establishes
+\(t(25)=22\) by exhaustive search. Their Problem 33 asks for
+\(t(p^2)=p^2-3\) for every prime \(p\); the lower bound follows already
+from affine permutations {[}2, Theorem 17{]}. The separate affine
+classification conjecture {[}1, Conjecture 3.6{]} was disproved by
+{[}2{]} and is not our target.
+
+We recall the precise extremal criterion {[}1, Lemma 3.5; 2, Lemmas
+9--11 and Proposition 12{]}. Call \(f\) \textbf{extreme} if
+\(T(f)=n-2\). For \(n\ge3\) this is equivalent to every \(f+t\) having
+cycle lengths \((1,n-1)\). In fact each input \(x\) is a fixed point of
+exactly one output shift, namely \(t=x-f(x)\). If no shift has more than
+two cycles, each shift has at most one fixed point (two fixed points
+would leave at least one more cycle), and the total number of
+fixed-point occurrences across the \(n\) shifts is \(n\). Thus each
+shift has exactly one fixed point, and its other cycle contains all
+remaining points. This also proves \(T(f)\le n-2\) for every \(f\) when
+\(n\ge3\).
+
+When \(n\ge4\), an extreme permutation is a \textbf{strong complete
+mapping}: both \(f-\mathrm{Id}\) and \(f+\mathrm{Id}\) are bijections of
+\(\mathbb Z_n\). Indeed, the fixed-point condition gives injectivity of
+\(f-\mathrm{Id}\). If \(f(x)+x=f(y)+y\) for distinct \(x,y\), then the
+shift \(t=y-f(x)=x-f(y)\) gives a two-cycle, impossible for an extreme
+permutation with \(n-1\ge3\). We use this known necessary condition, not
+its converse. In particular, an extreme permutation cannot have any
+shift with a cycle of length in \([2,n-2]\), nor a proper invariant set
+of size in \([2,n-2]\).
+
+Our aim is to exclude additional unbounded structural classes in the
+residual odd composite case \(\gcd(n,6)=1\). The individual statements
+below sometimes hold outside that case as well.
+
+\section{2. Local cosets with one or two missing
+images}\label{local-cosets-with-one-or-two-missing-images}
+
+\subsection{Theorem 1 (local near-coset
+exclusion)}\label{theorem-1-local-near-coset-exclusion}
+
+Let \(n\) be odd and let \(m\ge5\) be a proper divisor of \(n\). Let
+\(C,D\) be cosets of the subgroup of order \(m\) of \(\mathbb Z_n\). For
+a permutation \(f\) put
+
+\[
+r=m-|f(C)\cap D|.
+\]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  If \(r\le1\), then \(T(f)\le n-3\).
+\item
+  If \(r=2\) and \(f\) is extreme, the partial bijection from the
+  \(m-2\) mapped points of \(C\) onto their images in \(D\), in subgroup
+  coordinates, has an odd-sign completion to a permutation \(g\) of
+  \(\mathbb Z_m\). This completion must itself be extreme: every \(g+t\)
+  has cycle lengths \((1,m-1)\).
+\end{enumerate}
+
+Consequently the second case also gives \(T(f)\le n-3\) if
+\(t(m)\le m-3\). For example, in every odd proper multiple of \(25\), an
+extreme permutation must send at most \(22\) points of any size-\(25\)
+coset into each size-\(25\) coset, using the known result at modulus
+\(25\).
+
+Here only a single input and output coset is specified; there is no
+requirement that the other cosets be mapped between cosets.
+
+\subsection{Proof}\label{proof}
+
+Identify \(C\) and \(D\) with \(\mathbb Z_m\) using affine coordinates
+with common step \(n/m\). As the output shift ranges over the \(m\)
+values sending \(D\) onto \(C\), the arcs of \(f\) that stay inside
+\(C\) after the shift are precisely the arcs of \(h+t\), where
+
+\[
+h:U\longrightarrow V,\qquad U,V\subseteq\mathbb Z_m,\quad
+|U|=|V|=m-r
+\]
+
+is the partial bijection in these coordinates, and \(t\) ranges over
+\(\mathbb Z_m\). If \(f\) is extreme, every such partial directed graph
+has at most one fixed-point loop and no cycle of length at least two:
+any internal nontrivial cycle would have length at most \(m\le n-2\),
+and two loops would already contradict extremality.
+
+For \(r=0\) an aligned coset is invariant. For \(r=1\), the unique
+missing source and the unique missing image can be aligned by a
+translation. The other \(m-1\) vertices are then invariant. Both
+invariant sets have sizes between \(2\) and \(n-2\), proving the first
+assertion.
+
+Now let \(r=2\), assuming extremality of \(f\). Put
+\(X=\mathbb Z_m\setminus U\) and \(Z=\mathbb Z_m\setminus V\), so
+\(|X|=|Z|=2\). If \(X=Z+t\) for a shift \(t\), the remaining \(m-2\)
+vertices are invariant under the partial map and hence under the global
+shifted map. This is impossible. There are exactly two bijections from
+\(X\) to \(Z\), giving two permutation completions of \(h\) which differ
+by one transposition. Let \(g\) be the odd one. All translations on
+\(\mathbb Z_m\) have even sign because \(m\) is odd. Therefore every
+\(g+t\) has odd sign and an even number of cycles.
+
+For a fixed \(t\), the partial map \(h+t\) has exactly two directed path
+components, counting isolated vertices as paths of length zero, together
+with \(F_t\) loops, where \(F_t\in\{0,1\}\). To see the path count,
+every vertex has indegree and outdegree at most one, each path component
+has one vertex without incoming arc, and precisely two vertices have no
+incoming arc. Any other component is a directed cycle, already
+constrained to be a loop.
+
+Consider the two shifts \(t=x-g(x)\) for \(x\in X\), at which an added
+arc of \(g+t\) is a fixed-point loop. They must be distinct because if
+both added arcs were loops, \(X=Z+t\). In either of these shifts one of
+the two path components is the isolated added fixed point, and the other
+is closed by the second added arc. The completed map has \(2+F_t\)
+cycles. Its even cycle count forces \(F_t=0\) at both shifts.
+
+Across all \(m\) shifts, the \(m-2\) retained arcs each contribute one
+fixed-point occurrence, so
+
+\[
+\sum_{t\in\mathbb Z_m}F_t=m-2.
+\]
+
+Thus the two artificial fixed-point shifts are exactly the shifts that
+lack a partial loop. Every \(g+t\) consequently has exactly one fixed
+point. In every shift, adding the two arcs turns the two path components
+into at most two further cycles (or an artificial fixed point among
+these); the total number of cycles is at most three. As that total is
+even, it must be two. With its unique fixed point, \(g+t\) has cycle
+lengths \((1,m-1)\). This proves the second assertion and the claimed
+reduction. \(\square\)
+
+The defect-two assertion is a necessary local completion condition also
+for \(m=p\) prime. It is not an exclusion of every such local block at a
+prime modulus: prime extreme completions exist. In contrast to {[}2,
+Lemma 26{]}, the theorem handles incomplete local coset maps, not just
+whole cosets in a global wreath-product permutation.
+
+\section{3. An affine Hamming
+neighbourhood}\label{an-affine-hamming-neighbourhood}
+
+\subsection{Theorem 2 (translated short
+cycles)}\label{theorem-2-translated-short-cycles}
+
+Let \(n\) be odd and composite. Let \(w(x)=ax+b\) be an affine
+permutation of \(\mathbb Z_n\), where both \(a\) and \(a-1\) are units.
+Fix any prime divisor \(p\) of \(n\), and let
+\(\ell=\operatorname{ord}_{p}(a)\) be the multiplicative order of
+\(a\bmod p\).
+
+If a permutation \(f\) of \(\mathbb Z_n\) has Hamming distance
+
+\[
+d_H(f,w)=|\{x:f(x)\ne w(x)\}|
+\quad\text{with}\quad
+\ell\,d_H(f,w)<n,
+\]
+
+then \(T(f)\le n-3\).
+
+\subsection{Proof}\label{proof-1}
+
+The subgroup of order \(p\) consists of the multiples of \(n/p\).
+Multiplication by \(a\) has a cycle \(A\) of length \(\ell\) on its
+nonzero elements, since these elements have additive order \(p\). As
+\(a-1\) is a unit, \(2\le\ell\le p-1<n-1\). For every
+\(z\in\mathbb Z_n\), the translate \(A+z\) is a cycle of the map
+
+\[
+x\longmapsto w(x)+(1-a)z-b=ax+(1-a)z.
+\]
+
+Indeed, the map sends \(u+z\) to \(au+z\). Each input where \(f\)
+differs from \(w\) belongs to exactly \(\ell\) of the \(n\) translates
+indexed by \(z\), counting multiplicities if translates repeat.
+Consequently at most \(\ell d_H(f,w)<n\) indexed translates meet a
+disagreement input. Choose a translate meeting none. The corresponding
+shift of \(f\) retains the entire cycle \(A+z\), whose length is between
+\(2\) and \(n-2\). The extreme criterion proves the claim. \(\square\)
+
+This excludes a linear Hamming radius whenever \(p\) and the order
+\(\ell\) can be held fixed; it requires no congruence preservation by
+\(f\). The affine cycle decompositions of {[}1, Proposition 3.2{]} and
+{[}2, Section 3{]} are older. The new mechanism here is preservation of
+at least one translated short cycle under arbitrary errors within the
+stated radius.
+
+\subsection{An unbounded strong-complete example outside the old
+congruence
+classes}\label{an-unbounded-strong-complete-example-outside-the-old-congruence-classes}
+
+Let \(q\ge13\) be prime and \(n=5q\). Use the Chinese remainder
+identification with \(\mathbb F_5\times\mathbb F_q\), and define
+
+\[
+f(x,y)=(A(y)x,B(x)y),\qquad
+A(y)=\begin{cases}2&y=0\\3&y\ne0,\end{cases}
+\qquad
+B(x)=\begin{cases}2&x=0\\3&x\ne0.\end{cases}
+\]
+
+For \(e\in\{-1,0,1\}\), the map \(f+e\,\mathrm{Id}\) preserves the
+zero/nonzero status of both coordinates, because \(2+e\) and \(3+e\) are
+nonzero modulo both primes. On each of the four status classes it is a
+pair of fixed nonzero coordinate scalings and is thus bijective. In
+particular \(f\) is itself a permutation and is strong complete.
+
+The first coordinate changes between \(y=0\) and \(y\ne0\) for a fixed
+nonzero \(x\), so \(f\) does not preserve congruence modulo \(5\).
+Similarly it does not preserve congruence modulo \(q\). These are the
+only nontrivial proper divisors of \(5q\). Thus the earlier proper
+congruence-preserving/wreath-product and permutation-polynomial results
+do not apply to this family.
+
+Compare with \(w(z)=3z\) on \(\mathbb Z_{5q}\), or \((3x,3y)\) in
+Chinese remainder coordinates. The disagreements are exactly the points
+on either coordinate axis except their intersection, so
+
+\[
+d_H(f,w)=4+(q-1)=q+3<\frac{5q}{4}.
+\]
+
+Here \(3\) and \(3-1\) are units and \(\operatorname{ord}_5(3)=4\).
+Theorem 2 therefore yields \(T(f)\le n-3\) for every such prime \(q\),
+despite the strong complete mapping property. The local coset criterion
+of Theorem 1 can also apply to this specific family; the two theorems
+need not describe disjoint sets.
+
+\section{4. Prime-square digits and centrally odd
+fibres}\label{prime-square-digits-and-centrally-odd-fibres}
+
+For a prime \(p\ge5\), represent a point of \(\mathbb Z_{p^2}\) uniquely
+by \(x+py\) with least-residue digits \(x,y\in\{0,\ldots,p-1\}\), and
+identify the digits with \(\mathbb F_p\). We consider permutations with
+the property that for each input low digit \(x\), the output low digit
+\(u\) takes every value exactly once as \(y\) varies. This is a uniform
+residue incidence condition, in direct contrast to preserving congruence
+modulo \(p\).
+
+Every such permutation is described uniquely by two tables
+\(Y,H:\mathbb F_p^2\to\mathbb F_p\) via
+
+\[
+f\bigl(x+pY(x,u)\bigr)=u+pH(x,u).
+\tag{1}
+\]
+
+For a fixed \(x\), the map \(u\mapsto Y(x,u)\) is a permutation; for a
+fixed \(u\), the map \(x\mapsto H(x,u)\) is a permutation, since \(f\)
+is bijective. Conversely, any two tables with these properties define a
+permutation by (1): all inputs occur once, and outputs with each fixed
+low digit cover all the high digits. This also shows uniqueness of the
+tables.
+
+\subsection{Lemma 3 (carry and borrow
+constraints)}\label{lemma-3-carry-and-borrow-constraints}
+
+If the permutation in (1) is strong complete, then for every
+\(r\in\mathbb F_p\),
+
+\[
+\sum_x\bigl(H(x,x+r)-Y(x,x+r)\bigr)=r,
+\tag{2}
+\]
+
+\[
+\sum_x\bigl(H(x,r-x)+Y(x,r-x)\bigr)=r+1.
+\tag{3}
+\]
+
+All sums in these identities are over \(\mathbb F_p\), and the
+equalities are in the field.
+
+\textbf{Proof.} For \(f-\mathrm{Id}\), fix the output low digit \(r\).
+Then \(u=x+r\) in \(\mathbb F_p\). Using integer least residues for the
+actual low digits, subtraction of \(x\) from \(u\) borrows one high
+digit exactly when \(x\ge p-r\), occurring \(r\) times, also for \(r=0\)
+when it never occurs. The high digit of the difference is \(H-Y\) minus
+the borrow. The \(p\) high digits in that fixed residue must cover
+\(\mathbb F_p\) if the difference is bijective; their sum is zero since
+\(p\) is odd. Thus (2) holds.
+
+For \(f+\mathrm{Id}\), fix the low digit \(r\) and set \(u=r-x\) in the
+field. Addition of the least residues of \(u\) and \(x\) carries one
+high digit exactly when \(x>r\), occurring \(p-1-r\) times. The high
+digit is \(H+Y\) plus the carry, so its sum is also zero. Since
+\(-(p-1-r)=r+1\) in \(\mathbb F_p\), this gives (3). \(\square\)
+
+\subsection{Theorem 4 (centrally odd digit
+fibres)}\label{theorem-4-centrally-odd-digit-fibres}
+
+Suppose the two tables in (1) satisfy, for all \(x,u\in\mathbb F_p\),
+
+\[
+Y(x,-u)=2b_x-Y(x,u),\qquad
+H(-x,u)=2d_u-H(x,u)
+\]
+
+for some offsets \(b_x,d_u\in\mathbb F_p\). Then the permutation is not
+strong complete, and hence \(T(f)\le p^2-3\).
+
+For each prime \(p\ge5\), this theorem excludes exactly the following
+number of distinct permutations in the indicated family:
+
+\[
+\left(p\,2^{(p-1)/2}\bigl((p-1)/2\bigr)!\right)^{2p}.
+\tag{4}
+\]
+
+None preserves congruence modulo \(p\). In particular the family
+includes row/column-affine tables \(Y(x,u)=a_xu+b_x\),
+\(H(x,u)=c_ux+d_u\) with arbitrary nonzero \(a_x,c_u\) and arbitrary
+offsets; this affine-fibre subclass alone contains \((p(p-1))^{2p}\)
+permutations.
+
+\textbf{Proof.} Define the field-valued functions
+
+\[
+A(r)=\sum_x H(x,x+r),\qquad
+B(r)=\sum_x Y(x,x+r),\qquad
+K=2\left(\sum_x b_x+\sum_u d_u\right).
+\]
+
+If \(f\) were strong complete, (2) would imply \(A(r)-B(r)=r\).
+Substituting \(x\mapsto -x\) in the \(H\) term of (3), and using the
+symmetry in each column, gives
+
+\[
+\sum_x H(x,r-x)=\sum_x H(-x,r+x)
+=2\sum_u d_u-A(r).
+\]
+
+The \(Y\) symmetry similarly gives
+
+\[
+\sum_x Y(x,r-x)=2\sum_x b_x-B(-r).
+\]
+
+Equation (3) would therefore require \(K-A(r)-B(-r)=r+1\). Substitute
+\(A(r)=B(r)+r\) to conclude
+
+\[
+B(r)+B(-r)=K-2r-1.
+\]
+
+The left side is unchanged by replacing \(r\) with \(-r\). Applying the
+asserted equality at \(r=1\) and \(r=-1\) yields \(4=0\) in
+\(\mathbb F_p\), impossible for odd \(p\). This proves the exclusion.
+
+For the count, an odd permutation \(\rho\) of \(\mathbb F_p\),
+satisfying \(\rho(-u)=-\rho(u)\), fixes \(0\) and permutes the
+\((p-1)/2\) unordered opposite pairs of nonzero elements. It assigns a
+sign independently to each pair, giving \(2^{(p-1)/2}((p-1)/2)!\)
+choices. Adding any output offset gives the centrally odd permutations,
+with a uniquely determined offset (its value at \(0\)). There are \(p\)
+independent \(Y\) rows and \(p\) independent \(H\) columns. The
+uniqueness of (1) then proves (4). The residue incidence property rules
+out congruence preservation modulo \(p\), the only nontrivial proper
+divisor of \(p^2\). The affine-fibre count follows from \(p-1\) slopes
+and \(p\) offsets in each of the \(2p\) independent fibres. \(\square\)
+
+Notice that this obstruction concerns strong complete mappings
+themselves. It does not make extra assumptions about cycles, nor does it
+conclude that every permutation of uniform residue incidence fails to be
+strong complete.
+
+\section{5. A separate low-degree digit
+obstruction}\label{a-separate-low-degree-digit-obstruction}
+
+\subsection{Theorem 5 (low-degree output
+digit)}\label{theorem-5-low-degree-output-digit}
+
+Let \(p\ge5\) be prime. Suppose a permutation of \(\mathbb Z_{p^2}\) has
+digit form
+
+\[
+f(x+py)=u(x,y)+p h(x,y),\qquad
+u(x,y)=ax+by+c\quad\text{in }\mathbb F_p,
+\]
+
+where \(b\ne0\), and where \(h\) is represented by a bivariate
+polynomial over \(\mathbb F_p\) of total degree at most \(p-1\). In the
+displayed formula both output digits use their least residue
+representatives. Then \(f-\mathrm{Id}\) is not a bijection. In
+particular \(T(f)\le p^2-3\).
+
+\textbf{Proof.} Fix the low digit \(r\) of \(f-\mathrm{Id}\). The inputs
+with this low difference satisfy
+
+\[
+u=x+r,\qquad y=b^{-1}\bigl((1-a)x+r-c\bigr),
+\]
+
+with one such input for each \(x\in\mathbb F_p\). The high output digit
+of the difference equals \(h(x,y)-y\) minus the borrow, and the borrow
+occurs \(r\) times by the same least-residue argument as in Lemma 3. If
+\(f-\mathrm{Id}\) were bijective, the high digits for this fixed residue
+would sum to zero. Since \(\sum_x y=0\), it follows that
+
+\[
+\sum_{x\in\mathbb F_p}h\bigl(x,b^{-1}((1-a)x+r-c)\bigr)=r.
+\tag{5}
+\]
+
+But the left side is independent of \(r\). To see this, the polynomial
+in \(x\) obtained by substitution has degree at most \(p-1\). Its
+coefficient of \(x^{p-1}\) can depend only on the degree-\(p-1\)
+homogeneous part of \(h\) and on the slope \(b^{-1}(1-a)\), not on the
+translated constant \(b^{-1}(r-c)\). Every monomial \(x^j\) with
+\(0\le j\le p-2\) has sum zero over \(\mathbb F_p\) (including \(j=0\),
+whose sum is \(p=0\)); the monomial \(x^{p-1}\) has sum \(-1\). Thus the
+left side of (5) is minus that leading coefficient and is constant. As
+the right side takes all field values, (5) is impossible. \(\square\)
+
+This is a digit-polynomial hypothesis over \(\mathbb F_p\) on a
+bijection of a set of size \(p^2\); it is not the old assumption of a
+polynomial over the ring \(\mathbb Z_{p^2}\). Indeed \(b\ne0\) makes the
+output low digit vary over all residues for each input low digit, so no
+proper congruence is preserved. The two prime-square theorems are
+distinct, as the following examples show.
+
+\begin{itemize}
+\tightlist
+\item
+  A permutation satisfying Theorem 5 but not Theorem 4 is given by
+  \(u=y\), \(h=g(x)\) where \(g\) transposes \(0\) and \(1\) and fixes
+  all other field elements. The polynomial
+  \(g(x)=x+(x-1)^{p-1}-x^{p-1}\) induces this permutation and has degree
+  at most \(p-2\). The tables are \(Y(x,u)=u\) and \(H(x,u)=g(x)\). They
+  do not obey the centred oddness condition for \(H\):
+  \(g(1)+g(-1)=-1\ne2=2g(0)\) for \(p\ge5\).
+\item
+  A permutation satisfying Theorem 4 but not Theorem 5 is given by
+  \(u=y\), \(h=(2-y^{p-1})x\). The tables have \(Y(x,u)=u\),
+  \(H(x,u)=(2-u^{p-1})x\); every fibre is linear with nonzero slope and
+  is odd. The reduced polynomial for \(h\) has total degree \(p\). No
+  polynomial of total degree at most \(p-1\) induces the same function:
+  their difference would have degree at most \(p-1\) in each separate
+  variable and vanish on all of \(\mathbb F_p^2\), forcing the zero
+  polynomial by applying the univariate root bound in each variable.
+\end{itemize}
+
+Both examples are actual bijections by their displayed tables, and both
+exist for every prime \(p\ge5\).
+
+\section{6. Scope and verification}\label{scope-and-verification}
+
+The four exclusions enlarge the structural classes known to satisfy the
+pointwise composite upper bound. The two-hole reduction uses the known
+bound at a smaller modulus when available; it leaves open the case of an
+extreme completion at a prime modulus. The affine neighbourhood covers
+arbitrary errors within the stated radius. The digit exclusions concern
+non-congruence-preserving families and use the older necessary strong
+complete property together with the arithmetic of the two digits. No
+assertion is made for permutations outside the stated hypotheses. In
+particular, the unrestricted prime-square upper bound in {[}2, Problem
+33{]} for primes \(p\ge7\) and the unrestricted residual composite case
+of {[}1, Conjecture 3.4{]} are not solved here.
+
+The following standalone Python 3 verifier uses only exact finite
+operations. It enumerates all partial two-hole bijections in sizes 5 and
+7 (using their unique odd completions as representatives), tests the
+explicit CRT strong-complete examples, the translated-cycle certificate,
+and the two digit examples and carry identities at small primes. These
+finite checks are illustrations, not foundations for the proofs.
+
+\section{References}\label{references}
+
+{[}1{]} R. M. Adin, N. Alon and Y. Roichman, \emph{Circular sorting},
+arXiv:2502.14398v2 (6 August 2025), listed as forthcoming in Israel
+Journal of Mathematics in the arXiv record. Conjecture 3.4, Lemma 3.5,
+Corollary 3.3, and Proposition 3.2.
+\url{https://arxiv.org/abs/2502.14398v2}; authors' revised PDF:
+\url{https://web.math.princeton.edu/~nalon/PDFS/cycsort7.pdf}
+(especially p.~11).
+
+{[}2{]} P. Bastide, A. Bishnoi, C. Groenland, D. Gijswijt and R. Joshi,
+\emph{Circular sorting, strong complete mappings and wreath product
+constructions}, arXiv:2510.18529v4 (13 December 2026). Theorem 3,
+Proposition 6, Lemmas 9--11, Proposition 12, Theorem 17, Lemma 26,
+Section 5, Section 6.1, and Problem 33.
+\url{https://arxiv.org/abs/2510.18529v4}; full version-specific text:
+\url{https://arxiv.org/html/2510.18529v4}.
+
+\section{Exact finite verification
+code}\label{exact-finite-verification-code}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact finite illustrations of the stated structural exclusions."""}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations, permutations}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ gcd}
+\ImportTok{from}\NormalTok{ random }\ImportTok{import}\NormalTok{ Random}
+
+
+\KeywordTok{def}\NormalTok{ cycle\_lengths(f):}
+\NormalTok{    seen }\OperatorTok{=} \BuiltInTok{set}\NormalTok{()}
+\NormalTok{    out }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(f)):}
+        \ControlFlowTok{if}\NormalTok{ x }\KeywordTok{not} \KeywordTok{in}\NormalTok{ seen:}
+\NormalTok{            y, length }\OperatorTok{=}\NormalTok{ x, }\DecValTok{0}
+            \ControlFlowTok{while}\NormalTok{ y }\KeywordTok{not} \KeywordTok{in}\NormalTok{ seen:}
+\NormalTok{                seen.add(y)}
+\NormalTok{                length }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{                y }\OperatorTok{=}\NormalTok{ f[y]}
+\NormalTok{            out.append(length)}
+    \ControlFlowTok{return} \BuiltInTok{sorted}\NormalTok{(out)}
+
+
+\KeywordTok{def}\NormalTok{ extreme(f):}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(f)}
+    \ControlFlowTok{return} \BuiltInTok{all}\NormalTok{(cycle\_lengths([(v}\OperatorTok{+}\NormalTok{t) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ f]) }\OperatorTok{==}\NormalTok{ [}\DecValTok{1}\NormalTok{, n}\OperatorTok{{-}}\DecValTok{1}\NormalTok{]}
+               \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+
+
+\KeywordTok{def}\NormalTok{ partial\_ok(f, holes):}
+\NormalTok{    m }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(f)}
+\NormalTok{    holes }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(holes)}
+    \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m):}
+\NormalTok{        arcs }\OperatorTok{=}\NormalTok{ \{x: (f[x]}\OperatorTok{+}\NormalTok{t) }\OperatorTok{\%}\NormalTok{ m }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m) }\ControlFlowTok{if}\NormalTok{ x }\KeywordTok{not} \KeywordTok{in}\NormalTok{ holes\}}
+        \ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(x }\OperatorTok{==}\NormalTok{ y }\ControlFlowTok{for}\NormalTok{ x, y }\KeywordTok{in}\NormalTok{ arcs.items()) }\OperatorTok{\textgreater{}} \DecValTok{1}\NormalTok{:}
+            \ControlFlowTok{return} \VariableTok{False}
+        \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ arcs:}
+            \ControlFlowTok{if}\NormalTok{ arcs[x] }\OperatorTok{==}\NormalTok{ x:}
+                \ControlFlowTok{continue}
+\NormalTok{            seen, y }\OperatorTok{=}\NormalTok{ \{x\}, arcs[x]}
+            \ControlFlowTok{while}\NormalTok{ y }\KeywordTok{in}\NormalTok{ arcs }\KeywordTok{and}\NormalTok{ y }\KeywordTok{not} \KeywordTok{in}\NormalTok{ seen:}
+                \ControlFlowTok{if}\NormalTok{ arcs[y] }\OperatorTok{==}\NormalTok{ y:}
+                    \ControlFlowTok{break}
+\NormalTok{                seen.add(y)}
+\NormalTok{                y }\OperatorTok{=}\NormalTok{ arcs[y]}
+            \ControlFlowTok{if}\NormalTok{ y }\OperatorTok{==}\NormalTok{ x:}
+                \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \VariableTok{True}
+
+
+\ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in}\NormalTok{ (}\DecValTok{5}\NormalTok{, }\DecValTok{7}\NormalTok{):}
+\NormalTok{    tested }\OperatorTok{=}\NormalTok{ passes }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ f }\KeywordTok{in}\NormalTok{ permutations(}\BuiltInTok{range}\NormalTok{(m)):}
+        \ControlFlowTok{if}\NormalTok{ (m}\OperatorTok{{-}}\BuiltInTok{len}\NormalTok{(cycle\_lengths(f))) }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0}\NormalTok{:}
+            \ControlFlowTok{continue}
+\NormalTok{        is\_extreme }\OperatorTok{=}\NormalTok{ extreme(f)}
+        \ControlFlowTok{for}\NormalTok{ holes }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(m), }\DecValTok{2}\NormalTok{):}
+\NormalTok{            tested }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{if}\NormalTok{ partial\_ok(f, holes):}
+                \ControlFlowTok{assert}\NormalTok{ is\_extreme}
+\NormalTok{                passes }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"two{-}hole size }\SpecialCharTok{\{}\NormalTok{m}\SpecialCharTok{\}}\SpecialStringTok{: }\SpecialCharTok{\{}\NormalTok{tested}\SpecialCharTok{\}}\SpecialStringTok{ partial maps, }\SpecialCharTok{\{}\NormalTok{passes}\SpecialCharTok{\}}\SpecialStringTok{ satisfy hypothesis"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ strong(f):}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(f)}
+    \ControlFlowTok{return} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{len}\NormalTok{(\{(v}\OperatorTok{+}\NormalTok{e}\OperatorTok{*}\NormalTok{x) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ x, v }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(f)\}) }\OperatorTok{==}\NormalTok{ n}
+               \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ (}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, }\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{))}
+
+
+\KeywordTok{def}\NormalTok{ preserves(f, d):}
+    \ControlFlowTok{return} \BuiltInTok{all}\NormalTok{(f[x] }\OperatorTok{\%}\NormalTok{ d }\OperatorTok{==}\NormalTok{ f[x }\OperatorTok{\%}\NormalTok{ d] }\OperatorTok{\%}\NormalTok{ d }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(f)))}
+
+
+\ControlFlowTok{for}\NormalTok{ q }\KeywordTok{in}\NormalTok{ (}\DecValTok{13}\NormalTok{, }\DecValTok{17}\NormalTok{, }\DecValTok{19}\NormalTok{, }\DecValTok{23}\NormalTok{, }\DecValTok{31}\NormalTok{):}
+\NormalTok{    n }\OperatorTok{=} \DecValTok{5}\OperatorTok{*}\NormalTok{q}
+\NormalTok{    crt }\OperatorTok{=}\NormalTok{ \{(x }\OperatorTok{\%} \DecValTok{5}\NormalTok{, x }\OperatorTok{\%}\NormalTok{ q): x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)\}}
+\NormalTok{    f }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{        a, b }\OperatorTok{=}\NormalTok{ x }\OperatorTok{\%} \DecValTok{5}\NormalTok{, x }\OperatorTok{\%}\NormalTok{ q}
+\NormalTok{        f.append(crt[((}\DecValTok{2} \ControlFlowTok{if}\NormalTok{ b }\OperatorTok{==} \DecValTok{0} \ControlFlowTok{else} \DecValTok{3}\NormalTok{)}\OperatorTok{*}\NormalTok{a }\OperatorTok{\%} \DecValTok{5}\NormalTok{,}
+\NormalTok{                      (}\DecValTok{2} \ControlFlowTok{if}\NormalTok{ a }\OperatorTok{==} \DecValTok{0} \ControlFlowTok{else} \DecValTok{3}\NormalTok{)}\OperatorTok{*}\NormalTok{b }\OperatorTok{\%}\NormalTok{ q)])}
+    \ControlFlowTok{assert}\NormalTok{ strong(f) }\KeywordTok{and} \KeywordTok{not}\NormalTok{ preserves(f, }\DecValTok{5}\NormalTok{) }\KeywordTok{and} \KeywordTok{not}\NormalTok{ preserves(f, q)}
+\NormalTok{    bad }\OperatorTok{=}\NormalTok{ \{x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ f[x] }\OperatorTok{!=} \DecValTok{3}\OperatorTok{*}\NormalTok{x }\OperatorTok{\%}\NormalTok{ n\}}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(bad) }\OperatorTok{==}\NormalTok{ q}\OperatorTok{+}\DecValTok{3} \KeywordTok{and} \DecValTok{4}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(bad) }\OperatorTok{\textless{}}\NormalTok{ n }\KeywordTok{and}\NormalTok{ gcd(}\DecValTok{2}\NormalTok{, n) }\OperatorTok{==} \DecValTok{1}
+\NormalTok{    A }\OperatorTok{=}\NormalTok{ \{q, }\DecValTok{2}\OperatorTok{*}\NormalTok{q, }\DecValTok{3}\OperatorTok{*}\NormalTok{q, }\DecValTok{4}\OperatorTok{*}\NormalTok{q\}}
+\NormalTok{    z }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(z }\ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if} \KeywordTok{not}\NormalTok{ \{(x}\OperatorTok{+}\NormalTok{z) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ A\} }\OperatorTok{\&}\NormalTok{ bad)}
+\NormalTok{    t }\OperatorTok{=} \OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{z }\OperatorTok{\%}\NormalTok{ n}
+\NormalTok{    shifted }\OperatorTok{=}\NormalTok{ [(v}\OperatorTok{+}\NormalTok{t) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ f]}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(shifted[(x}\OperatorTok{+}\NormalTok{z) }\OperatorTok{\%}\NormalTok{ n] }\OperatorTok{==}\NormalTok{ (}\DecValTok{3}\OperatorTok{*}\NormalTok{x}\OperatorTok{+}\NormalTok{z) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ A)}
+    \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{len}\NormalTok{(cycle\_lengths([(v}\OperatorTok{+}\NormalTok{t0) }\OperatorTok{\%}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ f]))}
+               \ControlFlowTok{for}\NormalTok{ t0 }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)) }\OperatorTok{\textgreater{}=} \DecValTok{3}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"CRT n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{: strong, neither congruence, errors=}\SpecialCharTok{\{}\BuiltInTok{len}\NormalTok{(bad)}\SpecialCharTok{\}}\SpecialStringTok{, intact cycle=4"}\NormalTok{)}
+
+
+\NormalTok{rng }\OperatorTok{=}\NormalTok{ Random(}\DecValTok{20270102}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ odd\_permutation(p):}
+\NormalTok{    m }\OperatorTok{=}\NormalTok{ (p}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{//}\DecValTok{2}
+\NormalTok{    targets }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, m}\OperatorTok{+}\DecValTok{1}\NormalTok{))}
+\NormalTok{    rng.shuffle(targets)}
+\NormalTok{    offset }\OperatorTok{=}\NormalTok{ rng.randrange(p)}
+\NormalTok{    out }\OperatorTok{=}\NormalTok{ [offset]}\OperatorTok{*}\NormalTok{p}
+    \ControlFlowTok{for}\NormalTok{ x, y }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(targets, }\DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{if}\NormalTok{ rng.randrange(}\DecValTok{2}\NormalTok{):}
+\NormalTok{            y }\OperatorTok{=} \OperatorTok{{-}}\NormalTok{y}
+\NormalTok{        out[x] }\OperatorTok{=}\NormalTok{ (offset}\OperatorTok{+}\NormalTok{y) }\OperatorTok{\%}\NormalTok{ p}
+\NormalTok{        out[}\OperatorTok{{-}}\NormalTok{x] }\OperatorTok{=}\NormalTok{ (offset}\OperatorTok{{-}}\NormalTok{y) }\OperatorTok{\%}\NormalTok{ p}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(out)) }\OperatorTok{==}\NormalTok{ p}
+    \ControlFlowTok{return}\NormalTok{ out}
+
+
+\KeywordTok{def}\NormalTok{ from\_tables(p, Y, H):}
+\NormalTok{    f }\OperatorTok{=}\NormalTok{ [}\VariableTok{None}\NormalTok{]}\OperatorTok{*}\NormalTok{(p}\OperatorTok{*}\NormalTok{p)}
+    \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p):}
+        \ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p):}
+\NormalTok{            i, j }\OperatorTok{=}\NormalTok{ x}\OperatorTok{+}\NormalTok{p}\OperatorTok{*}\NormalTok{Y[x][u], u}\OperatorTok{+}\NormalTok{p}\OperatorTok{*}\NormalTok{H[u][x]}
+            \ControlFlowTok{assert}\NormalTok{ f[i] }\KeywordTok{is} \VariableTok{None}
+\NormalTok{            f[i] }\OperatorTok{=}\NormalTok{ j}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(f)) }\OperatorTok{==}\NormalTok{ p}\OperatorTok{*}\NormalTok{p }\KeywordTok{and} \VariableTok{None} \KeywordTok{not} \KeywordTok{in}\NormalTok{ f}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{len}\NormalTok{(\{f[x}\OperatorTok{+}\NormalTok{p}\OperatorTok{*}\NormalTok{y] }\OperatorTok{\%}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ y }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)\}) }\OperatorTok{==}\NormalTok{ p}
+               \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+    \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ preserves(f, p)}
+    \ControlFlowTok{return}\NormalTok{ f}
+
+
+\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ (}\DecValTok{5}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{11}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{17}\NormalTok{):}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p):}
+        \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{((x}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p }\OperatorTok{\textless{}}\NormalTok{ x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)) }\OperatorTok{==}\NormalTok{ r}
+        \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(x}\OperatorTok{+}\NormalTok{(r}\OperatorTok{{-}}\NormalTok{x) }\OperatorTok{\%}\NormalTok{ p }\OperatorTok{\textgreater{}=}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)) }\OperatorTok{==}\NormalTok{ p}\OperatorTok{{-}}\DecValTok{1}\OperatorTok{{-}}\NormalTok{r}
+    \ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{20}\NormalTok{):}
+\NormalTok{        Y }\OperatorTok{=}\NormalTok{ [odd\_permutation(p) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+\NormalTok{        H }\OperatorTok{=}\NormalTok{ [odd\_permutation(p) }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+\NormalTok{        f }\OperatorTok{=}\NormalTok{ from\_tables(p, Y, H)}
+        \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ strong(f)}
+        \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p):}
+\NormalTok{            A }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(H[(x}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p][x] }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+\NormalTok{            B }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(Y[x][(x}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p] }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+\NormalTok{            Bneg }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(Y[x][(x}\OperatorTok{{-}}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p] }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+\NormalTok{            plus }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(H[(r}\OperatorTok{{-}}\NormalTok{x) }\OperatorTok{\%}\NormalTok{ p][x]}\OperatorTok{+}\NormalTok{Y[x][(r}\OperatorTok{{-}}\NormalTok{x) }\OperatorTok{\%}\NormalTok{ p]}
+                       \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+            \ControlFlowTok{assert}\NormalTok{ (plus}\OperatorTok{+}\NormalTok{A}\OperatorTok{+}\NormalTok{Bneg}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\BuiltInTok{sum}\NormalTok{(row[}\DecValTok{0}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ Y}\OperatorTok{+}\NormalTok{H)) }\OperatorTok{\%}\NormalTok{ p }\OperatorTok{==} \DecValTok{0}
+\NormalTok{            minus }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(H[(x}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p][x]}\OperatorTok{{-}}\NormalTok{Y[x][(x}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ p]}
+                        \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p))}
+            \ControlFlowTok{assert}\NormalTok{ (minus}\OperatorTok{{-}}\NormalTok{(A}\OperatorTok{{-}}\NormalTok{B)) }\OperatorTok{\%}\NormalTok{ p }\OperatorTok{==} \DecValTok{0}
+    \CommentTok{\# Low{-}degree but not centrally odd: swap 0 and 1 in the high output.}
+\NormalTok{    g }\OperatorTok{=}\NormalTok{ [(x}\OperatorTok{+}\BuiltInTok{pow}\NormalTok{(x}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, p}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, p)}\OperatorTok{{-}}\BuiltInTok{pow}\NormalTok{(x, p}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, p)) }\OperatorTok{\%}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+    \ControlFlowTok{assert}\NormalTok{ g }\OperatorTok{==}\NormalTok{ [}\DecValTok{1}\NormalTok{, }\DecValTok{0}\NormalTok{]}\OperatorTok{+}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{, p))}
+    \ControlFlowTok{assert}\NormalTok{ (g[}\DecValTok{1}\NormalTok{]}\OperatorTok{+}\NormalTok{g[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{]}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{g[}\DecValTok{0}\NormalTok{]) }\OperatorTok{\%}\NormalTok{ p }\OperatorTok{!=} \DecValTok{0}
+\NormalTok{    f }\OperatorTok{=}\NormalTok{ [y}\OperatorTok{+}\NormalTok{p}\OperatorTok{*}\NormalTok{g[x] }\ControlFlowTok{for}\NormalTok{ y }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(f)) }\OperatorTok{==}\NormalTok{ p}\OperatorTok{*}\NormalTok{p }\KeywordTok{and} \KeywordTok{not}\NormalTok{ preserves(f, p)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(\{(v}\OperatorTok{{-}}\NormalTok{i) }\OperatorTok{\%}\NormalTok{ (p}\OperatorTok{*}\NormalTok{p) }\ControlFlowTok{for}\NormalTok{ i, v }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(f)\}) }\OperatorTok{\textless{}}\NormalTok{ p}\OperatorTok{*}\NormalTok{p}
+    \CommentTok{\# Centrally odd but not low{-}degree: reduced polynomial has degree p.}
+\NormalTok{    H }\OperatorTok{=}\NormalTok{ [[(}\DecValTok{2}\OperatorTok{{-}}\BuiltInTok{pow}\NormalTok{(u, p}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, p))}\OperatorTok{*}\NormalTok{x }\OperatorTok{\%}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)] }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+\NormalTok{    Y }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(p)) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p)]}
+    \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ strong(from\_tables(p, Y, H))}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"prime }\SpecialCharTok{\{}\NormalTok{p}\SpecialCharTok{\}}\SpecialStringTok{: carries, 20 odd{-}fibre tables, both distinct examples"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"PASS: all finite illustrations; universal claims follow from the proofs."}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

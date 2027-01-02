@@ -1,0 +1,13 @@
+two-hole size 5: 600 partial maps, 100 satisfy hypothesis
+two-hole size 7: 52920 partial maps, 294 satisfy hypothesis
+CRT n=65: strong, neither congruence, errors=16, intact cycle=4
+CRT n=85: strong, neither congruence, errors=20, intact cycle=4
+CRT n=95: strong, neither congruence, errors=22, intact cycle=4
+CRT n=115: strong, neither congruence, errors=26, intact cycle=4
+CRT n=155: strong, neither congruence, errors=34, intact cycle=4
+prime 5: carries, 20 odd-fibre tables, both distinct examples
+prime 7: carries, 20 odd-fibre tables, both distinct examples
+prime 11: carries, 20 odd-fibre tables, both distinct examples
+prime 13: carries, 20 odd-fibre tables, both distinct examples
+prime 17: carries, 20 odd-fibre tables, both distinct examples
+PASS: all finite illustrations; universal claims follow from the proofs.
