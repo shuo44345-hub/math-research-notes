@@ -1,0 +1,1134 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Shadow path lifting and structural cases of the Lavrov--Vandenbussche path-cover conjecture},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Shadow path lifting and structural cases of the
+Lavrov--Vandenbussche path-cover conjecture}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+Lavrov and Vandenbussche conjectured that an ordered bipartite graph
+with parts \(X,Y\) admits a vertex-disjoint path cover of \(X\) by at
+most \(\max_{S\subseteq X}(|S|-|\Lambda(S)|)\) paths, where
+\(\Lambda(S)\) consists of the vertices in \(Y\) with at least two
+neighbors in \(S\). We prove several structural cases, including ones
+with unbounded degrees in \(X\) and with degrees at most three in \(Y\).
+First we characterize when every linear forest of the pair shadow of a
+hypergraph of rank at most three lifts using distinct hyperedge labels.
+This gives a sufficient condition for the stronger independence-number
+bound. A directed path partition argument handles arbitrary-size
+hyperedges with private vertices, provided the subhypergraph of edges
+without private vertices has this linear-forest lifting property. In the
+special case where those edges all have size at most two, it also gives
+an exact formula for the deficiency. We then prove the conjecture for a
+rank-three hypergraph whose triples contain one fixed vertex and, more
+generally under a clique-component condition, for an independent set
+meeting all triples. A different link-orientation criterion for
+independent sets meeting the triples allows arbitrary pair shadows
+outside that set and gives the stronger independence-number bound.
+Explicit examples establish that these classes include connected graphs
+of unbounded order outside the previously established
+maximum-degree-three and complete-shadow cases. We do not resolve the
+conjecture for all rank-three hypergraphs.
+
+\section{1. Problem and notation}\label{problem-and-notation}
+
+Let \(G\) be a finite bipartite graph with specified parts \(X\) and
+\(Y\). For \(S\subseteq X\), put
+
+\[
+ \Lambda_G(S)=\{y\in Y:|N_G(y)\cap S|\geq2\},
+ \qquad
+ d(G)=\max_{S\subseteq X}(|S|-|\Lambda_G(S)|).
+\]
+
+Write \(p(G)\) for the minimum number of pairwise vertex-disjoint paths
+whose union covers \(X\). The paths are not required to cover \(Y\). A
+singleton of \(X\) is an allowed path. We may trim every nontrivial path
+to have both ends in \(X\), and discard paths not intersecting \(X\).
+
+Conjecture 1 of Lavrov and Vandenbussche {[}1{]}, p.~2, asserts that
+
+\[
+ p(G)\leq d(G).
+ \tag{1}
+\]
+
+For the hereditary problem of covering every specified subset of \(X\)
+without using the other vertices in \(X\), the deficiency is also a
+necessary bound: each path uses at least one distinct internal vertex of
+\(Y\) for each of its \(X\) vertices except the first. This necessity
+does not assert equality between \(p(G)\) and \(d(G)\) for an individual
+graph. In the converse discussion on p.~2 of {[}1{]}, the displayed
+inequality on the deficiency should be \(\leq k\), as follows from
+\(|\Lambda(S)|\geq |S|-k\) for every \(S\).
+
+We use the labeled hypergraph formulation in {[}1{]}, Section 1.3. Its
+vertex set is \(X\) and its edge with label \(y\in Y\) has support
+\(N_G(y)\). Equal supports with different labels are allowed; indeed,
+they correspond to different vertices in the simple incidence graph. A
+Berge path is a sequence of distinct vertices \(x_0,\ldots,x_a\) and
+distinct labels \(e_1,\ldots,e_a\) such that
+\(\{x_{i-1},x_i\}\subseteq e_i\) for each \(i\). Here and below we write
+a label also for its support. A cover uses mutually disjoint vertex sets
+and mutually distinct labels across all its paths. It is equivalent to a
+path \(X\)-cover in \(G\).
+
+For a labeled hypergraph \(H\) we use \(p(H)\) and \(d(H)\) for these
+same quantities. We may discard supports of size zero or one: this
+changes neither quantity. Unless stated otherwise we have made this
+deletion. The rank of a hypergraph is the maximum size of an edge
+support. The pair shadow \(K(H)\) is the simple graph on \(X\) with edge
+\(uv\) when some label contains both \(u\) and \(v\). Its independence
+number is denoted by \(\alpha(H)\). An independent set in this graph has
+empty \(\Lambda_G(S)\), so
+
+\[
+ \alpha(H)\leq d(H).
+ \tag{2}
+\]
+
+We will use the classical Gallai--Milgram theorem {[}2{]}: the vertices
+of any finite digraph can be partitioned into at most the independence
+number of its underlying undirected graph many directed paths. In
+particular the same bound holds for ordinary undirected graphs. Any
+oppositely directed pair of arcs can be replaced by one of its
+directions without changing the underlying graph, so the standard
+theorem for orientations suffices here. The novelty claimed below
+concerns the lifting and deficiency arguments for the labeled
+hypergraph, not Gallai--Milgram itself or the ordinary matching theorem.
+
+\section{2. Lifting forests of the pair
+shadow}\label{lifting-forests-of-the-pair-shadow}
+
+A linear forest is an ordinary simple graph all of whose components are
+paths, including singleton vertices. We say that \(H\) has the
+linear-forest lifting property if every linear forest contained in
+\(K(H)\) admits an injective assignment of its edges to labels of \(H\),
+each containing the corresponding pair. This is a condition on all
+linear forests, not merely on individual paths.
+
+For a shadow pair \(q=\{u,v\}\) write
+
+\[
+ N(q)=\{e\in E(H):q\subseteq e\},
+ \qquad c(q)=|N(q)|.
+\]
+
+\subsection{2.1. General sufficient
+condition}\label{general-sufficient-condition}
+
+If \(H\) has the linear-forest lifting property, then
+
+\[
+ p(H)\leq\alpha(H)\leq d(H).
+ \tag{3}
+\]
+
+Indeed, take an ordinary path partition of the shadow with at most
+\(\alpha(H)\) paths by Gallai--Milgram, and assign distinct labels to
+all edges of that partition.
+
+In particular, if \(H\) has rank at most \(r\), where \(r\geq2\), and
+every shadow pair has codegree at least \(r-1\), it has the lifting
+property. To see this, fix a linear forest and any nonempty subset \(Q\)
+of its edges. Each edge label of \(H\) contains at most \(r-1\) pairs
+from \(Q\), because the restriction of a forest to at most \(r\)
+vertices is acyclic. Therefore, if \(N(Q)=\bigcup_{q\in Q}N(q)\),
+incidence counting gives
+
+\[
+ (r-1)|Q|\leq
+ \sum_{q\in Q}|N(q)|
+ \leq(r-1)|N(Q)|.
+\]
+
+Hall's matching theorem assigns distinct labels. This high-codegree
+observation alone is elementary; the next condition allows many pairs of
+codegree one.
+
+\subsection{2.2. An exact obstruction at rank
+three}\label{an-exact-obstruction-at-rank-three}
+
+\textbf{Theorem 1.} Suppose \(H\) has rank at most three. Then \(H\) has
+the linear-forest lifting property if and only if there is no ordinary
+shadow path
+
+\[
+ x_0,x_1,\ldots,x_k,\qquad k\geq2,
+\]
+
+whose consecutive pairs \(q_i=\{x_{i-1},x_i\}\) have label sets of the
+following form, for distinct labels \(f_1,\ldots,f_{k-1}\):
+
+\[
+ \begin{aligned}
+ N(q_1)&=\{f_1\},\\
+ N(q_i)&=\{f_{i-1},f_i\} &&(2\leq i\leq k-1),\\
+ N(q_k)&=\{f_{k-1}\}.
+ \end{aligned}
+ \tag{4}
+\]
+
+In particular \(f_i\) has the three-vertex support
+\(\{x_{i-1},x_i,x_{i+1}\}\). We call (4) a tight label strip. The
+characterization concerns the lifting property; a strip need not prevent
+the conjectured path-cover bound.
+
+\textbf{Proof.} A strip has \(k\) pairs but only \(k-1\) available
+labels, so is not liftable.
+
+Conversely, suppose some linear forest is not liftable. Hall's theorem
+gives a set \(Q\) of its pairs with \(|N(Q)|<|Q|\). Form the bipartite
+incidence graph between these pairs and their available labels. No pair
+is isolated, by the definition of the shadow, and no label is isolated,
+by the definition of \(N(Q)\). Some connected component has \(a\) pair
+vertices and \(b\) label vertices with \(a>b\).
+
+Every label has degree at most two in this graph: three distinct forest
+edges on three vertices would form a triangle. Connectedness implies
+that this component has at least \(a+b-1\) incidences, while the degree
+bound gives at most \(2b\). Consequently \(a=b+1\), the incidence graph
+of the component is a tree, and every label vertex has degree exactly
+two.
+
+Contract each of these degree-two label vertices to an edge between its
+two pair neighbors. The result is a simple tree on the \(a\) distinct
+pairs. The joined pairs must share an endpoint, since the label has at
+most three vertices. Within an ordinary linear forest, each edge has at
+most two other edges sharing an endpoint with it. Thus this contracted
+tree has maximum degree two: it is a path. More precisely it is a
+consecutive segment of the edge sequence of a component of the original
+linear forest. The tree has at least two vertices since \(b\geq1\).
+
+Each incident label of every pair of this component is included in the
+incidence graph and lies in that same component. Hence the end pairs
+have \emph{global} codegree one and the internal pairs have global
+codegree two, with the distinct connecting labels exactly as in (4).
+This is the required strip. \(\square\)
+
+\subsection{2.3. A readily checked condition with rare
+pairs}\label{a-readily-checked-condition-with-rare-pairs}
+
+On the set of shadow pairs of codegree one or two, make an auxiliary
+simple graph by joining two distinct pairs when they occur in a common
+label. If each connected component of this auxiliary graph has at most
+one pair of codegree one, then (4) is impossible: the two end pairs of
+any strip would be distinct codegree-one vertices in the same component.
+Thus every such rank-three hypergraph satisfies (3). This condition is
+sufficient, not necessary, and is independent of any upper bound on the
+number of labels containing a given vertex of \(X\).
+
+\section{3. Hyperedges with private
+vertices}\label{hyperedges-with-private-vertices}
+
+A private vertex means a vertex contained in exactly one edge label
+after deletion of the supports of size at most one. Let \(L\) be the set
+of private vertices and \(U=X\setminus L\). Partition the labels into
+\(E_0,E_1,E_+\) according as they contain zero, one, or at least two
+vertices of \(L\).
+
+Let \(K_0\) be the pair shadow of the subhypergraph on \(U\) with label
+set \(E_0\). For \(I\subseteq U\) define
+
+\[
+ t(I)=|\{e\in E_1:e\cap I\ne\varnothing\}|.
+\]
+
+\textbf{Theorem 2.} Suppose the subhypergraph on \(U\) with label set
+\(E_0\) has the linear-forest lifting property. No rank restriction is
+imposed on the other labels. Then
+
+\[
+ \begin{split}
+ p(H)&\leq B(H)\leq d(H),\\
+ B(H)&=|L|-|E_+|
+       +\max_{I\ \mathrm{independent\ in}\ K_0}
+          (|I|-t(I)).
+ \end{split}
+ \tag{5}
+\]
+
+If every label in \(E_0\) has size at most two, then the property is
+automatic and furthermore \(B(H)=d(H)\).
+
+\textbf{Proof.} For each \(e\in E_1\) write \(\ell_e\) for its unique
+private vertex. Form a digraph \(D\) on \(U\) together with these
+\(\ell_e\). Put both directions of every adjacency of \(K_0\) in \(D\).
+For each \(e\in E_1\) put arcs from \(\ell_e\) to all vertices of
+\(e\cap U\). These are the only arcs incident with \(\ell_e\); in
+particular it has no incoming arcs. Distinct such vertices are not
+adjacent. For any independent \(I\) of \(K_0\), all \(\ell_e\) not
+adjacent to \(I\) may be included in an independent set of \(D\).
+Conversely an independent set of \(D\) restricts to such an \(I\) and
+can contain only those private vertices. Thus
+
+\[
+ \alpha(D)=|E_1|+
+ \max_{I\ \mathrm{independent\ in}\ K_0}(|I|-t(I)).
+\]
+
+Take a directed path partition of \(D\) with at most \(\alpha(D)\)
+paths. Its arcs between vertices of \(U\) form a linear forest in
+\(K_0\), and by hypothesis they can be assigned distinct labels in
+\(E_0\). An arc from \(\ell_e\) to a core vertex uses label \(e\). Since
+\(\ell_e\) has no incoming arcs and each vertex occurs once in the
+partition, label \(e\) is used at most once. The sets of labels used so
+far are disjoint.
+
+For each \(e\in E_+\) use one path connecting two of its private
+vertices through its label, with each additional private vertex in that
+edge a singleton. This covers all remaining vertices without interfering
+with the previous paths, and the additional number of paths is
+
+\[
+ \sum_{e\in E_+} (|e\cap L|-1)
+   =|L|-|E_1|-|E_+|.
+\]
+
+The total is at most \(B(H)\). For independent \(I\) in \(K_0\) take
+\(S=L\cup I\). No label in \(E_0\) is counted by \(\Lambda_G(S)\), every
+label in \(E_+\) is counted, and a label in \(E_1\) is counted exactly
+when it meets \(I\). Hence
+
+\[
+ |S|-|\Lambda_G(S)|=|L|-|E_+|+|I|-t(I),
+\]
+
+which gives \(B(H)\leq d(H)\).
+
+For exactness when \(E_0\) consists of pairs, first observe that
+inserting a private vertex into any set changes \(|\Lambda_G(S)|\) by at
+most one. Therefore there is a maximizing set containing all of \(L\).
+Its form is \(L\cup T\) where \(T\subseteq U\). Write \(b(T)\) for the
+number of labels in \(E_0\) whose two endpoints lie in \(T\), counting
+labels with repetitions of their supports. The deficiency of this set is
+
+\[
+ |L|-|E_+|+|T|-t(T)-b(T).
+\]
+
+If \(T\) is not independent in \(K_0\), delete one endpoint of a pair of
+\(K_0\) inside \(T\). This reduces \(|T|\) by one, \(b(T)\) by at least
+one, and cannot increase \(t(T)\). Hence it does not decrease the
+displayed deficiency. Repeating gives an independent set of \(K_0\),
+proving exactness of \(B(H)\). Pairs in \(E_0\) can always be assigned
+distinct labels when lifting a linear forest, so the hypothesis is
+automatic in that case. \(\square\)
+
+In particular, (1) holds for arbitrary rank if every edge of size at
+least three contains a private vertex. It also holds for mixed systems
+in which the edges without private vertices have rank three and obey
+Theorem 1 or its rare-pair sufficient condition, or obey the rank-\(r\)
+codegree condition of Section 2.1. The exactness statement in (5) is
+only for the rank-two core and concerns deficiency, not necessarily the
+minimum number of paths in an individual graph.
+
+\section{4. A common vertex in all
+triples}\label{a-common-vertex-in-all-triples}
+
+We next treat systems that need not have a private vertex or the
+linear-forest lifting property.
+
+We use the following elementary strengthening of the ordinary undirected
+path-cover bound: if \(K\) is connected and not complete, it has an
+ordinary path cover of size at most \(\alpha(K)-1\). Indeed, take a
+longest path \(P\). If it spans \(K\), use \(\alpha(K)\geq2\). Otherwise
+neither end of \(P\) has a neighbor outside \(P\). Its ends are not
+adjacent: if they were and \(P\) had at least three vertices, they would
+close a cycle, and by connectedness a vertex outside that cycle adjacent
+to it would give a longer path. The case of a two-vertex longest path
+also cannot occur in a connected graph on more than two vertices. Thus
+both ends and a maximum independent set outside \(P\) give an
+independent set of size \(2+\alpha(K-V(P))\). Use \(P\) together with
+the ordinary Gallai--Milgram cover of \(K-V(P)\).
+
+\textbf{Theorem 3.} Let \(H\) have rank at most three, and suppose some
+vertex \(h\) belongs to every triple. Then \(p(H)\leq d(H)\).
+
+\textbf{Proof.} Delete \(h\) from all supports and form the ordinary
+pair shadow \(K\) on \(X\setminus\{h\}\) of the resulting labeled
+hypergraph. Each label contains at most one pair of this shadow. Hence
+every ordinary path cover of \(K\) lifts to mutually label-disjoint
+Berge paths in \(H\) avoiding \(h\). Also, any independent set in \(K\)
+is independent in the shadow of \(H\), so \(\alpha(K)\leq d(H)\).
+
+If some component of \(K\) is not a clique, use the preceding
+observation in that component and Gallai--Milgram in the others. There
+is then a Berge path cover avoiding \(h\) of size at most
+\(\alpha(K)-1\). Add a singleton \(h\), giving the result.
+
+It remains to suppose that \(K\) is a union of \(q\) nonempty cliques
+(singletons included). Each clique admits a Berge path covering it, in
+any desired vertex order, since different pairs use distinct labels. Say
+that \(h\) can be attached to a clique \(C\) in any of these cases:
+
+\begin{itemize}
+\tightlist
+\item
+  There is a two-vertex label \(\{h,v\}\) with \(v\in C\).
+\item
+  There is a triple \(\{h,v,w\}\) with \(v,w\in C\) and \(|C|\geq3\).
+\item
+  There is a triple \(\{h,v,w\}\) for a clique \(C=\{v,w\}\) and another
+  label containing \(\{v,w\}\).
+\end{itemize}
+
+In the first case order the path of \(C\) starting at \(v\) and prepend
+\(h\) using the two-vertex label, which cannot otherwise be used inside
+\(K\). In the second case choose the first two clique vertices to be
+\(v\) and any vertex other than \(w\), then order the remainder
+arbitrarily. The consecutive pair \(vw\) is absent from that path since
+\(v\) is the first vertex. Thus the chosen triple is unused and can
+prepend \(h\). In the third case use the other label for the clique pair
+and the first one for the prepend. In any of these situations the entire
+clique and \(h\) are covered by one path. Together with the other
+cliques this gives \(q=\alpha(K)\leq d(H)\) paths.
+
+If no such attachment exists, every label meeting \(h\) is a triple
+supported on \(h\) and a two-vertex clique of \(K\) for which that
+triple is the unique label containing the clique pair. Call such
+two-vertex cliques active. Put in \(S\) the vertex \(h\), both vertices
+of each active clique, and one vertex from every other clique. The
+labels in \(\Lambda_G(S)\) are exactly one per active clique: no label
+covers vertices from two cliques of \(K\), and the possibilities for
+labels meeting \(h\) were just enumerated. Thus
+
+\[
+ |S|-|\Lambda_G(S)|=q+1.
+\]
+
+The \(q\) clique paths and a singleton \(h\) are within this deficiency.
+If \(K\) is empty, the same last argument simply uses \(S=\{h\}\).
+\(\square\)
+
+\section{5. Several independent vertices meeting the
+triples}\label{several-independent-vertices-meeting-the-triples}
+
+Suppose henceforth that \(H\) has rank at most three and
+\(Z\subseteq X\) is independent in \(K(H)\) and meets every triple.
+Every triple contains exactly one vertex from \(Z\). As above, delete
+\(Z\) from the supports and take the ordinary shadow \(K\) on
+\(U=X\setminus Z\). All remaining supports have size at most two. Two
+distinct pairs of \(K\) cannot compete for the same label.
+
+\subsection{5.1. Clique components and a matching
+bound}\label{clique-components-and-a-matching-bound}
+
+\textbf{Theorem 4.} Suppose the components of \(K\) are cliques. Let
+their set be \(\mathcal C\) and let \(q=|\mathcal C|\). Make a bipartite
+graph \(M\) with sides \(Z\) and \(\mathcal C\), joining \(z\) to \(C\)
+in exactly the three attachment cases of Theorem 3 (using \(z\) in place
+of \(h\)). Let \(\nu(M)\) be its maximum matching size. Then
+
+\[
+ p(H)\leq |Z|+q-\nu(M)\leq d(H).
+ \tag{6}
+\]
+
+\textbf{Proof.} Fix a maximum matching. For every matched hub-clique
+pair use the single path covering the clique and hub supplied by the
+attachment argument of Theorem 3. For an unmatched clique use its
+ordinary shadow path and lift it. For an unmatched hub use a singleton.
+These paths do not compete for labels. A label has at most one hub and
+its remaining two or fewer vertices, when present, are within a single
+clique of \(K\). The total number of paths is \(|Z|+q-\nu(M)\).
+
+By the bipartite matching and vertex-cover theorem, \(M\) has an
+independent set of size \(|Z|+q-\nu(M)\). Write it as
+\(Z'\cup\mathcal C'\) with \(Z'\subseteq Z\), \(\mathcal C'\subseteq
+\mathcal C\). Start a witness set \(S\) with \(Z'\). For each selected
+clique \(C\in\mathcal C'\) take one vertex from \(C\), except in the
+following case: \(C\) has two vertices \(v,w\), and its unique
+supporting label is \(\{z,v,w\}\) with \(z\in Z'\). In that case take
+both vertices.
+
+No pair of selected hubs belongs to an edge label. No two different
+cliques of \(K\) are joined by a pair of a label. For any selected
+clique and selected hub there is no edge of \(M\) between them. If a
+label contains that hub and a vertex of the clique, the enumeration of
+attachment cases implies that the clique must be a two-vertex clique
+whose unique supporting label is that triple. In particular each
+exceptional clique can interact in this way with only one selected hub.
+Its extra selected vertex exactly cancels one counted label. No other
+label has two or more vertices in \(S\). Hence
+
+\[
+ |S|-|\Lambda_G(S)|=|Z'|+|\mathcal C'|
+                   =|Z|+q-\nu(M).
+\]
+
+This proves the second inequality in (6). \(\square\)
+
+All vertices and labels of \(H\) are permitted to have arbitrary
+incidence repetitions consistent with rank at most three. In particular
+\(Z\) need not be of bounded size. No general equality for \(p(H)\) is
+asserted.
+
+\subsection{5.2. A different link-orientation
+criterion}\label{a-different-link-orientation-criterion}
+
+For \(z\in Z\) form its link multigraph \(L_z\). Its vertices are all
+neighbors of \(z\) in the pair shadow of \(H\) (thus in \(U\)). For
+every triple with support \(\{z,u,v\}\) put one multiedge \(uv\) in
+\(L_z\), labeled by that triple. A vertex \(u\) of \(L_z\) is marked if
+\(H\) has a two-vertex label \(\{z,u\}\). Repeated triple supports give
+distinct parallel link edges; these allow cycles of length two in the
+multigraph.
+
+\textbf{Theorem 5.} If every connected component of each \(L_z\) either
+contains a cycle or contains a marked vertex, then
+
+\[
+ p(H)\leq\alpha(H)\leq d(H).
+ \tag{7}
+\]
+
+Here the outside shadow \(K\) need not be a union of cliques.
+
+\textbf{Proof.} Orient each link multigraph so that every unmarked
+vertex has indegree at least one. For a component with a marked vertex,
+choose a spanning tree rooted at such a vertex and orient all tree edges
+away from the root. For an unmarked component, choose a cycle, orient it
+cyclically (including opposite directions on a pair of parallel edges if
+the cycle has length two), and orient a spanning forest of the remaining
+vertices away from that cycle. The remaining edges can be oriented
+arbitrarily. All unmarked vertices receive an incoming edge.
+
+Construct a digraph \(D\) on \(X\) from labels of \(H\) as follows. A
+two-vertex label wholly in \(U\) supplies the two opposite arcs between
+those vertices; a two-vertex label \(\{z,u\}\) with \(z\in Z\) supplies
+the arc \(z\longrightarrow u\); and a triple \(\{z,u,v\}\) whose link
+edge is oriented \(u\longrightarrow v\) supplies the two arcs
+
+\[
+ u\longrightarrow v,\qquad z\longrightarrow v.
+\]
+
+The underlying simple graph of \(D\) is exactly \(K(H)\). Indeed, every
+pair wholly in \(U\) has an arc in at least one direction from any label
+containing the pair. A shadow adjacency \(zu\) with \(z\in Z\) either
+has a two-vertex label, or \(u\) is unmarked and has some incoming link
+edge. The construction then supplies an arc from \(z\) to \(u\). There
+are no shadow adjacencies within \(Z\).
+
+A partition into directed simple paths uses at most one arc supplied by
+any given label: for a triple both supplied arcs share their head, while
+for a two-vertex label using both opposite arcs would repeat vertices on
+a path. This also applies to arcs available from more than one label.
+For each used arc choose any of its supplying labels; two different used
+arcs cannot then choose the same one. Gallai--Milgram gives a path
+partition of \(D\) with at most \(\alpha(H)\) paths, and these assigned
+labels lift the entire partition to a Berge path cover. Inequality (2)
+gives the second part of (7). \(\square\)
+
+The hypothesis can be checked separately for each finite link
+multigraph. Unlike Theorem 4 it imposes no structural condition on
+\(K\). Its conclusion is stronger than (1), but its hypotheses are not
+implied by the clique-component condition.
+
+\section{6. Infinite examples and
+distinctions}\label{infinite-examples-and-distinctions}
+
+Here are explicit families illustrating the extent of the results. All
+supports in these examples are distinct. They can be treated as ordinary
+simple incidence graphs and also as labeled hypergraphs.
+
+\textbf{Rare pairs without private vertices.} Take \(q\geq2\) disjoint
+vertex blocks of the same even size \(b\geq8\). In each block fix a
+perfect matching of pairs. Include every triple in that block containing
+none of the matching pairs; for each matching pair include just one
+triple containing it, with any third vertex of the same block. Join
+successive blocks with a single two-vertex label across the blocks, with
+no additional labels.
+
+Every matching pair has exactly one label. A nonmatching pair inside a
+block has at least \(b-4\) labels from the first family (exclude the
+mates of the pair vertices as possible third vertices). Hence it has
+codegree at least four. Each connecting pair has one label. The graph of
+rare pairs of Section 2.3 consists of isolated vertices: no triple
+contains two distinct matching pairs and no connecting label can join
+two pairs. Theorem 1 and Section 2.3 apply. Each vertex lies in many
+labels, so there are no private vertices. The shadow is complete inside
+each block and connected overall, but not complete. Its independence
+number is at least \(q\): take one vertex from each block avoiding the
+endpoints of the connecting pairs. The maximum degree in \(X\) is
+unbounded as \(b\) grows. Two distinct triples sharing a nonmatching
+pair yield a four-cycle in the incidence graph.
+
+\textbf{Private vertices.} Take \(m\geq5\) core vertices and a separate
+private vertex for every pair of core vertices. Use the triple
+consisting of each core pair and its private vertex. All labels have
+rank three. This graph is connected, and the degree of a core vertex is
+\(m-1\); there is a six-cycle from the triples of a triangle of core
+vertices. The private vertices themselves form a large independent set.
+Theorem 2 applies; indeed, in (5) the maximum over \(I\) is zero since
+adding any nonempty core set meets at least as many pair labels as its
+cardinality, and \(I=\varnothing\) attains zero. For larger rank,
+alternatively take a complete ordinary graph on \(m\geq5\) core vertices
+using two-vertex labels and \(t\geq m+1\) private vertices, with one
+edge comprising all core vertices and one private vertex for each of the
+\(t\) private vertices. Formula (5) gives \(d(H)=t\) and the theorem
+applies even though the rank is \(m+1\).
+
+\textbf{One hub, no private vertices.} For odd \(m\geq9\) take \(m\)
+ordered outside vertices \(0,\ldots,m-1\) and a hub \(h\). Include the
+triples \(\{h,i,i+1\}\) for \(0\leq i<m-1\) and the two-vertex label
+\(\{0,m-1\}\). The outside shadow is a cycle, not a clique. Every
+outside vertex belongs to two labels and the hub to \(m-1\) labels; the
+incidence graph has four-cycles and no private vertices. The link of
+\(h\) is an unmarked tree, so the orientation condition for this hub
+fails. The path of shadow vertices
+
+\[
+ 0,1,h,2,3
+\]
+
+uses only three available labels for its four consecutive pairs: the
+triples indexed by \(i=0,1,2\). Thus there is no universal linear-forest
+lifting. Nevertheless Theorem 3 applies, and in this specific family
+there is even an explicit single Berge path starting with
+\(h,0,m-1,m-2,\ldots,1\). The independence number is at least
+\((m-1)/2\) by choosing alternating outside vertices not both endpoints
+of the cycle.
+
+\textbf{Several hubs with clique components.} For any \(q\geq4\), let
+\(Z\) consist of three vertices \(z_1,z_2,z_3\); let \(U\) consist of
+\(q\) disjoint triples of vertices. For each outside triple
+\(\{a,b,c\}\) include exactly the three labels \(\{z_1,a,b\}\),
+\(\{z_2,b,c\}\), and \(\{z_3,c,a\}\). The outside shadow is a union of
+\(q\) cliques of order three, and \(M\) of Theorem 4 is complete
+bipartite between the three hubs and the \(q\) cliques. Thus (6) gives a
+cover by at most \(q\) paths. There are no private vertices; each hub
+has degree \(q\) and each outside vertex has degree two. The incidence
+graph is connected and has a cycle of length six in each block. The
+shadow independence number is at least \(q\) (one outside vertex per
+clique). The links for these hubs consist of isolated unmarked edges, so
+Theorem 5's orientation criterion fails. Theorem 4 covers arbitrary
+numbers of hubs in its general statement.
+
+\textbf{Several hubs with nonclique outside shadow.} Take two
+independent vertices \(z_1,z_2\) and an outside set
+\(\mathbb Z/m\mathbb Z\) for odd \(m\geq9\). Include the triples
+
+\[
+ \{z_1,i,i+1\},\qquad
+ \{z_2,i,i+2\}\quad(i\in\mathbb Z/m\mathbb Z)
+\]
+
+with indices modulo \(m\). Both link multigraphs are cycles (the second
+is a cycle because \(m\) is odd). Therefore Theorem 5 applies. The
+outside shadow is a connected noncomplete graph with adjacency
+differences \(\pm1,\pm2\). The two hubs have degree \(m\) and each
+outside vertex has degree four. There are no private vertices, and the
+incidence graph has four-cycles. The hubs themselves give an independent
+set of size two. The forest-lifting condition fails: the path
+\(0,1,z_1,2,3\) has the same four-pair, three-label obstruction as in
+the preceding one-hub example, since the step-two triples contain no
+consecutive outside pair and no \(z_1\).
+
+These examples include connected noncomplete-shadow systems of unbounded
+order, \(\Delta_X>3\), and many labels of size three (or larger in the
+arbitrary-rank example). The bounded-order, forest,
+total-maximum-degree-three and complete-shadow results do not settle
+these regimes. Taking the parameters large also puts them outside the
+high-\(Y\)-degree conditions noted below. The results are therefore
+structural partial progress on Conjecture 1, not merely a collection of
+finite cases.
+
+\section{7. Relation to earlier
+results}\label{relation-to-earlier-results}
+
+The original article {[}1{]} already establishes (1) for forests
+(Proposition 4) and graphs of total maximum degree at most three
+(Theorem 6). Theorem 5 treats three-regular graphs with the stronger
+independence-number bound, and Theorem 7 gives that bound assuming a
+vertex-disjoint cycle cover of \(X\), maximum degree at most \(D\), and
+girth at least \(4eD^2+1\). Its Section 1.2 already deduces the case of
+maximum degree at most two in \(Y\) from Barát et al.~{[}3{]}. Its
+Section 1.3 invokes the Berge-cycle result of Lu and Wang {[}4{]} in the
+covering rank-three case, where the shadow is complete; the actual
+theorem of {[}4{]} assumes at least six vertices. We do not count any of
+these cases as new.
+
+The related super-neighborhood and double-Hall conjectures are about
+cycles, rather than merely paths. The universal augmentation in {[}1{]},
+p.~3, adds \(d(G)\) vertices to \(Y\) with neighborhood \(X\) and then
+deletes them from a cycle covering \(X\). The double-Hall cycle results
+of Chen et al.~{[}5{]}, Theorems 1.5, 1.8 and 1.9, therefore already
+give the path-cover conjecture for \(|X|\leq7\), and in the stated
+high-degree regimes (after removing \(Y\) vertices of degree at most
+one): all degrees in \(Y\) at least \(n-k\) with \(0\leq k\leq7\) and
+\(n>\max\{2k+1,k(k+1)\}\), or all these degrees in \(\{2,n-2,n-1,n\}\),
+where \(n=|X|\). The \(|X|\leq7\) result extends the previous
+\(|X|\leq6\) result of Kostochka et al.~cited in {[}1{]}. The nearby
+factor and matching results in {[}6{]} concern different conclusions.
+The discussion in {[}1{]}, Section 1.3, also credits Müller's earlier
+hypergraph path covering result with neither distinct hyperedge labels
+within a path nor edge-disjointness between paths. Those distinctions
+are essential to the present problem.
+
+A prepublication priority screen also found the public reduction
+{[}7{]}, whose pinned status header self-reports the cases
+\(|\Lambda(X)|\leq2\) and one part of size at most three (arbitrary
+other part), together with reductions of the remaining cases. These are
+not claimed here. Only the status header was inspected; its formal proof
+was not evaluated. Other search hits on the induced forest/path-cover
+problem WOW II 40 or on the distinct double-Hall cycle problem were not
+treated as results on (1). Targeted searches of academic titles and
+abstracts and the bounded code-repository search located no earlier
+statement of the structural criteria proved above. This is a limited
+search report, not a claim of absolute priority or external peer review.
+
+The unrestricted case with maximum degree three in \(Y\) and arbitrary
+degree in \(X\) remains open in this note, as does general Conjecture 1.
+The exact strip criterion is for universal lifting of linear forests,
+not a characterization of hypergraphs satisfying (1). No conclusion
+about Conjectures 2 or 3 of {[}1{]} is claimed.
+
+\section{References}\label{references}
+
+{[}1{]} M. Lavrov and J. Vandenbussche, A Hall-Type Condition for Path
+Covers in Bipartite Graphs, \emph{Electronic Journal of Combinatorics}
+31(3) (2024), \#P3.1. DOI: \url{https://doi.org/10.37236/12462}. Final
+PDF:
+\url{https://www.combinatorics.org/ojs/index.php/eljc/article/download/v31i3p1/pdf/}.
+Conjecture 1 p.~2, Section 1.2 and augmentation p.~3, Section 1.3
+pp.~3--4, Proposition 4 and Theorems 5--7 p.~5.
+
+{[}2{]} T. Gallai and A. N. Milgram, Verallgemeinerung eines
+graphentheoretischen Satzes von Rédei, \emph{Acta Scientiarum
+Mathematicarum (Szeged)} 21(3--4) (1960), 181--186. Satz 2.2 p.~182 and
+Section 3 for the disjoint form. Institutional original:
+\url{https://acta.bibl.u-szeged.hu/29471/1/math_021_fasc_003_004_181-186.pdf}.
+
+{[}3{]} J. Barát, A. Grzesik, A. Jung, Z. Lóránt Nagy, and D. Pálvölgyi,
+The double Hall property and cycle covers in bipartite graphs,
+\emph{Discrete Mathematics} 347(9) (2024), 114079. DOI:
+\url{https://doi.org/10.1016/j.disc.2024.114079}.
+
+{[}4{]} L. Lu and Z. Wang, On Hamiltonian Berge cycles in
+{[}3{]}-uniform hypergraphs, \emph{Discrete Mathematics} 344(8) (2021),
+112462. DOI: \url{https://doi.org/10.1016/j.disc.2021.112462}. Theorem
+4; covering hypergraphs on at least six vertices.
+
+{[}5{]} G. Chen, M. Lavrov, Y. Ma, Y. Su, and J. Vandenbussche,
+Bipartite graphs with the double Hall property, \emph{Frontiers in
+Combinatorics and Number Theory} 1 (2026), 38--59. DOI:
+\url{https://doi.org/10.3934/fcnt.2026005}. Author version:
+\url{https://arxiv.org/html/2502.10903v2}. Theorems 1.5, 1.8, 1.9.
+
+{[}6{]} G. Chen, M. Lavrov, Y. Ma, J. Vandenbussche, and H. van der
+Holst, Strong binding numbers and factors, \emph{Discrete Mathematics}
+349(10) (2026), 115224. DOI:
+\url{https://doi.org/10.1016/j.disc.2026.115224}. Author version:
+\url{https://arxiv.org/abs/2508.18555v1}.
+
+{[}7{]} Open Math Agents public repository, reduction arXiv
+2310.05248.R1, credited to @Corcholog in the status header, pinned
+commit 367b763d002018a784035ba748f6d1a21fffdfad, lines 3--8 only.
+\url{https://github.com/lefttosolve2/open-math-agents/blob/367b763d002018a784035ba748f6d1a21fffdfad/reductions/arxiv-2310.05248.R1.lean}.
+Prior status claim, not an independently checked proof.
+
+\section{Reproducibility appendix}\label{reproducibility-appendix}
+
+All structural results above are mathematical proofs for arbitrary
+orders in their stated classes. The following independent finite checks
+are illustrations and implementation tests, not the proof of any
+unbounded statement. In particular, the exhaustive test at four vertices
+is in a range already known for Conjecture 1. It tests the exact lifting
+characterization, the different structural predicates and the deficiency
+formula directly using all simple hypergraphs on four vertices with
+labels of size at least two. Larger illustrative examples check the
+stated conditions, including a direct path-cover certificate and failed
+label assignment where indicated. The verifier uses only the Python
+standard library.
+
+The companion files are the same code as a standalone script and its
+actual output. Run \texttt{python3\ verify.py}. The LaTeX source is
+produced from this Markdown document using
+\texttt{pandoc\ -f\ markdown+tex\_math\_dollars\ -t\ latex\ -s}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ImportTok{from}\NormalTok{ collections }\ImportTok{import}\NormalTok{ Counter}
+\ImportTok{from}\NormalTok{ functools }\ImportTok{import}\NormalTok{ lru\_cache}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations, permutations}
+
+\KeywordTok{def}\NormalTok{ bits(s):}
+    \ControlFlowTok{return} \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ s)}
+
+\KeywordTok{def}\NormalTok{ vertices(mask):}
+    \ControlFlowTok{return}\NormalTok{ [i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(mask.bit\_length()) }\ControlFlowTok{if}\NormalTok{ mask }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{]}
+
+\KeywordTok{def}\NormalTok{ pairs(n):}
+    \ControlFlowTok{return}\NormalTok{ [bits(p) }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(n), }\DecValTok{2}\NormalTok{)]}
+
+\KeywordTok{def}\NormalTok{ shadow(n, edges):}
+    \ControlFlowTok{return}\NormalTok{ \{p: }\BuiltInTok{tuple}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i,e }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(edges) }\ControlFlowTok{if}\NormalTok{ e }\OperatorTok{\&}\NormalTok{ p }\OperatorTok{==}\NormalTok{ p)}
+            \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ pairs(n) }\ControlFlowTok{if} \BuiltInTok{any}\NormalTok{(e }\OperatorTok{\&}\NormalTok{ p }\OperatorTok{==}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges)\}}
+
+\KeywordTok{def}\NormalTok{ deficiency(n, edges):}
+    \ControlFlowTok{return} \BuiltInTok{max}\NormalTok{(s.bit\_count() }\OperatorTok{{-}} \BuiltInTok{sum}\NormalTok{((s }\OperatorTok{\&}\NormalTok{ e).bit\_count() }\OperatorTok{\textgreater{}=} \DecValTok{2} \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges)}
+               \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ n))}
+
+\KeywordTok{def}\NormalTok{ matchable(P, N):}
+\NormalTok{    owner }\OperatorTok{=}\NormalTok{ \{\}}
+    \KeywordTok{def}\NormalTok{ augment(p, seen):}
+        \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ N[p]:}
+            \ControlFlowTok{if}\NormalTok{ j }\KeywordTok{in}\NormalTok{ seen:}
+                \ControlFlowTok{continue}
+\NormalTok{            seen.add(j)}
+            \ControlFlowTok{if}\NormalTok{ j }\KeywordTok{not} \KeywordTok{in}\NormalTok{ owner }\KeywordTok{or}\NormalTok{ augment(owner[j], seen):}
+\NormalTok{                owner[j] }\OperatorTok{=}\NormalTok{ p}
+                \ControlFlowTok{return} \VariableTok{True}
+        \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \BuiltInTok{all}\NormalTok{(augment(p, }\BuiltInTok{set}\NormalTok{()) }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ P)}
+
+\KeywordTok{def}\NormalTok{ linear\_forest(P):}
+\NormalTok{    adj }\OperatorTok{=}\NormalTok{ \{\}}
+    \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ P:}
+\NormalTok{        u,v }\OperatorTok{=}\NormalTok{ vertices(p)}
+\NormalTok{        adj.setdefault(u, []).append(v)}
+\NormalTok{        adj.setdefault(v, []).append(u)}
+    \ControlFlowTok{if} \BuiltInTok{any}\NormalTok{(}\BuiltInTok{len}\NormalTok{(a)}\OperatorTok{\textgreater{}}\DecValTok{2} \ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ adj.values()):}
+        \ControlFlowTok{return} \VariableTok{False}
+\NormalTok{    seen }\OperatorTok{=} \BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ adj:}
+        \ControlFlowTok{if}\NormalTok{ u }\KeywordTok{in}\NormalTok{ seen:}
+            \ControlFlowTok{continue}
+\NormalTok{        stack }\OperatorTok{=}\NormalTok{ [u]}
+\NormalTok{        comp }\OperatorTok{=}\NormalTok{ []}
+        \ControlFlowTok{while}\NormalTok{ stack:}
+\NormalTok{            v }\OperatorTok{=}\NormalTok{ stack.pop()}
+            \ControlFlowTok{if}\NormalTok{ v }\KeywordTok{in}\NormalTok{ seen:}
+                \ControlFlowTok{continue}
+\NormalTok{            seen.add(v)}
+\NormalTok{            comp.append(v)}
+\NormalTok{            stack.extend(adj[v])}
+        \ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(}\BuiltInTok{len}\NormalTok{(adj[v]) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ comp)}\OperatorTok{//}\DecValTok{2} \OperatorTok{\textgreater{}=} \BuiltInTok{len}\NormalTok{(comp):}
+            \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \VariableTok{True}
+
+\KeywordTok{def}\NormalTok{ universal\_sdr(n, edges):}
+\NormalTok{    N }\OperatorTok{=}\NormalTok{ shadow(n, edges)}
+\NormalTok{    ps }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(N)}
+    \ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\BuiltInTok{len}\NormalTok{(ps)):}
+\NormalTok{        P }\OperatorTok{=}\NormalTok{ [p }\ControlFlowTok{for}\NormalTok{ i,p }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(ps) }\ControlFlowTok{if}\NormalTok{ z}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{i}\OperatorTok{\&}\DecValTok{1}\NormalTok{]}
+        \ControlFlowTok{if}\NormalTok{ linear\_forest(P) }\KeywordTok{and} \KeywordTok{not}\NormalTok{ matchable(P, N):}
+            \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \VariableTok{True}
+
+\KeywordTok{def}\NormalTok{ tight\_strip(n, edges):}
+\NormalTok{    N }\OperatorTok{=}\NormalTok{ shadow(n, edges)}
+    \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{,n}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ seq }\KeywordTok{in}\NormalTok{ permutations(}\BuiltInTok{range}\NormalTok{(n),s):}
+\NormalTok{            pp }\OperatorTok{=}\NormalTok{ [bits((a,b)) }\ControlFlowTok{for}\NormalTok{ a,b }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(seq,seq[}\DecValTok{1}\NormalTok{:])]}
+            \ControlFlowTok{if} \BuiltInTok{any}\NormalTok{(p }\KeywordTok{not} \KeywordTok{in}\NormalTok{ N }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ pp):}
+                \ControlFlowTok{continue}
+\NormalTok{            shared }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{set}\NormalTok{(N[a]) }\OperatorTok{\&} \BuiltInTok{set}\NormalTok{(N[b]) }\ControlFlowTok{for}\NormalTok{ a,b }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(pp,pp[}\DecValTok{1}\NormalTok{:])]}
+            \ControlFlowTok{if} \BuiltInTok{any}\NormalTok{(}\BuiltInTok{len}\NormalTok{(t)}\OperatorTok{!=}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ shared):}
+                \ControlFlowTok{continue}
+\NormalTok{            labels }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{next}\NormalTok{(}\BuiltInTok{iter}\NormalTok{(t)) }\ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ shared]}
+            \ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(labels))}\OperatorTok{!=}\BuiltInTok{len}\NormalTok{(labels):}
+                \ControlFlowTok{continue}
+            \ControlFlowTok{if} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{set}\NormalTok{(N[p]) }\OperatorTok{==} \BuiltInTok{set}\NormalTok{(labels[}\BuiltInTok{max}\NormalTok{(}\DecValTok{0}\NormalTok{,i}\OperatorTok{{-}}\DecValTok{1}\NormalTok{):i}\OperatorTok{+}\DecValTok{1}\NormalTok{])}
+                   \ControlFlowTok{for}\NormalTok{ i,p }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(pp)):}
+                \ControlFlowTok{return} \VariableTok{True}
+    \ControlFlowTok{return} \VariableTok{False}
+
+\KeywordTok{def}\NormalTok{ rare\_condition(n, edges):}
+\NormalTok{    N }\OperatorTok{=}\NormalTok{ shadow(n, edges)}
+\NormalTok{    low }\OperatorTok{=}\NormalTok{ \{p }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ N }\ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(N[p])}\OperatorTok{\textless{}=}\DecValTok{2}\NormalTok{\}}
+    \ControlFlowTok{while}\NormalTok{ low:}
+\NormalTok{        comp }\OperatorTok{=}\NormalTok{ \{low.pop()\}}
+        \ControlFlowTok{while} \VariableTok{True}\NormalTok{:}
+\NormalTok{            labels }\OperatorTok{=}\NormalTok{ \{j }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ comp }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ N[p]\}}
+\NormalTok{            more }\OperatorTok{=}\NormalTok{ \{p }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ low }\ControlFlowTok{if}\NormalTok{ labels.intersection(N[p])\}}
+            \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ more:}
+                \ControlFlowTok{break}
+\NormalTok{            comp }\OperatorTok{|=}\NormalTok{ more}
+\NormalTok{            low }\OperatorTok{{-}=}\NormalTok{ more}
+        \ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(}\BuiltInTok{len}\NormalTok{(N[p])}\OperatorTok{==}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ comp)}\OperatorTok{\textgreater{}}\DecValTok{1}\NormalTok{:}
+            \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{return} \VariableTok{True}
+
+\KeywordTok{def}\NormalTok{ min\_cover(n, edges):}
+\NormalTok{    N }\OperatorTok{=}\NormalTok{ shadow(n, edges)}
+\NormalTok{    options }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{set}\NormalTok{() }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+    \KeywordTok{def}\NormalTok{ extend(last, P, L):}
+        \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ vertices(P):}
+\NormalTok{            options[v].add((P,L))}
+        \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+            \ControlFlowTok{if}\NormalTok{ P}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{v}\OperatorTok{\&}\DecValTok{1}\NormalTok{:}
+                \ControlFlowTok{continue}
+            \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ N.get(bits((last,v)),()):}
+                \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ L}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{j}\OperatorTok{\&}\DecValTok{1}\NormalTok{:}
+\NormalTok{                    extend(v,P }\OperatorTok{|} \DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{v,L }\OperatorTok{|} \DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{j)}
+    \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{        extend(v,}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{v,}\DecValTok{0}\NormalTok{)}
+    \AttributeTok{@lru\_cache}\NormalTok{(}\VariableTok{None}\NormalTok{)}
+    \KeywordTok{def}\NormalTok{ dp(V,L):}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ V:}
+            \ControlFlowTok{return} \DecValTok{0}
+\NormalTok{        v }\OperatorTok{=}\NormalTok{ (V }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{V).bit\_length()}\OperatorTok{{-}}\DecValTok{1}
+        \ControlFlowTok{return} \BuiltInTok{min}\NormalTok{(}\DecValTok{1}\OperatorTok{+}\NormalTok{dp(V}\OperatorTok{\^{}}\NormalTok{p,L}\OperatorTok{|}\NormalTok{l) }\ControlFlowTok{for}\NormalTok{ p,l }\KeywordTok{in}\NormalTok{ options[v]}
+                   \ControlFlowTok{if}\NormalTok{ p}\OperatorTok{\&}\NormalTok{V}\OperatorTok{==}\NormalTok{p }\KeywordTok{and} \KeywordTok{not}\NormalTok{ l}\OperatorTok{\&}\NormalTok{L)}
+    \ControlFlowTok{return}\NormalTok{ dp((}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{,}\DecValTok{0}\NormalTok{)}
+
+\KeywordTok{def}\NormalTok{ private\_bound(n, edges):}
+\NormalTok{    deg }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{(e}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{v}\OperatorTok{\&}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{    L }\OperatorTok{=}\NormalTok{ bits(v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ deg[v]}\OperatorTok{==}\DecValTok{1}\NormalTok{)}
+\NormalTok{    U }\OperatorTok{=}\NormalTok{ ((}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{\^{}}\NormalTok{L}
+\NormalTok{    E0 }\OperatorTok{=}\NormalTok{ [e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges }\ControlFlowTok{if} \KeywordTok{not}\NormalTok{(e}\OperatorTok{\&}\NormalTok{L)]}
+\NormalTok{    E1 }\OperatorTok{=}\NormalTok{ [e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges }\ControlFlowTok{if}\NormalTok{ (e}\OperatorTok{\&}\NormalTok{L).bit\_count()}\OperatorTok{==}\DecValTok{1}\NormalTok{]}
+\NormalTok{    E2 }\OperatorTok{=}\NormalTok{ [e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges }\ControlFlowTok{if}\NormalTok{ (e}\OperatorTok{\&}\NormalTok{L).bit\_count()}\OperatorTok{\textgreater{}=}\DecValTok{2}\NormalTok{]}
+\NormalTok{    q }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(I.bit\_count()}\OperatorTok{{-}}\BuiltInTok{sum}\NormalTok{(}\BuiltInTok{bool}\NormalTok{(I}\OperatorTok{\&}\NormalTok{e) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E1)}
+            \ControlFlowTok{for}\NormalTok{ I }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n) }\ControlFlowTok{if}\NormalTok{ I}\OperatorTok{\&}\NormalTok{U}\OperatorTok{==}\NormalTok{I}
+            \KeywordTok{and} \BuiltInTok{all}\NormalTok{((I}\OperatorTok{\&}\NormalTok{e).bit\_count()}\OperatorTok{\textless{}=}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E0))}
+    \ControlFlowTok{return}\NormalTok{ L.bit\_count()}\OperatorTok{{-}}\BuiltInTok{len}\NormalTok{(E2)}\OperatorTok{+}\NormalTok{q,E0}
+
+\KeywordTok{def}\NormalTok{ comps(V,N):}
+\NormalTok{    V}\OperatorTok{=}\BuiltInTok{set}\NormalTok{(V)}
+    \ControlFlowTok{while}\NormalTok{ V:}
+\NormalTok{        comp}\OperatorTok{=}\NormalTok{\{V.pop()\}}
+        \ControlFlowTok{while} \VariableTok{True}\NormalTok{:}
+\NormalTok{            add}\OperatorTok{=}\NormalTok{\{v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ V }\ControlFlowTok{if} \BuiltInTok{any}\NormalTok{(bits((v,u)) }\KeywordTok{in}\NormalTok{ N }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ comp)\}}
+            \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ add:}
+                \ControlFlowTok{break}
+\NormalTok{            comp}\OperatorTok{|=}\NormalTok{add}
+\NormalTok{            V}\OperatorTok{{-}=}\NormalTok{add}
+        \ControlFlowTok{yield}\NormalTok{ comp}
+
+\KeywordTok{def}\NormalTok{ hub\_conditions(n, edges, T):}
+    \ControlFlowTok{if} \BuiltInTok{any}\NormalTok{((e}\OperatorTok{\&}\NormalTok{T).bit\_count()}\OperatorTok{\textgreater{}}\DecValTok{1} \KeywordTok{or}\NormalTok{ (e.bit\_count()}\OperatorTok{==}\DecValTok{3} \KeywordTok{and} \KeywordTok{not}\NormalTok{ e}\OperatorTok{\&}\NormalTok{T)}
+           \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges):}
+        \ControlFlowTok{return} \VariableTok{None}
+\NormalTok{    U }\OperatorTok{=}\NormalTok{ ((}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{\^{}}\NormalTok{T}
+\NormalTok{    N }\OperatorTok{=}\NormalTok{ shadow(n, [e}\OperatorTok{\&}\NormalTok{U }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges])}
+\NormalTok{    C }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(comps(vertices(U),N))}
+\NormalTok{    cluster }\OperatorTok{=} \BuiltInTok{all}\NormalTok{(bits(ab) }\KeywordTok{in}\NormalTok{ N }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ C }\ControlFlowTok{for}\NormalTok{ ab }\KeywordTok{in}\NormalTok{ combinations(c,}\DecValTok{2}\NormalTok{))}
+\NormalTok{    orient }\OperatorTok{=} \VariableTok{True}
+    \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ vertices(T):}
+\NormalTok{        mark }\OperatorTok{=}\NormalTok{ \{v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ vertices(U) }\ControlFlowTok{if}\NormalTok{ bits((t,v)) }\KeywordTok{in}\NormalTok{ edges\}}
+\NormalTok{        links }\OperatorTok{=}\NormalTok{ [e}\OperatorTok{\^{}}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{t }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges }\ControlFlowTok{if}\NormalTok{ e.bit\_count()}\OperatorTok{==}\DecValTok{3} \KeywordTok{and}\NormalTok{ e}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{t}\OperatorTok{\&}\DecValTok{1}\NormalTok{]}
+\NormalTok{        linkN }\OperatorTok{=}\NormalTok{ shadow(n,links)}
+\NormalTok{        V }\OperatorTok{=}\NormalTok{ mark }\OperatorTok{|}\NormalTok{ \{v }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ links }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ vertices(e)\}}
+        \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ comps(V,linkN):}
+\NormalTok{            b }\OperatorTok{=}\NormalTok{ bits(c)}
+            \ControlFlowTok{if} \KeywordTok{not}\NormalTok{(c}\OperatorTok{\&}\NormalTok{mark) }\KeywordTok{and} \BuiltInTok{sum}\NormalTok{(e}\OperatorTok{\&}\NormalTok{b}\OperatorTok{==}\NormalTok{e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ links)}\OperatorTok{\textless{}}\BuiltInTok{len}\NormalTok{(c):}
+\NormalTok{                orient}\OperatorTok{=}\VariableTok{False}
+    \ControlFlowTok{return}\NormalTok{ cluster, orient}
+
+\KeywordTok{def}\NormalTok{ verify\_cover(n, edges, paths):}
+\NormalTok{    used }\OperatorTok{=} \BuiltInTok{set}\NormalTok{()}
+\NormalTok{    seen }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ seq,lab }\KeywordTok{in}\NormalTok{ paths:}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(seq)}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(lab)}\OperatorTok{+}\DecValTok{1}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(seq))}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(seq)}
+\NormalTok{        b}\OperatorTok{=}\NormalTok{bits(seq)}
+        \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ b}\OperatorTok{\&}\NormalTok{seen}
+\NormalTok{        seen}\OperatorTok{|=}\NormalTok{b}
+        \ControlFlowTok{for}\NormalTok{ u,v,j }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(seq,seq[}\DecValTok{1}\NormalTok{:],lab):}
+            \ControlFlowTok{assert}\NormalTok{ j }\KeywordTok{not} \KeywordTok{in}\NormalTok{ used }\KeywordTok{and}\NormalTok{ edges[j]}\OperatorTok{\&}\NormalTok{bits((u,v))}\OperatorTok{==}\NormalTok{bits((u,v))}
+\NormalTok{            used.add(j)}
+    \ControlFlowTok{assert}\NormalTok{ seen}\OperatorTok{==}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n)}\OperatorTok{{-}}\DecValTok{1}
+    \ControlFlowTok{return} \BuiltInTok{len}\NormalTok{(paths)}
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{4}
+\NormalTok{    possible}\OperatorTok{=}\NormalTok{[s }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n) }\ControlFlowTok{if}\NormalTok{ s.bit\_count()}\OperatorTok{\textgreater{}=}\DecValTok{2}\NormalTok{]}
+\NormalTok{    counts}\OperatorTok{=}\NormalTok{Counter()}
+    \ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\BuiltInTok{len}\NormalTok{(possible)):}
+\NormalTok{        edges}\OperatorTok{=}\NormalTok{[e }\ControlFlowTok{for}\NormalTok{ i,e }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(possible) }\ControlFlowTok{if}\NormalTok{ z}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{i}\OperatorTok{\&}\DecValTok{1}\NormalTok{]}
+\NormalTok{        d}\OperatorTok{=}\NormalTok{deficiency(n,edges)}
+\NormalTok{        p}\OperatorTok{=}\NormalTok{min\_cover(n,edges)}
+\NormalTok{        b,E0}\OperatorTok{=}\NormalTok{private\_bound(n,edges)}
+        \ControlFlowTok{if} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{int}\NormalTok{.bit\_count,E0),default}\OperatorTok{=}\DecValTok{0}\NormalTok{)}\OperatorTok{\textless{}=}\DecValTok{2}\NormalTok{:}
+            \ControlFlowTok{assert}\NormalTok{ b}\OperatorTok{==}\NormalTok{d }\KeywordTok{and}\NormalTok{ p}\OperatorTok{\textless{}=}\NormalTok{b}
+\NormalTok{            counts[}\StringTok{"private rank2 core"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+        \ControlFlowTok{if}\NormalTok{ universal\_sdr(n,E0):}
+            \ControlFlowTok{assert}\NormalTok{ p}\OperatorTok{\textless{}=}\NormalTok{b}\OperatorTok{\textless{}=}\NormalTok{d}
+\NormalTok{            counts[}\StringTok{"private SDR core"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+        \ControlFlowTok{if} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{int}\NormalTok{.bit\_count,edges),default}\OperatorTok{=}\DecValTok{0}\NormalTok{)}\OperatorTok{\textless{}=}\DecValTok{3}\NormalTok{:}
+\NormalTok{            lift}\OperatorTok{=}\NormalTok{universal\_sdr(n,edges)}
+            \ControlFlowTok{assert}\NormalTok{ lift }\OperatorTok{==}\NormalTok{ (}\KeywordTok{not}\NormalTok{ tight\_strip(n,edges))}
+            \ControlFlowTok{if}\NormalTok{ rare\_condition(n,edges):}
+                \ControlFlowTok{assert}\NormalTok{ lift}
+\NormalTok{                counts[}\StringTok{"rare pair"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+\NormalTok{            counts[}\StringTok{"rank3 strip"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+            \ControlFlowTok{for}\NormalTok{ T }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n):}
+\NormalTok{                h}\OperatorTok{=}\NormalTok{hub\_conditions(n,edges,T)}
+                \ControlFlowTok{if}\NormalTok{ h }\KeywordTok{is} \VariableTok{None}\NormalTok{:}
+                    \ControlFlowTok{continue}
+                \ControlFlowTok{if}\NormalTok{ T.bit\_count()}\OperatorTok{==}\DecValTok{1}\NormalTok{:}
+                    \ControlFlowTok{assert}\NormalTok{ p}\OperatorTok{\textless{}=}\NormalTok{d}
+\NormalTok{                    counts[}\StringTok{"one hub"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+                \ControlFlowTok{if}\NormalTok{ h[}\DecValTok{0}\NormalTok{]:}
+                    \ControlFlowTok{assert}\NormalTok{ p}\OperatorTok{\textless{}=}\NormalTok{d}
+\NormalTok{                    counts[}\StringTok{"cluster hubs"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+                \ControlFlowTok{if}\NormalTok{ h[}\DecValTok{1}\NormalTok{]:}
+\NormalTok{                    N}\OperatorTok{=}\NormalTok{shadow(n,edges)}
+\NormalTok{                    a}\OperatorTok{=}\BuiltInTok{max}\NormalTok{(s.bit\_count() }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{n)}
+                          \ControlFlowTok{if} \BuiltInTok{all}\NormalTok{(p}\OperatorTok{\&}\NormalTok{s}\OperatorTok{!=}\NormalTok{p }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ N))}
+                    \ControlFlowTok{assert}\NormalTok{ p}\OperatorTok{\textless{}=}\NormalTok{a}\OperatorTok{\textless{}=}\NormalTok{d}
+\NormalTok{                    counts[}\StringTok{"oriented links"}\NormalTok{]}\OperatorTok{+=}\DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"n=4 simple hypergraphs:"}\NormalTok{,}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\BuiltInTok{len}\NormalTok{(possible))}
+    \ControlFlowTok{for}\NormalTok{ name }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(counts):}
+        \BuiltInTok{print}\NormalTok{(name,counts[name])}
+    \CommentTok{\# Low{-}pair blocks and one bridge; explicit one path per block.}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{16}
+\NormalTok{    edges}\OperatorTok{=}\NormalTok{[]}
+    \ControlFlowTok{for}\NormalTok{ start }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{,}\DecValTok{8}\NormalTok{):}
+\NormalTok{        M}\OperatorTok{=}\NormalTok{\{bits((i,i}\OperatorTok{+}\DecValTok{1}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(start,start}\OperatorTok{+}\DecValTok{8}\NormalTok{,}\DecValTok{2}\NormalTok{)\}}
+\NormalTok{        E}\OperatorTok{=}\NormalTok{[bits(c) }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(start,start}\OperatorTok{+}\DecValTok{8}\NormalTok{),}\DecValTok{3}\NormalTok{)}
+           \ControlFlowTok{if} \KeywordTok{not} \BuiltInTok{any}\NormalTok{(bits(c)}\OperatorTok{\&}\NormalTok{p}\OperatorTok{==}\NormalTok{p }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ M)]}
+\NormalTok{        E }\OperatorTok{+=}\NormalTok{ [p }\OperatorTok{|} \DecValTok{1}\OperatorTok{\textless{}\textless{}}\BuiltInTok{next}\NormalTok{(v }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(start,start}\OperatorTok{+}\DecValTok{8}\NormalTok{) }\ControlFlowTok{if} \KeywordTok{not}\NormalTok{(p}\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{v}\OperatorTok{\&}\DecValTok{1}\NormalTok{))}
+              \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(M)]}
+\NormalTok{        edges}\OperatorTok{+=}\NormalTok{E}
+\NormalTok{    edges}\OperatorTok{+=}\NormalTok{[bits((}\DecValTok{7}\NormalTok{,}\DecValTok{8}\NormalTok{))]}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(edges)}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(edges))}
+    \ControlFlowTok{assert}\NormalTok{ rare\_condition(n,edges)}
+\NormalTok{    N}\OperatorTok{=}\NormalTok{shadow(n,edges)}
+    \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(}\BuiltInTok{len}\NormalTok{(N[p])}\OperatorTok{==}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ N)}\OperatorTok{==}\DecValTok{9}
+\NormalTok{    seqs}\OperatorTok{=}\NormalTok{[}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{8}\NormalTok{)),}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{8}\NormalTok{,}\DecValTok{16}\NormalTok{))]}
+\NormalTok{    P}\OperatorTok{=}\NormalTok{[bits((u,v)) }\ControlFlowTok{for}\NormalTok{ seq }\KeywordTok{in}\NormalTok{ seqs }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(seq,seq[}\DecValTok{1}\NormalTok{:])]}
+    \ControlFlowTok{assert}\NormalTok{ matchable(P,N)}
+    \ControlFlowTok{assert}\NormalTok{ deficiency(n,edges)}\OperatorTok{\textgreater{}=}\DecValTok{2}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"16{-}vertex sparse{-}codegree example:"}\NormalTok{,}\BuiltInTok{len}\NormalTok{(edges),}\StringTok{"labels, 9 pairs of codegree one"}\NormalTok{)}
+    \CommentTok{\# Two independent hubs, odd cyclic links; no private vertices.}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{11}
+\NormalTok{    U}\OperatorTok{=}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{))}
+\NormalTok{    edges}\OperatorTok{=}\NormalTok{[bits((}\DecValTok{9}\OperatorTok{+}\NormalTok{i,u,(u}\OperatorTok{+}\NormalTok{step)}\OperatorTok{\%}\DecValTok{9}\NormalTok{))}
+           \ControlFlowTok{for}\NormalTok{ i,step }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{((}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ U]}
+    \ControlFlowTok{assert}\NormalTok{ hub\_conditions(n,edges,bits((}\DecValTok{9}\NormalTok{,}\DecValTok{10}\NormalTok{)))}\OperatorTok{==}\NormalTok{(}\VariableTok{False}\NormalTok{,}\VariableTok{True}\NormalTok{)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(edges))}\OperatorTok{==}\BuiltInTok{len}\NormalTok{(edges)}\OperatorTok{==}\DecValTok{18}
+\NormalTok{    N}\OperatorTok{=}\NormalTok{shadow(n,edges)}
+\NormalTok{    bad}\OperatorTok{=}\NormalTok{[bits((u,v)) }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{((}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{2}\NormalTok{),(}\DecValTok{1}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{))]}
+    \ControlFlowTok{assert}\NormalTok{ linear\_forest(bad) }\KeywordTok{and} \KeywordTok{not}\NormalTok{ matchable(bad,N)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"11{-}vertex oriented{-}link example: 18 labels, noncluster shadow, no universal SDR"}\NormalTok{)}
+    \CommentTok{\# One hub with path links closed into a shadow cycle by a pair label.}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{10}
+\NormalTok{    edges}\OperatorTok{=}\NormalTok{[bits((}\DecValTok{9}\NormalTok{,u,u}\OperatorTok{+}\DecValTok{1}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{8}\NormalTok{)]}\OperatorTok{+}\NormalTok{[bits((}\DecValTok{0}\NormalTok{,}\DecValTok{8}\NormalTok{))]}
+    \ControlFlowTok{assert}\NormalTok{ hub\_conditions(n,edges,}\DecValTok{1}\OperatorTok{\textless{}\textless{}}\DecValTok{9}\NormalTok{)}\OperatorTok{==}\NormalTok{(}\VariableTok{False}\NormalTok{,}\VariableTok{False}\NormalTok{)}
+\NormalTok{    N}\OperatorTok{=}\NormalTok{shadow(n,edges)}
+\NormalTok{    bad}\OperatorTok{=}\NormalTok{[bits((u,v)) }\ControlFlowTok{for}\NormalTok{ u,v }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{((}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{2}\NormalTok{),(}\DecValTok{1}\NormalTok{,}\DecValTok{9}\NormalTok{,}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{))]}
+    \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ matchable(bad,N)}
+    \ControlFlowTok{assert}\NormalTok{ verify\_cover(n,edges,[([}\DecValTok{9}\NormalTok{,}\DecValTok{0}\NormalTok{]}\OperatorTok{+}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{8}\NormalTok{,}\DecValTok{0}\NormalTok{,}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)),[}\DecValTok{0}\NormalTok{,}\DecValTok{8}\NormalTok{]}\OperatorTok{+}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{7}\NormalTok{,}\DecValTok{0}\NormalTok{,}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)))])}\OperatorTok{==}\DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"10{-}vertex single hub: noncluster and unmarked tree link, explicit 1{-}cover"}\NormalTok{)}
+    \CommentTok{\# Three independent hubs with four triangle cliques.}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{15}
+\NormalTok{    edges}\OperatorTok{=}\NormalTok{[bits((}\DecValTok{12}\OperatorTok{+}\NormalTok{i,}\DecValTok{3}\OperatorTok{*}\NormalTok{c}\OperatorTok{+}\NormalTok{j,}\DecValTok{3}\OperatorTok{*}\NormalTok{c}\OperatorTok{+}\NormalTok{(j}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{\%}\DecValTok{3}\NormalTok{))}
+           \ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{4}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ i,j }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{((}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{))]}
+    \ControlFlowTok{assert}\NormalTok{ hub\_conditions(n,edges,bits((}\DecValTok{12}\NormalTok{,}\DecValTok{13}\NormalTok{,}\DecValTok{14}\NormalTok{)))}\OperatorTok{==}\NormalTok{(}\VariableTok{True}\NormalTok{,}\VariableTok{False}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"15{-}vertex clique{-}hub example: 12 labels, link orientation condition fails"}\NormalTok{)}
+    \CommentTok{\# Arbitrary{-}rank private{-}leaf sector, five core and six leaves.}
+\NormalTok{    n}\OperatorTok{=}\DecValTok{11}
+\NormalTok{    edges}\OperatorTok{=}\NormalTok{[bits(c) }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{),}\DecValTok{2}\NormalTok{)]}
+\NormalTok{    edges }\OperatorTok{+=}\NormalTok{ [bits(}\BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{)) }\OperatorTok{|} \DecValTok{1}\OperatorTok{\textless{}\textless{}}\NormalTok{i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{,}\DecValTok{11}\NormalTok{)]}
+\NormalTok{    b,E0}\OperatorTok{=}\NormalTok{private\_bound(n,edges)}
+    \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{int}\NormalTok{.bit\_count,E0))}\OperatorTok{==}\DecValTok{2} \KeywordTok{and}\NormalTok{ b}\OperatorTok{==}\NormalTok{deficiency(n,edges)}\OperatorTok{==}\DecValTok{6}
+\NormalTok{    paths}\OperatorTok{=}\NormalTok{[([v,}\DecValTok{5}\OperatorTok{+}\NormalTok{v],[}\DecValTok{10}\OperatorTok{+}\NormalTok{v]) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{)]}\OperatorTok{+}\NormalTok{[([}\DecValTok{10}\NormalTok{],[])]}
+    \ControlFlowTok{assert}\NormalTok{ verify\_cover(n,edges,paths)}\OperatorTok{==}\DecValTok{6}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"11{-}vertex private source example: rank 6, d=6, explicit 6{-}cover"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All finite checks passed."}\NormalTok{)}
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_}\OperatorTok{==}\StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

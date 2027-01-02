@@ -1,0 +1,14 @@
+n=4 simple hypergraphs: 2048
+cluster hubs 2000
+one hub 2048
+oriented links 2445
+private SDR core 1682
+private rank2 core 175
+rank3 strip 1024
+rare pair 592
+16-vertex sparse-codegree example: 73 labels, 9 pairs of codegree one
+11-vertex oriented-link example: 18 labels, noncluster shadow, no universal SDR
+10-vertex single hub: noncluster and unmarked tree link, explicit 1-cover
+15-vertex clique-hub example: 12 labels, link orientation condition fails
+11-vertex private source example: rank 6, d=6, explicit 6-cover
+All finite checks passed.
