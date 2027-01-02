@@ -1,0 +1,14 @@
+local Laurent cancellation: all four endpoint increments
+signed n=4 interior=1: 1 6 14 16 9 2
+signed n=5 interior=2: 1 10 40 85 105 76 30 5
+signed n=6 interior=1: 1 15 90 295 594 771 650 345 105 14
+signed n=7 interior=2: 1 21 175 805 2331 4529 6083 5685 3640 1526 378 42
+signed n=7 interior=4: 1 21 175 805 2331 4529 6083 5685 3640 1526 378 42
+two-interior n=8 (8, 7) (34, 37) : T,Np,Nq,Npq = 82 186 186 422 ; promoted T = 104 104
+two-interior n=8 (15, 17) (21, 23) : T,Np,Nq,Npq = 115 233 236 486 ; promoted T = 118 121
+two-interior n=8 (2, 10) (7, 13) : T,Np,Nq,Npq = 109 236 213 472 ; promoted T = 127 104
+two-interior n=8 (20, 22) (31, 18) : T,Np,Nq,Npq = 122 240 246 496 ; promoted T = 118 124
+two-interior n=8 (10, 29) (20, 24) : T,Np,Nq,Npq = 120 241 241 494 ; promoted T = 121 121
+two-interior n=8 (14, 12) (18, 31) : T,Np,Nq,Npq = 110 228 228 478 ; promoted T = 118 118
+two-interior n=8 (10, 16) (10, 27) : T,Np,Nq,Npq = 115 233 236 486 ; promoted T = 118 121
+All exact illustrative checks passed.
