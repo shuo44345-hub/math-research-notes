@@ -1,0 +1,11 @@
+q=2: initial states=14, closed states=31, labelled transitions=124, distinct transitions=109
+q=2: n=5..37, outputs=33, zero period-2 differences=31, residues_sha256=bfcb4103e13c15fe543c6ac926dc0a46df2c83fb474f3e8d8473f7819448f578
+q=2: first residues=[4, 0, 4, 0, 4, 0]
+q=3: initial states=109, closed states=1745, labelled transitions=15705, distinct transitions=14977
+q=3: n=5..1752, outputs=1748, zero period-3 differences=1745, residues_sha256=98b21962b8dacbca4caf419b96af0789cf296d29c64d373cce97a3ec82273c44
+q=3: first residues=[0, 0, 9, 0, 0, 9]
+q=2 direct Gram n=5: nonzeros=156, zeros=868
+q=2 direct Gram n=6: nonzeros=512, zeros=3584
+q=2 direct Gram n=7: nonzeros=1772, zeros=14612
+q=2 direct Gram assignments=21504; closed-count checks=96
+PASS: exact arithmetic and recurrence certificates for q=2,3.
