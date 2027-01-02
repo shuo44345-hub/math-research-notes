@@ -1,0 +1,8 @@
+n=3,k=1: inv coefficients [(2, 3), (3, 2), (4, 1)]
+n=3,k=1: maj coefficients [(1, 1), (2, 2), (3, 2), (4, 1)]
+Complete colored enumerations for n=0..7, k=0..4: 40
+Fixed-point-number strata checked for both statistics: 180
+Colored arrangements enumerated: 184454
+Conditional (derangement,color word) pairs checked: 648
+Conditional terminal shuffles enumerated: 2372
+All polynomial, coefficient and cardinality checks passed.
