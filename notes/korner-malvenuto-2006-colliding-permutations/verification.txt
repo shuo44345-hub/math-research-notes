@@ -1,0 +1,30 @@
+Local costs: [(4, 5), (5, 5)]
+Local witnesses row 1 [7, 6, 3, 7, 7, 3, 3, 5, 5]
+Local witnesses row 2 [7, 5, 5, 4, 4, 5, 7, 4]
+Local witnesses row 3 [3, 7, 7, 3, 3, 6, 6]
+Local witnesses row 4 [3, 4, 4, 4, 5, 5]
+Local witnesses row 5 [4, 4, 3, 7, 4]
+Local witnesses row 6 [3, 6, 6, 6]
+Local witnesses row 7 [6, 6, 6]
+Local witnesses row 8 [5, 5]
+Local witnesses row 9 [7]
+Local witnesses row 10 []
+Cross rotation 1 [[2, 2, 2], [2, 2, 2], [2, 2, 2]]
+Cross rotation 2 [[4, 2, 2], [5, 2, 2], [5, 2, 2]]
+Cross rotation 3 [[2, 3, 3], [2, 5, 5], [2, 5, 5]]
+Cross rotation 4 [[1, 1, 1], [1, 1, 1], [1, 1, 1]]
+Global costs: [(4, 5), (5, 5), (8, 25), (9, 25)]
+Global first witnesses: [(1, 436), (2, 436), (3, 304), (4, 172), (5, 172), (6, 25), (7, 45), (8, 45), (9, 45), (10, 45), (11, 45)]
+All 1770 distinct pairs collide on revealed entries.
+x = 18289/10000
+old polynomial = 707478989035441/10000000000000000
+new polynomial = -40202323563650924479456695725086991/1000000000000000000000000000000000000
+new weighted sum minus one = 40202323563650924479456695725086991/228933653542685249097970543304274913009
+new root in (1.8289574, 1.8289575), exact rational signs
+n = 11 complete code size = 60
+n = 12 complete code size = 60
+n = 13 complete code size = 60
+n = 14 complete code size = 60
+n = 15 complete code size = 355
+n = 16 complete code size = 650
+PASS
