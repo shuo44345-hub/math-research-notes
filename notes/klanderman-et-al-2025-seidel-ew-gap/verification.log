@@ -1,0 +1,9 @@
+n=14: old EW witness Pf=6655, excluded odd=6653
+n=26: old EW witness Pf=1036251223, excluded odd=1036251221
+n=42: old EW witness Pf=73263654766724409, excluded odd=73263654766724407
+n=62: old EW witness Pf=4019507652166786888463331889, excluded odd=4019507652166786888463331887
+single-edge modifications checked: 12
+additional deterministic sampled Seidel matrices: 30
+exact finite block/deficit checks: 968
+rational separation constants: 247 orders, n=14..998
+All exact checks passed.
