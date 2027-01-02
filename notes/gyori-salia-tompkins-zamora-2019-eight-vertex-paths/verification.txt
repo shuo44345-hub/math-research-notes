@@ -1,0 +1,8 @@
+Complete candidate examples: 28
+Discrete optimizer checks, n=8..1000: 993
+Forbidden attachment examples: 5
+Sharp coefficient: 81/128
+Strict-gap coefficient: 15833/27648
+Coefficient gap: 1663/27648
+Pair-mass merge examples: 495
+All exact illustrative checks passed.
