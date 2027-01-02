@@ -1,0 +1,750 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={New exact parameter intervals with interior for fat Sierpiński gaskets},
+  pdfauthor={AI-assisted mathematical research note (internal independent checks)},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{New exact parameter intervals with interior for fat Sierpiński
+gaskets}
+\author{AI-assisted mathematical research note (internal independent
+checks)}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\subsection{Abstract}\label{abstract}
+
+Broomhead, Montaldi and Sidorov (Nonlinearity 17, 2004, 1455--1480)
+conjectured that the common-ratio triangular iterated-function-system
+attractor has nonempty planar interior for every contraction ratio
+between \((\sqrt5-1)/2\) and \(2/3\). We prove this on the closed
+interval \([0.64214,0.64302]\) and on eight additional rational
+intervals given below, all outside the previously proved interior
+intervals of Hasselblatt and Plante. The first interval lies entirely
+below \(0.6439\), their smallest proved endpoint. In fact, throughout
+our first interval, all three pairwise first-level triangle
+intersections belong to the attractor. The proof uses the earlier
+return-cover method, with new uniform integer bounds on inner triangles
+and an exact finite certificate of their union coverage. The main
+interval is covered by 175 adjoining certified parameter subintervals;
+return words of length at most 23 suffice. The arithmetic checks use no
+numerical tolerance, plotting, or finite sampling of points. The whole
+conjectured range remains unresolved here.
+
+\subsection{1. Statement and earlier
+results}\label{statement-and-earlier-results}
+
+Let \[
+\Delta=\{(x_0,x_1,x_2)\in\mathbb R_{\ge0}^3:
+x_0+x_1+x_2=1\},
+\] with its two-dimensional affine-plane topology. For \(0<\lambda<1\)
+and \(i\in\{0,1,2\}\) define \[
+f_i(x)=\lambda x+(1-\lambda)e_i,
+\] where \(e_i\) is the \(i\)th coordinate vector. These are the three
+similitudes with fixed points at the triangle vertices, expressed in
+barycentric coordinates. Any three noncollinear fixed points give an
+affinely equivalent model. Denote the compact attractor by
+\(S_\lambda\), so \[
+S_\lambda=\bigcap_{n\ge0}\Delta_n,\qquad
+\Delta_0=\Delta,\quad
+\Delta_{n+1}=\bigcup_{i=0}^2 f_i(\Delta_n).
+\]
+
+The first assertion of the conjecture in item (4) of Section 8 of the 26
+March 2004 author manuscript {[}1, p.~25{]} asks whether \(S_\lambda\)
+has nonempty interior for every \[
+\omega_2<\lambda<2/3,\qquad
+\omega_2=(\sqrt5-1)/2.
+\] The earlier arXiv version {[}1{]} gives it in Section 7, item (4).
+For \(\lambda\ge2/3\), the attractor is the whole triangle, which is
+outside the nontrivial conjectured range.
+
+For reference, let \(\lambda_{\mathrm{rad}}\) be the unique real root in
+\((0.64,0.65)\) of \[
+2\lambda^3-2\lambda^2+2\lambda-1=0.
+\] Proposition 2.7 of {[}1, author manuscript p.~8{]} gives nonempty
+interior for all \(\lambda\in[\lambda_{\mathrm{rad}},2/3)\), with
+\(\lambda_{\mathrm{rad}}\simeq0.6478\), and also describes the radial
+holes there. Plante's 2012 dissertation {[}2, Main Theorem, p.~10{]} and
+the published Hasselblatt--Plante paper {[}3{]} give exact interior on
+the three closed intervals \[
+[0.6439,0.6441]\ \cup\ [0.6458,0.6466]\
+\cup\ [0.6470,0.6472].
+\] Their stronger property of being generalized radial means that all
+three intersections \(f_i(\Delta)\cap f_j(\Delta)\) for \(i\ne j\) are
+contained in the attractor {[}2, Definition 1.12, p.~9{]}. Their work
+also distinguishes this property from mere nonempty interior. The
+smaller threshold in {[}2, Proposition 1.13{]} is the root
+\(\lambda_{\mathrm{gr}}\) in \((0.64,0.65)\) of \[
+3\lambda^4-3\lambda^3+2\lambda-1=0.
+\] The thesis describes the corresponding approximate threshold as
+\(0.6422\). For precise comparison, this root lies strictly between
+\(0.64212\) and \(0.64214\): the polynomial has opposite signs at the
+indicated rational endpoints and is strictly increasing on
+\((0.64,0.65)\). We do not claim a generalized-radial or interior result
+below \(\lambda_{\mathrm{gr}}\).
+
+The dimension and measure results of Jordan {[}4{]}, Jordan and
+Pollicott {[}5{]}, and the later Shmerkin--Solomyak absolute-continuity
+theorem {[}6, Corollary 4.1{]} are important prior results about this
+model. The latter gives positive measure for all supercritical real
+ratios outside an exceptional set of Hausdorff dimension zero. These do
+not assert interior for every parameter in the intervals considered
+here. Positive measure alone does not imply nonempty interior for
+arbitrary self-similar sets {[}7{]}.
+
+\textbf{Theorem 1.} For every real \(\lambda\in[0.64214,0.64302]\), \[
+\bigcup_{i<j}\bigl(f_i(\Delta)\cap f_j(\Delta)\bigr)
+\ \subseteq\ S_\lambda.
+\] In particular \(S_\lambda\) has nonempty interior and is generalized
+radial in the sense of {[}2, Definition 1.12{]}, for every such
+\(\lambda\).
+
+\textbf{Theorem 2.} For every real \(\lambda\) in any of the following
+eight closed intervals, \(S_\lambda\) has nonempty interior:
+
+\begin{longtable}[]{@{}rr@{}}
+\toprule\noalign{}
+Left endpoint & Right endpoint \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.64384900 & 0.64385100 \\
+0.64578990 & 0.64579010 \\
+0.64669000 & 0.64671000 \\
+0.64679900 & 0.64680100 \\
+0.64689990 & 0.64690010 \\
+0.64729000 & 0.64731000 \\
+0.64749900 & 0.64750100 \\
+0.64769900 & 0.64770100 \\
+\end{longtable}
+
+All printed endpoints are exact terminating decimals. All nine closed
+intervals are pairwise disjoint, within the conjectured range, above
+\(\lambda_{\mathrm{gr}}\), below \(\lambda_{\mathrm{rad}}\), and
+disjoint from the three earlier intervals in {[}2,3{]}. Their total
+length is exactly \(0.00092840\). The main interval in Theorem 1 has
+length \(0.00088\). Theorem 2 does not assert that the full pairwise
+intersections belong to the attractor on those eight intervals.
+
+\subsection{2. Return-cover criterion and simplex
+coordinates}\label{return-cover-criterion-and-simplex-coordinates}
+
+For a triple \(l=(l_0,l_1,l_2)\ge0\) with \(\sum_i l_i\le1\), write \[
+T(l)=\{x\in\Delta:x_i\ge l_i\ \text{for all }i\}.
+\] This is a closed triangle (possibly a point). For \(0<a<1/2\), let \[
+K(a)=\bigcup_{\sigma}T(\sigma(a,a,0)),
+\] where \(\sigma\) ranges over all three distinct permutations of the
+triple. By symmetry of the IFS it suffices to cover the one target
+\(T(a,a,0)\) by images of these three triangles. When \(a=1-\lambda\),
+\(K(a)\) is precisely the union of the three pairwise first-level
+intersections. When \(a\) is fixed at \(1-L\) for \(\lambda\in[L,U]\),
+it is a (possibly smaller) union of closed triangles.
+
+Here is the finite return-cover criterion, used in the earlier work
+{[}2, Sections 1.2--2.2; 3{]}. Let \(K\subseteq\Delta\) be nonempty.
+Suppose there is a finite set of nonempty words \(w\) in the alphabet
+\(\{0,1,2\}\) such that \[
+K\subseteq\bigcup_w f_w(K),\qquad
+f_w=f_{w_0}\circ\cdots\circ f_{w_{d-1}}
+\quad (d=|w|\ge1).
+\] Then \(K\subseteq S_\lambda\). Indeed, first \(K\subseteq\Delta_0\).
+If \(K\subseteq\Delta_n\), then \(f_w(K)\subseteq\Delta_{n+d}
+\subseteq\Delta_{n+1}\), because \(\Delta_k\) are nested. Induction
+gives \(K\subseteq\Delta_n\) for all \(n\). This proof uses a cover of
+the full closed triangles, not just their interiors or a dense sample.
+
+For a word \(w\) of length \(d\), put \[
+t_w(\lambda)=\sum_{j=0}^{d-1}(1-\lambda)\lambda^j e_{w_j}.
+\] Direct composition gives \[
+f_w(x)=t_w(\lambda)+\lambda^d x.
+\] In particular the image of \(T(l)\) consists of those points of
+\(\Delta\) with coordinates at least \(t_w(\lambda)+\lambda^d l\).
+Inside the target \(T(a,a,0)\) use the affine coordinates \[
+x=(a,a,0)+s u,\qquad u\in\Delta,\quad s=1-2a>0.
+\] If a source triangle has lower triple \(\sigma(a,a,0)\), its image
+intersected with the target is represented in \(u\)-coordinates by the
+lower bounds \[
+u_i\ge \max\left(0,\frac{t_{w,i}(\lambda)
++\lambda^d (\sigma(a,a,0))_i-(a,a,0)_i}{s}\right).
+\] Thus uniform upper estimates for these normalized lower bounds give
+closed \textbf{inner} triangles that belong to the true images for every
+\(\lambda\) in a given interval.
+
+\subsection{3. Uniform integer bounding of inner
+triangles}\label{uniform-integer-bounding-of-inner-triangles}
+
+The parameter interval is always \([L,U]=[\ell/Q,h/Q]\) where \(Q=10^8\)
+and \(0.64\le L\le U\le0.65\). We use a fixed maximum word length
+\(H=28\) and the common integer scale \(D=Q^{H+1}\). Define integers \[
+\begin{aligned}
+A_{\mathrm{hi}}&=(Q-\ell)Q^H,\\
+A_{\mathrm{lo}}&=(Q-h)Q^H,\\
+S&=(2\ell-Q)Q^H,\\
+B_j&=\max\{(Q-\ell)\ell^j,(Q-h)h^j\}Q^{H-j}
+\qquad(0\le j\le H).
+\end{aligned}
+\] Here \(B_j/D\) is an upper bound on \((1-\lambda)\lambda^j\): for
+\(j=0\) this expression is decreasing, for \(j=1\) its derivative is
+\(1-2\lambda<0\), and for \(j\ge2\) its derivative has sign
+\(j-(j+1)\lambda>0\) on this interval. Consequently the maximum really
+is one endpoint. All bounds are valid at both parameter endpoints.
+
+There are two versions, both using the same integer routine.
+
+\begin{itemize}
+\item
+  In the variable version used for Theorem 1, choose \(a=1-\lambda\).
+  Then \(s=2\lambda-1\ge S/D\). The term \(t_w(\lambda)-(a,a,0)\) has an
+  exact cancellation in the first coordinate if the first letter is
+  \(0\), and in the second if it is \(1\). After multiplying by \(D\),
+  the three possible first-letter componentwise upper bounds are \[
+  (0,-A_{\mathrm{lo}},0),\quad
+  (-A_{\mathrm{lo}},0,0),\quad
+  (-A_{\mathrm{lo}},-A_{\mathrm{lo}},A_{\mathrm{hi}}),
+  \] respectively. Subsequent letter \(i\) in position \(j\) increases
+  the upper bound by \(B_j e_i\). Thus the exact relative lower triple
+  of the word cylinder is bounded above coordinatewise by \(v/D\), with
+  \(v\) the integer triple obtained from this rule. For each choice of
+  two source coordinates add \(B_d\) to those coordinates of \(v\),
+  bounding \(\lambda^d a\) from above.
+\item
+  In the fixed version used for Theorem 2, put \(a=1-L\) for the whole
+  parameter interval, so \(s=S/D\) is constant. The same first-letter
+  upper bounds apply with \(A_{\mathrm{lo}}\) replaced by
+  \(A_{\mathrm{hi}}\): for example \((1-\lambda)-a\le0\) when the first
+  letter is \(0\). Subsequent increments are the same \(B_j e_i\). The
+  image-source term now has upper bound \[
+  R_d=(Q-\ell)h^d Q^{H-d}
+  \] in place of \(B_d\) on the chosen two coordinates, since
+  \(\lambda^d a\le U^d(1-L)\).
+\end{itemize}
+
+Let \(v'\) be the triple after adding the source term at a word of depth
+\(d\). Clip its coordinates at zero, obtaining \(p_i=\max(v'_i,0)\). If
+\(\sum_i p_i\le S\), retain the inner triangle in normalized coordinates
+with lower bounds \(p_i/S\). Indeed the true relative numerator is at
+most \(v'_i/D\); its positive part divided by \(s\ge S/D\) is at most
+\(p_i/S\). This also covers the case of a negative numerator and the
+case of an exact zero on a triangle boundary. If \(\sum p_i>S\), the
+proposed inner triangle is empty and is discarded.
+
+For checking coverage it is convenient to multiply normalized
+coordinates by \(S\). Thus all retained triangles have integer lower
+triples \(p=(p_0,p_1,p_2)\) and are subsets of \[
+\Delta(S)=\{(X,Y,Z)\ge0:X+Y+Z=S\}.
+\] The proof only uses these uniformly contained triangles. It does not
+claim that the bounds give the whole true image or that a failed
+certificate implies an empty interior.
+
+\subsection{4. Finite dominance pruning and full closed
+coverage}\label{finite-dominance-pruning-and-full-closed-coverage}
+
+We give the mathematical justification of the two exact pruning steps
+and the coverage algorithm used in the attached program.
+
+\subsubsection{4.1. Dominance}\label{dominance}
+
+For two lower triples \(p,q\) in \(\Delta(S)\), the inequality
+\(q_i\le p_i\) for each \(i\) implies that the triangle with lower
+bounds \(p\) is contained in the triangle with lower bounds \(q\).
+Deleting \(p\) from a candidate union therefore does not change that
+union if \(q\) is present. The program keeps only the coordinatewise
+minimal lower triples, called the frontier below.
+
+At a word prefix let \(v\) be the relative integer upper triple before
+the source term is added. Every continuation increases its coordinates
+by nonnegative weights; the source term is also nonnegative.
+Consequently every proposed descendant inner triangle has lower triple
+at least \[
+\widehat v=(\max(v_i,0))_{i=0}^2
+\] coordinatewise. If \(\sum_i\widehat v_i>S\), no such proposed inner
+triangle is nonempty. If an already kept lower triple \(q\) satisfies
+\(q\le\widehat v\) coordinatewise, every possible proposed descendant
+triangle is contained in the existing triangle \(q\). The entire subtree
+may therefore be pruned. Every retained lower triple still comes from a
+nonempty word and one of the source triangles, even when duplicate
+triples are stored only once. In particular all retained triangles are
+certified inner images of the required kind.
+
+For efficiency the program finds coordinatewise dominators by
+lexicographic sorting and prefix minima. At any scan position,
+candidates already inserted have first coordinate no larger than the
+current one. A prefix minimum of their third coordinates over second
+coordinates at most the current second coordinate detects exactly
+whether such a dominator exists. The binary indexed array in the code
+implements these prefix minima: entry \(i\) represents the minimum over
+the index block ending at \(i\) of length equal to its least positive
+binary place. The query walks disjoint blocks of the requested prefix,
+and a point update visits its containing blocks. It is initialized with
+\(S+1\), larger than every valid lower coordinate. When a point is
+dominated in the frontier procedure, the same earlier dominator suffices
+for any later point it could have dominated.
+
+The same prefix-minimum check is applied to all prefixes before
+generating the next depth. Because the kept frontier is a sorted list of
+lower triples, the first-coordinate sweep in the prefix pruning is
+exact. Neither pruning step is necessary for the soundness of an
+affirmative cover: deleting legitimate triangles can only make a
+sufficient certificate harder to obtain.
+
+\subsubsection{4.2. A finite sweep with exact closed
+boundaries}\label{a-finite-sweep-with-exact-closed-boundaries}
+
+A triangle with integer lower triple \((p_0,p_1,p_2)\) is, at fixed
+first coordinate \(X\), the interval \[
+[p_1,S-p_2-X]
+\] in the second coordinate, provided \(X\ge p_0\) and the interval is
+nonempty. The second-coordinate section of the target is \([0,S-X]\) for
+\(0\le X\le S\).
+
+Sort all distinct first-coordinate starts \(p_0\) of the kept triangles
+and include the endpoints \(0,S\). On each nonzero slab \([x,r]\)
+between consecutive such values, use only triangles whose start is at
+most \(x\), including those starting exactly at \(x\). Triangles
+starting at \(r\) are not used in this slab. It is sufficient to check
+that their intervals cover \([0,S-r]\) at the right endpoint \(r\). To
+prove this, take a chain of intervals covering that interval at \(r\),
+starting at second coordinate zero and extending its upper reach. When
+\(X\) moves from \(r\) to any smaller value in the slab, every lower
+endpoint is unchanged and every upper endpoint increases by \(r-X\). The
+intervals in the chain remain nonempty; every previous overlap persists,
+and the last one reaches the extended target top \(S-X\). This also
+proves coverage of both closed slab boundaries.
+
+For the check at \(r\), sort the active intervals by their lower
+endpoint. Begin with reach zero and scan. An interval whose lower
+endpoint is at most the present reach increases the reach to the larger
+of the old reach and its upper endpoint. If the upper endpoint is at
+least \(S-r\), the target section is covered. If instead the next lower
+endpoint exceeds the reach, there is a gap and the check fails. Empty or
+nonextending intervals do not raise the reach. If the last target
+section degenerates to the point zero, success still requires an actual
+active interval covering zero; the code does not return success from the
+initial reach alone. Thus a positive result is an exact cover of the
+whole closed target simplex, including its boundary.
+
+This reduces the geometric claim for a whole parameter interval to
+finitely many integer comparisons. The algorithm tries all word lengths
+up to its fixed maximum, stopping when the retained union covers the
+target. On a successful interval its finite set of words therefore
+proves the return-cover criterion of Section 2 for every real parameter
+in that interval.
+
+\subsection{5. Exact certificates and
+results}\label{exact-certificates-and-results}
+
+The main interval is verified by adaptive integer bisection. Starting at
+\((\ell,h)=(64214000,64302000)\) with denominator \(Q=10^8\), run the
+variable-overlap certificate. If it does not yet certify a cover, split
+at the integer midpoint and run both closed halves. The program has a
+finite call cap and asserts that no unit-width failing interval is
+encountered. A failure is not silently accepted. Each accepted whole
+interval is certified by Sections 2--4. At termination the program sorts
+all accepted intervals and checks equality of every adjoining pair of
+endpoints and equality to the original outer endpoints. Therefore the
+finite list covers the entire claimed continuum without gaps.
+
+The actual run of the exact code gives 349 adaptive calls and 175
+accepted adjoining closed subintervals. The largest return length is 23,
+the largest frontier has 159 triangles, and the largest count of checked
+slabs is 103. These values refer to the dominated-triangle removal
+implemented in the supplied verifier. The first interval requires no
+fixed-size parameter grid and no assumption that the interior property
+is monotone in the contraction ratio.
+
+For the eight intervals in Theorem 2, apply the fixed version directly
+once per interval. The actual output is as follows.
+
+\begin{longtable}[]{@{}lrrr@{}}
+\toprule\noalign{}
+Interval & Word depth & Frontier & Slabs \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\([0.64384900,0.64385100]\) & 17 & 325 & 189 \\
+\([0.64578990,0.64579010]\) & 14 & 261 & 158 \\
+\([0.64669000,0.64671000]\) & 17 & 257 & 157 \\
+\([0.64679900,0.64680100]\) & 17 & 271 & 168 \\
+\([0.64689990,0.64690010]\) & 23 & 357 & 228 \\
+\([0.64729000,0.64731000]\) & 17 & 283 & 171 \\
+\([0.64749900,0.64750100]\) & 23 & 313 & 197 \\
+\([0.64769900,0.64770100]\) & 17 & 291 & 181 \\
+\end{longtable}
+
+In both versions, a successful cover of the single target implies a
+cover of the three target triangles by symmetry: coordinate permutations
+permute the three IFS maps and also the three source triangles. The
+return-cover criterion then puts \(K(a)\) in \(S_\lambda\). Its triangle
+side scale \(1-2a\) is positive on our intervals, so its interior in the
+plane of \(\Delta\) is nonempty. In the variable version
+\(a=1-\lambda\), giving the entire primary overlap union, as asserted in
+Theorem 1. In the fixed version it suffices that \(a=1-L\). This proves
+both theorems.
+
+The exact program is reproduced below and also provided as a standalone
+Python 3 file, together with the actual verification output. It uses
+only standard-library integer arithmetic, integer index operations, and
+exact fractions for the stated threshold comparisons. Every affirmed
+parameter interval is covered uniformly, and every planar coverage check
+includes the whole target simplex. The method is deliberately
+sufficient, not a necessary test for interior. No result for the
+remaining parameters or a general classification of holes is asserted.
+
+\subsection{6. Reproducible verifier}\label{reproducible-verifier}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{"""Exact integer certificates for the triangular IFS interior intervals."""}
+\ImportTok{from}\NormalTok{ bisect }\ImportTok{import}\NormalTok{ bisect\_right}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ groupby}
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction}
+
+\NormalTok{Q }\OperatorTok{=} \DecValTok{10}\OperatorTok{**}\DecValTok{8}
+\NormalTok{H }\OperatorTok{=} \DecValTok{28}
+\NormalTok{MAIN }\OperatorTok{=}\NormalTok{ (}\DecValTok{64214000}\NormalTok{, }\DecValTok{64302000}\NormalTok{)}
+\NormalTok{FIXED }\OperatorTok{=}\NormalTok{ (}
+\NormalTok{    (}\DecValTok{64384900}\NormalTok{, }\DecValTok{64385100}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64578990}\NormalTok{, }\DecValTok{64579010}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64669000}\NormalTok{, }\DecValTok{64671000}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64679900}\NormalTok{, }\DecValTok{64680100}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64689990}\NormalTok{, }\DecValTok{64690010}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64729000}\NormalTok{, }\DecValTok{64731000}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64749900}\NormalTok{, }\DecValTok{64750100}\NormalTok{),}
+\NormalTok{    (}\DecValTok{64769900}\NormalTok{, }\DecValTok{64770100}\NormalTok{),}
+\NormalTok{)}
+
+\KeywordTok{def}\NormalTok{ prefix\_min(tree, i, infinity):}
+\NormalTok{    value }\OperatorTok{=}\NormalTok{ infinity}
+    \ControlFlowTok{while}\NormalTok{ i:}
+\NormalTok{        value }\OperatorTok{=} \BuiltInTok{min}\NormalTok{(value, tree[i])}
+\NormalTok{        i }\OperatorTok{{-}=}\NormalTok{ i }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{i}
+    \ControlFlowTok{return}\NormalTok{ value}
+
+\KeywordTok{def}\NormalTok{ update\_min(tree, i, value):}
+    \ControlFlowTok{while}\NormalTok{ i }\OperatorTok{\textless{}} \BuiltInTok{len}\NormalTok{(tree) }\KeywordTok{and}\NormalTok{ tree[i] }\OperatorTok{\textgreater{}}\NormalTok{ value:}
+\NormalTok{        tree[i] }\OperatorTok{=}\NormalTok{ value}
+\NormalTok{        i }\OperatorTok{+=}\NormalTok{ i }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{i}
+
+\KeywordTok{def}\NormalTok{ frontier(points, S):}
+    \CommentTok{"""Delete a lower{-}bound triple if an earlier triple is \textless{}= coordinatewise."""}
+\NormalTok{    points }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{(points))}
+\NormalTok{    ys }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(\{v }\ControlFlowTok{for}\NormalTok{ \_, v, \_ }\KeywordTok{in}\NormalTok{ points\})}
+\NormalTok{    index }\OperatorTok{=}\NormalTok{ \{v: i}\OperatorTok{+}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ i, v }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(ys)\}}
+\NormalTok{    tree }\OperatorTok{=}\NormalTok{ [S}\OperatorTok{+}\DecValTok{1}\NormalTok{] }\OperatorTok{*}\NormalTok{ (}\BuiltInTok{len}\NormalTok{(ys)}\OperatorTok{+}\DecValTok{1}\NormalTok{)}
+\NormalTok{    result }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ x, y, z }\KeywordTok{in}\NormalTok{ points:}
+\NormalTok{        i }\OperatorTok{=}\NormalTok{ index[y]}
+        \ControlFlowTok{if}\NormalTok{ prefix\_min(tree, i, S}\OperatorTok{+}\DecValTok{1}\NormalTok{) }\OperatorTok{\textless{}=}\NormalTok{ z:}
+            \ControlFlowTok{continue}
+\NormalTok{        result.append((x, y, z))}
+\NormalTok{        update\_min(tree, i, z)}
+    \ControlFlowTok{return}\NormalTok{ result}
+
+\KeywordTok{def}\NormalTok{ clip(v, S):}
+\NormalTok{    p }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{max}\NormalTok{(x, }\DecValTok{0}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ v)}
+    \ControlFlowTok{return}\NormalTok{ p }\ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(p) }\OperatorTok{\textless{}=}\NormalTok{ S }\ControlFlowTok{else} \VariableTok{None}
+
+\KeywordTok{def}\NormalTok{ prune(words, kept, S):}
+\NormalTok{    candidates }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ w }\KeywordTok{in} \BuiltInTok{set}\NormalTok{(words):}
+\NormalTok{        p }\OperatorTok{=}\NormalTok{ clip(w, S)}
+        \ControlFlowTok{if}\NormalTok{ p }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{:}
+\NormalTok{            candidates.append((p, w))}
+    \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ kept:}
+        \ControlFlowTok{return}\NormalTok{ [w }\ControlFlowTok{for}\NormalTok{ \_, w }\KeywordTok{in}\NormalTok{ candidates]}
+\NormalTok{    candidates.sort()}
+\NormalTok{    ys }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(\{v }\ControlFlowTok{for}\NormalTok{ \_, v, \_ }\KeywordTok{in}\NormalTok{ kept\})}
+\NormalTok{    index }\OperatorTok{=}\NormalTok{ \{v: i}\OperatorTok{+}\DecValTok{1} \ControlFlowTok{for}\NormalTok{ i, v }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(ys)\}}
+\NormalTok{    tree }\OperatorTok{=}\NormalTok{ [S}\OperatorTok{+}\DecValTok{1}\NormalTok{] }\OperatorTok{*}\NormalTok{ (}\BuiltInTok{len}\NormalTok{(ys)}\OperatorTok{+}\DecValTok{1}\NormalTok{)}
+\NormalTok{    j }\OperatorTok{=} \DecValTok{0}
+\NormalTok{    result }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ (x, y, z), w }\KeywordTok{in}\NormalTok{ candidates:}
+        \ControlFlowTok{while}\NormalTok{ j }\OperatorTok{\textless{}} \BuiltInTok{len}\NormalTok{(kept) }\KeywordTok{and}\NormalTok{ kept[j][}\DecValTok{0}\NormalTok{] }\OperatorTok{\textless{}=}\NormalTok{ x:}
+\NormalTok{            \_, v, t }\OperatorTok{=}\NormalTok{ kept[j]}
+\NormalTok{            update\_min(tree, index[v], t)}
+\NormalTok{            j }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{if}\NormalTok{ prefix\_min(tree, bisect\_right(ys, y), S}\OperatorTok{+}\DecValTok{1}\NormalTok{) }\OperatorTok{\textgreater{}}\NormalTok{ z:}
+\NormalTok{            result.append(w)}
+    \ControlFlowTok{return}\NormalTok{ result}
+
+\KeywordTok{def}\NormalTok{ cover(kept, S):}
+    \CommentTok{"""All x{-}slabs, using only triangles started at or before the left end."""}
+    \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ kept:}
+        \ControlFlowTok{return} \VariableTok{False}\NormalTok{, }\DecValTok{0}
+\NormalTok{    active }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{    last }\OperatorTok{=} \DecValTok{0}
+\NormalTok{    checks }\OperatorTok{=} \DecValTok{0}
+    \KeywordTok{def}\NormalTok{ slab(r):}
+\NormalTok{        reach }\OperatorTok{=} \DecValTok{0}
+\NormalTok{        top }\OperatorTok{=}\NormalTok{ S}\OperatorTok{{-}}\NormalTok{r}
+        \ControlFlowTok{for}\NormalTok{ y, s }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(active):}
+            \ControlFlowTok{if}\NormalTok{ y }\OperatorTok{\textgreater{}}\NormalTok{ reach:}
+                \ControlFlowTok{return} \VariableTok{False}
+\NormalTok{            upper }\OperatorTok{=}\NormalTok{ s}\OperatorTok{{-}}\NormalTok{r}
+            \ControlFlowTok{if}\NormalTok{ upper }\OperatorTok{\textgreater{}=}\NormalTok{ top:}
+                \ControlFlowTok{return} \VariableTok{True}
+\NormalTok{            reach }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(reach, upper)}
+        \ControlFlowTok{return} \VariableTok{False}
+    \ControlFlowTok{for}\NormalTok{ x, group }\KeywordTok{in}\NormalTok{ groupby(kept, }\KeywordTok{lambda}\NormalTok{ p: p[}\DecValTok{0}\NormalTok{]):}
+        \ControlFlowTok{if}\NormalTok{ x }\OperatorTok{\textgreater{}}\NormalTok{ last:}
+\NormalTok{            checks }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ slab(x):}
+                \ControlFlowTok{return} \VariableTok{False}\NormalTok{, checks}
+\NormalTok{        active.extend((y, S}\OperatorTok{{-}}\NormalTok{z) }\ControlFlowTok{for}\NormalTok{ \_, y, z }\KeywordTok{in}\NormalTok{ group)}
+\NormalTok{        last }\OperatorTok{=}\NormalTok{ x}
+    \ControlFlowTok{if}\NormalTok{ last }\OperatorTok{\textless{}}\NormalTok{ S:}
+\NormalTok{        checks }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ slab(S):}
+            \ControlFlowTok{return} \VariableTok{False}\NormalTok{, checks}
+    \ControlFlowTok{return} \VariableTok{True}\NormalTok{, checks}
+
+\KeywordTok{def}\NormalTok{ certify(lo, hi, mode, H}\OperatorTok{=}\NormalTok{H):}
+    \ControlFlowTok{assert} \DecValTok{64}\OperatorTok{*}\NormalTok{Q }\OperatorTok{\textless{}=} \DecValTok{100}\OperatorTok{*}\NormalTok{lo }\OperatorTok{\textless{}=} \DecValTok{100}\OperatorTok{*}\NormalTok{hi }\OperatorTok{\textless{}=} \DecValTok{65}\OperatorTok{*}\NormalTok{Q}
+    \CommentTok{\# Common denominator Q\^{}(H+1); S is the normalized coordinate scale.}
+\NormalTok{    den }\OperatorTok{=}\NormalTok{ Q}\OperatorTok{**}\NormalTok{H}
+\NormalTok{    S }\OperatorTok{=}\NormalTok{ (}\DecValTok{2}\OperatorTok{*}\NormalTok{lo}\OperatorTok{{-}}\NormalTok{Q)}\OperatorTok{*}\NormalTok{den}
+\NormalTok{    T }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{max}\NormalTok{((Q}\OperatorTok{{-}}\NormalTok{lo)}\OperatorTok{*}\NormalTok{lo}\OperatorTok{**}\NormalTok{j, (Q}\OperatorTok{{-}}\NormalTok{hi)}\OperatorTok{*}\NormalTok{hi}\OperatorTok{**}\NormalTok{j)}\OperatorTok{*}\NormalTok{Q}\OperatorTok{**}\NormalTok{(H}\OperatorTok{{-}}\NormalTok{j)}
+         \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(H}\OperatorTok{+}\DecValTok{1}\NormalTok{)]}
+\NormalTok{    high }\OperatorTok{=}\NormalTok{ (Q}\OperatorTok{{-}}\NormalTok{lo)}\OperatorTok{*}\NormalTok{den}
+\NormalTok{    low }\OperatorTok{=}\NormalTok{ (Q}\OperatorTok{{-}}\NormalTok{hi)}\OperatorTok{*}\NormalTok{den }\ControlFlowTok{if}\NormalTok{ mode }\OperatorTok{==} \StringTok{"variable"} \ControlFlowTok{else}\NormalTok{ high}
+    \CommentTok{\# Subtract target lower (a,a,0); first{-}letter cancellation is exact.}
+\NormalTok{    words }\OperatorTok{=}\NormalTok{ [(}\DecValTok{0}\NormalTok{,}\OperatorTok{{-}}\NormalTok{low,}\DecValTok{0}\NormalTok{), (}\OperatorTok{{-}}\NormalTok{low,}\DecValTok{0}\NormalTok{,}\DecValTok{0}\NormalTok{), (}\OperatorTok{{-}}\NormalTok{low,}\OperatorTok{{-}}\NormalTok{low,high)]}
+\NormalTok{    kept }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{    checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ depth }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, H}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+\NormalTok{        words }\OperatorTok{=}\NormalTok{ prune(words, kept, S)}
+\NormalTok{        r }\OperatorTok{=}\NormalTok{ (T[depth] }\ControlFlowTok{if}\NormalTok{ mode }\OperatorTok{==} \StringTok{"variable"}
+             \ControlFlowTok{else}\NormalTok{ (Q}\OperatorTok{{-}}\NormalTok{lo)}\OperatorTok{*}\NormalTok{hi}\OperatorTok{**}\NormalTok{depth}\OperatorTok{*}\NormalTok{Q}\OperatorTok{**}\NormalTok{(H}\OperatorTok{{-}}\NormalTok{depth))}
+\NormalTok{        new }\OperatorTok{=}\NormalTok{ []}
+        \ControlFlowTok{for}\NormalTok{ x, y, z }\KeywordTok{in}\NormalTok{ words:}
+            \ControlFlowTok{for}\NormalTok{ w }\KeywordTok{in}\NormalTok{ ((x}\OperatorTok{+}\NormalTok{r,y}\OperatorTok{+}\NormalTok{r,z), (x}\OperatorTok{+}\NormalTok{r,y,z}\OperatorTok{+}\NormalTok{r), (x,y}\OperatorTok{+}\NormalTok{r,z}\OperatorTok{+}\NormalTok{r)):}
+\NormalTok{                p }\OperatorTok{=}\NormalTok{ clip(w, S)}
+                \ControlFlowTok{if}\NormalTok{ p }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{:}
+\NormalTok{                    new.append(p)}
+\NormalTok{        kept }\OperatorTok{=}\NormalTok{ frontier(kept}\OperatorTok{+}\NormalTok{new, S)}
+        \ControlFlowTok{if}\NormalTok{ depth }\OperatorTok{\textgreater{}=} \DecValTok{8}\NormalTok{:}
+\NormalTok{            ok, checks }\OperatorTok{=}\NormalTok{ cover(kept, S)}
+            \ControlFlowTok{if}\NormalTok{ ok:}
+                \ControlFlowTok{return}\NormalTok{ depth, }\BuiltInTok{len}\NormalTok{(kept), checks}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ words:}
+            \ControlFlowTok{break}
+\NormalTok{        w }\OperatorTok{=}\NormalTok{ T[depth]}
+\NormalTok{        words }\OperatorTok{=}\NormalTok{ [v }\ControlFlowTok{for}\NormalTok{ x,y,z }\KeywordTok{in}\NormalTok{ words}
+                 \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ ((x}\OperatorTok{+}\NormalTok{w,y,z), (x,y}\OperatorTok{+}\NormalTok{w,z), (x,y,z}\OperatorTok{+}\NormalTok{w))]}
+    \ControlFlowTok{return} \VariableTok{None}
+
+\KeywordTok{def}\NormalTok{ adaptive(lo, hi):}
+\NormalTok{    stack }\OperatorTok{=}\NormalTok{ [(lo,hi)]}
+\NormalTok{    passed }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{    calls }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{while}\NormalTok{ stack:}
+\NormalTok{        l,h }\OperatorTok{=}\NormalTok{ stack.pop()}
+\NormalTok{        calls }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{assert}\NormalTok{ calls }\OperatorTok{\textless{}=} \DecValTok{2000}
+\NormalTok{        result }\OperatorTok{=}\NormalTok{ certify(l,h,}\StringTok{"variable"}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ result }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{:}
+\NormalTok{            passed.append((l,h,}\OperatorTok{*}\NormalTok{result))}
+            \ControlFlowTok{continue}
+        \ControlFlowTok{assert}\NormalTok{ h}\OperatorTok{{-}}\NormalTok{l }\OperatorTok{\textgreater{}} \DecValTok{1}\NormalTok{, (l,h)}
+\NormalTok{        m }\OperatorTok{=}\NormalTok{ (l}\OperatorTok{+}\NormalTok{h)}\OperatorTok{//}\DecValTok{2}
+\NormalTok{        stack.extend(((m,h),(l,m)))}
+\NormalTok{    passed.sort()}
+    \ControlFlowTok{assert}\NormalTok{ passed[}\DecValTok{0}\NormalTok{][}\DecValTok{0}\NormalTok{] }\OperatorTok{==}\NormalTok{ lo }\KeywordTok{and}\NormalTok{ passed[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{][}\DecValTok{1}\NormalTok{] }\OperatorTok{==}\NormalTok{ hi}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(a[}\DecValTok{1}\NormalTok{] }\OperatorTok{==}\NormalTok{ b[}\DecValTok{0}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ a,b }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(passed,passed[}\DecValTok{1}\NormalTok{:]))}
+    \ControlFlowTok{return}\NormalTok{ calls, passed}
+
+\KeywordTok{def}\NormalTok{ endpoint(u):}
+    \ControlFlowTok{return} \SpecialStringTok{f"}\SpecialCharTok{\{}\NormalTok{u}\OperatorTok{//}\NormalTok{Q}\SpecialCharTok{\}}\SpecialStringTok{.}\SpecialCharTok{\{}\NormalTok{u}\OperatorTok{\%}\NormalTok{Q}\SpecialCharTok{:08d\}}\SpecialStringTok{"}
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    old }\OperatorTok{=}\NormalTok{ ((}\DecValTok{64390000}\NormalTok{,}\DecValTok{64410000}\NormalTok{),(}\DecValTok{64580000}\NormalTok{,}\DecValTok{64660000}\NormalTok{),}
+\NormalTok{           (}\DecValTok{64700000}\NormalTok{,}\DecValTok{64720000}\NormalTok{))}
+    \CommentTok{\# Both thresholds are used only to state the exact scope of the results.}
+\NormalTok{    f }\OperatorTok{=} \KeywordTok{lambda}\NormalTok{ x: }\DecValTok{3}\OperatorTok{*}\NormalTok{x}\OperatorTok{**}\DecValTok{4} \OperatorTok{{-}} \DecValTok{3}\OperatorTok{*}\NormalTok{x}\OperatorTok{**}\DecValTok{3} \OperatorTok{+} \DecValTok{2}\OperatorTok{*}\NormalTok{x }\OperatorTok{{-}} \DecValTok{1}
+\NormalTok{    g }\OperatorTok{=} \KeywordTok{lambda}\NormalTok{ x: }\DecValTok{2}\OperatorTok{*}\NormalTok{x}\OperatorTok{**}\DecValTok{3} \OperatorTok{{-}} \DecValTok{2}\OperatorTok{*}\NormalTok{x}\OperatorTok{**}\DecValTok{2} \OperatorTok{+} \DecValTok{2}\OperatorTok{*}\NormalTok{x }\OperatorTok{{-}} \DecValTok{1}
+    \ControlFlowTok{assert}\NormalTok{ f(Fraction(}\DecValTok{64212}\NormalTok{,}\DecValTok{100000}\NormalTok{)) }\OperatorTok{\textless{}} \DecValTok{0} \OperatorTok{\textless{}}\NormalTok{ f(Fraction(MAIN[}\DecValTok{0}\NormalTok{],Q))}
+    \ControlFlowTok{assert}\NormalTok{ g(Fraction(}\BuiltInTok{max}\NormalTok{(h }\ControlFlowTok{for}\NormalTok{ \_,h }\KeywordTok{in}\NormalTok{ FIXED),Q)) }\OperatorTok{\textless{}} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ l,h }\KeywordTok{in}\NormalTok{ (MAIN,)}\OperatorTok{+}\NormalTok{FIXED:}
+        \ControlFlowTok{assert}\NormalTok{ l }\OperatorTok{\textless{}}\NormalTok{ h }\KeywordTok{and} \BuiltInTok{all}\NormalTok{(h}\OperatorTok{\textless{}}\NormalTok{a }\KeywordTok{or}\NormalTok{ l}\OperatorTok{\textgreater{}}\NormalTok{b }\ControlFlowTok{for}\NormalTok{ a,b }\KeywordTok{in}\NormalTok{ old)}
+\NormalTok{    calls, rows }\OperatorTok{=}\NormalTok{ adaptive(}\OperatorTok{*}\NormalTok{MAIN)}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"variable overlap interval [}\SpecialCharTok{\{}\NormalTok{endpoint(MAIN[}\DecValTok{0}\NormalTok{])}\SpecialCharTok{\}}\SpecialStringTok{,}\SpecialCharTok{\{}\NormalTok{endpoint(MAIN[}\DecValTok{1}\NormalTok{])}\SpecialCharTok{\}}\SpecialStringTok{]"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"adaptive calls=}\SpecialCharTok{\{}\NormalTok{calls}\SpecialCharTok{\}}\SpecialStringTok{, adjoining certified intervals=}\SpecialCharTok{\{}\BuiltInTok{len}\NormalTok{(rows)}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"max depth=}\SpecialCharTok{\{}\BuiltInTok{max}\NormalTok{(r[}\DecValTok{2}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in}\NormalTok{ rows)}\SpecialCharTok{\}}\SpecialStringTok{, max frontier=}\SpecialCharTok{\{}\BuiltInTok{max}\NormalTok{(r[}\DecValTok{3}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in}\NormalTok{ rows)}\SpecialCharTok{\}}\SpecialStringTok{, max slabs=}\SpecialCharTok{\{}\BuiltInTok{max}\NormalTok{(r[}\DecValTok{4}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in}\NormalTok{ rows)}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+\NormalTok{    width }\OperatorTok{=}\NormalTok{ MAIN[}\DecValTok{1}\NormalTok{]}\OperatorTok{{-}}\NormalTok{MAIN[}\DecValTok{0}\NormalTok{]}
+    \ControlFlowTok{for}\NormalTok{ lo,hi }\KeywordTok{in}\NormalTok{ FIXED:}
+\NormalTok{        result }\OperatorTok{=}\NormalTok{ certify(lo,hi,}\StringTok{"fixed"}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ result }\KeywordTok{is} \KeywordTok{not} \VariableTok{None}\NormalTok{, (lo,hi)}
+\NormalTok{        depth, triangles, slabs }\OperatorTok{=}\NormalTok{ result}
+\NormalTok{        width }\OperatorTok{+=}\NormalTok{ hi}\OperatorTok{{-}}\NormalTok{lo}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"fixed [}\SpecialCharTok{\{}\NormalTok{endpoint(lo)}\SpecialCharTok{\}}\SpecialStringTok{,}\SpecialCharTok{\{}\NormalTok{endpoint(hi)}\SpecialCharTok{\}}\SpecialStringTok{] depth=}\SpecialCharTok{\{}\NormalTok{depth}\SpecialCharTok{\}}\SpecialStringTok{, frontier=}\SpecialCharTok{\{}\NormalTok{triangles}\SpecialCharTok{\}}\SpecialStringTok{, slabs=}\SpecialCharTok{\{}\NormalTok{slabs}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"total disjoint new interval length=}\SpecialCharTok{\{}\NormalTok{endpoint(width)}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"PASS: exact integer inner{-}triangle and complete{-}slab certificates"}\NormalTok{)}
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{References}\label{references}
+
+{[}1{]} D. Broomhead, J. Montaldi and N. Sidorov, \emph{Golden gaskets:
+variations on the Sierpiński sieve}, Nonlinearity \textbf{17}(4) (2004),
+1455--1480, DOI:
+\href{https://doi.org/10.1088/0951-7715/17/4/017}{10.1088/0951-7715/17/4/017}.
+\href{https://eprints.maths.manchester.ac.uk/43/1/golden.pdf}{26 March
+2004 author manuscript, Manchester MIMS EPrint 2005.16}, Eq. (1.1),
+Lemma 1.3, Proposition 2.7 (printed p.~8), Section 8 item (4), assertion
+(1) (printed p.~25). The earlier
+\href{https://arxiv.org/abs/math/0309304}{arXiv:math/0309304} has the
+conjecture in Section 7 item (4).
+
+{[}2{]} D. J. Plante Jr., \emph{On the Interior of ``Fat'' Sierpinski
+Triangles}, Ph.D.~dissertation, Tufts University, May 2012.
+\href{https://dl.tufts.edu/downloads/dj52wg71n?filename=fx719z67w.pdf}{Institutional
+dissertation}. Indexed primary text at printed pp.~9--13 (Definition
+1.12, Proposition 1.13, Main Theorem, Inclusion Theorem, Criterion 1.17
+and the primary-overlap return construction); open questions pp.~70--71.
+
+{[}3{]} B. Hasselblatt and D. Plante Jr., \emph{On the Interior of
+``Fat'' Sierpiński Triangles}, Experimental Mathematics \textbf{23}(3)
+(2014), 285--309, DOI:
+\href{https://doi.org/10.1080/10586458.2014.900731}{10.1080/10586458.2014.900731}.
+Published bibliographic record and author abstract give the same three
+closed intervals as {[}2{]}.
+
+{[}4{]} T. Jordan, \emph{Dimension of fat Sierpiński gaskets}, Real
+Analysis Exchange \textbf{31}(1) (2005/06), 97--110.
+\href{https://people.maths.bris.ac.uk/~matmj/overlapgasket.pdf}{Author
+manuscript}.
+
+{[}5{]} T. Jordan and M. Pollicott, \emph{Properties of measures
+supported on fat Sierpinski carpets}, Ergodic Theory and Dynamical
+Systems \textbf{26}(3) (2006), 739--754, DOI:
+\href{https://doi.org/10.1017/S0143385705000696}{10.1017/S0143385705000696}.
+
+{[}6{]} P. Shmerkin and B. Solomyak, \emph{Absolute continuity of
+complex Bernoulli convolutions}, Mathematical Proceedings of the
+Cambridge Philosophical Society \textbf{161}(3) (2016), 435--453, DOI:
+\href{https://doi.org/10.1017/S0305004116000335}{10.1017/S0305004116000335}.
+\href{https://arxiv.org/pdf/1504.00631}{Author manuscript,
+arXiv:1504.00631}, Section 4.1, Corollary 4.1.
+
+{[}7{]} M. Csörnyei, T. Jordan, M. Pollicott, D. Preiss and B. Solomyak,
+\emph{Positive-measure self-similar sets without interior}, Ergodic
+Theory and Dynamical Systems \textbf{26}(3) (2006), 755--758, DOI:
+\href{https://doi.org/10.1017/S0143385705000702}{10.1017/S0143385705000702}.
+
+\subsection{Scope and verification
+status}\label{scope-and-verification-status}
+
+The original conjecture, the earlier return-cover criterion, and the
+earlier interior, dimension and measure results are credited above. This
+note supplies new explicit interval certificates for the nontrivial
+interior assertion; it does not claim an entirely new return-cover
+principle, a full resolution of the conjecture, or absolute literature
+priority. The mathematical proofs and exact integer computations have
+undergone independent internal AI checks. This is not external peer
+review.
+
+\end{document}

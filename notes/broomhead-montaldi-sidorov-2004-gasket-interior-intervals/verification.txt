@@ -1,0 +1,13 @@
+variable overlap interval [0.64214000,0.64302000]
+adaptive calls=349, adjoining certified intervals=175
+max depth=23, max frontier=159, max slabs=103
+fixed [0.64384900,0.64385100] depth=17, frontier=325, slabs=189
+fixed [0.64578990,0.64579010] depth=14, frontier=261, slabs=158
+fixed [0.64669000,0.64671000] depth=17, frontier=257, slabs=157
+fixed [0.64679900,0.64680100] depth=17, frontier=271, slabs=168
+fixed [0.64689990,0.64690010] depth=23, frontier=357, slabs=228
+fixed [0.64729000,0.64731000] depth=17, frontier=283, slabs=171
+fixed [0.64749900,0.64750100] depth=23, frontier=313, slabs=197
+fixed [0.64769900,0.64770100] depth=17, frontier=291, slabs=181
+total disjoint new interval length=0.00092840
+PASS: exact integer inner-triangle and complete-slab certificates
