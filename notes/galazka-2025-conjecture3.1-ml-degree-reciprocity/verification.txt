@@ -1,0 +1,7 @@
+Lascoux complement and polynomial comparisons: 12204
+Schur Q parity and zero-specialization checks: 12204
+Reciprocity comparisons n=1..6,d=1..30: 180
+Signed and inverse binomial transform pairs (both signs): 360
+Positive endpoint and beyond-support checks: 6 124
+Rows n=2,3,4: [(1, 1, 1), (1, 2, 4, 4, 2, 1), (1, 3, 9, 17, 21, 21, 17, 9, 3, 1)]
+All exact checks passed. Finite checks illustrate, not replace, the proof.
