@@ -1,0 +1,9 @@
+All exact checks passed.
+Labelled graphs through 6 vertices: 33868
+Nonempty graphs checked for matching bound: 33861
+Star equality checks (with isolates): 21
+Near-complete orientable embedding arithmetic: 200
+Selected Heawood-number values: 13
+Euler-deficit budget checks: 12395
+Larger-remainder arithmetic checks: 1813361
+Finite tests supplement, not replace, the all-parameter proofs.
