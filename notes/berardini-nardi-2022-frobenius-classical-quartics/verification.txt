@@ -1,0 +1,6 @@
+F5: exact polynomial identities, determinant, and Gauss ratio PASS
+F5: projective points 156; surface points 64; singular 2; twisted cubic 6
+F7: exact polynomial identities, determinant, and Gauss ratio PASS
+F7: projective points 400; surface points 108; singular 0; twisted cubic 8
+F7: gradient expansion, eliminated polynomials, and Bezout identity PASS
+Finite enumerations are illustrative; geometry over the algebraic closure is proved in the text.
