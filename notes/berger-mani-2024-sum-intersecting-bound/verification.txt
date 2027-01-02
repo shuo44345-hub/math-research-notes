@@ -1,0 +1,9 @@
+Exact pair formula checks: 780
+Exceptional triple distribution: 3/8, 1/3, 5/24, 1/12
+High-triple probability laws: 91
+Orbit composition checks: 11696
+Exact subset checks: 4095 on [12]
+Four-element exceptional cases: 225
+All cell, phase and eigenvalue checks passed.
+All illustrative checks passed (exact arithmetic).
+Universal density bound: 4/13 < 8/25.
