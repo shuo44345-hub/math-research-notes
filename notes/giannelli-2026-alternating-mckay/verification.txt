@@ -1,0 +1,15 @@
+p= 3 a=2: self-cores= 2 paired-cores=  1 free=     8 fixed=   2 full=      9
+p= 5 a=2: self-cores= 4 paired-cores=  4 free=    36 fixed=   8 full=     80
+p= 5 a=3: self-cores= 4 paired-cores=  4 free=   124 fixed=  12 full=    260
+p= 5 a=4: self-cores= 4 paired-cores=  4 free=   368 fixed=  24 full=    760
+p= 7 a=2: self-cores= 6 paired-cores= 12 free=    96 fixed=  18 full=    420
+p= 7 a=3: self-cores= 6 paired-cores= 12 free=   408 fixed=  24 full=   1680
+p= 7 a=4: self-cores= 6 paired-cores= 12 free=  1440 fixed=  60 full=   5880
+p= 7 a=5: self-cores= 6 paired-cores= 12 free=  4602 fixed=  78 full=  18564
+p= 7 a=6: self-cores= 6 paired-cores= 12 free= 13488 fixed= 156 full=  54264
+p=11 a=4: self-cores=13 paired-cores= 63 free= 12376 fixed= 273 full= 121275
+p=11 a=5: self-cores=13 paired-cores= 63 free= 50882 fixed= 338 full= 494802
+p=13 a=5: self-cores=18 paired-cores=127 free=133074 fixed= 612 full=1882140
+ALL 12 EXCEPTIONAL DIGIT CASES PASS
+88 self-conjugate cores; 326 nonself-conjugate core pairs
+216902 free-orbit and 1605 fixed comparisons; 2580134 full comparisons
