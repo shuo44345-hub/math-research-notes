@@ -1,0 +1,12 @@
+2x2 nonzero minors, row-subset tests, nonunit determinants: 51984 155952 24528
+2x2 support-match cases, zero determinants: 56656 4672
+Rectangular/higher selected-minor subset tests: 17
+Exact cyclic group-ring Gram product identities: 384
+Exact block composition label and normalization identities: 64
+Exact squared Fourier coefficient identities, projection orders: 689 15
+Cyclotomic sine sums and exact midpoint checks: 276
+Exact comparison determinant polynomial: [0, -2, 4, 2, -4]
+Odd-homogenization exact signed-histogram examples: 6
+Prime-field diagonal completion rank examples: 4260
+Sharp pair coefficient grid checks: 49
+All finite checks passed; unbounded claims use the proofs.
