@@ -1,0 +1,8 @@
+quartic boundary expansion exact symbolic equality: 36 monomials
+exact factor closure samples: quadratic 1285; quartic 5397; final linear 257
+mixed signs, magnitudes 2 or 3: 87380 words; 413604 Fibonacci coefficients
+mixed signs including unit entries: 12926 words; 48678 Fibonacci coefficients
+same sign, adjacent absolute product >= 2: 15988 words; 62761 Fibonacci coefficients
+alternating signs, magnitudes 1,2,3: 59046 words; 287862 Fibonacci coefficients
+total sector checks (overlaps included): 175340 words; 812905 coefficients
+All exact checks passed.
