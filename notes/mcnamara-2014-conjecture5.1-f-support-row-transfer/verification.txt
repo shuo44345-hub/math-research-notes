@@ -1,0 +1,4 @@
+Binary words: valid parameter/word cases, unit moves, beyond balance, full swaps: 117576 284417 103734 34572
+Independent cell-poset support DP: comparisons, strict by lengths, large exterior, old triples: 1378 440 122 303
+Four-row family: exact overlap signatures h=1..100; direct support sizes (h, B_h, A_h): [(1, 17, 21), (2, 1169, 1365), (3, 65675, 74794)]
+All exact checks passed. Finite checks illustrate, not replace, the proof.
