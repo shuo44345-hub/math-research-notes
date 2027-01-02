@@ -1,0 +1,7 @@
+Degrees 4 through 20; exact rational eighth-grid samples.
+Singular-weight factorization coefficient checks: 136
+Phase convolution/recurrence and shifted identity checks: 136
+Distinct boundary parameter-degree cases: 255
+Simple-negative-root Sturm checks: 765
+Strict consecutive interlacing signed-chain checks: 255
+PASS (illustrative finite checks; all-degree proofs in proof.md)
