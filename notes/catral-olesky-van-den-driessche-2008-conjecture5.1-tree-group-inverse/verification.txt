@@ -1,0 +1,7 @@
+Tree instances: 314 with three assignments each, plus 2 witnesses
+Matrices with nonzero/zero maximum matching sum: 915 29
+Exact group-inverse entry comparisons: 51663
+Eligible odd-path entries and canceled residual sums: 19020 356
+Ordinary determinant and resolvent entry checks: 1888 103680
+Explicit residual cancellation witness and Delta=0 witness passed.
+All exact checks passed. Finite checks illustrate, not replace, the proof.
