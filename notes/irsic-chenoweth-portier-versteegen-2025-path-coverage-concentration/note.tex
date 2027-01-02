@@ -1,0 +1,747 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{Concentration of long-path coverage in uniform labeled
+trees}\label{concentration-of-long-path-coverage-in-uniform-labeled-trees}
+
+\textbf{A proof of Iršič Chenoweth--Portier--Versteegen, Conjecture
+5.2.}\\
+Research note, 2 January 2027. Independent internal review; not a claim
+of journal acceptance or external peer review.
+
+\subsection{1. Statement and prior work}\label{statement-and-prior-work}
+
+For a finite graph \(G\) and an integer \(\ell\ge1\), write
+\(W_\ell(G)\) for the maximum number of vertices covered by a family of
+pairwise vertex-disjoint paths in \(G\), each having at least \(\ell\)
+edges. The empty family is permitted. Thus a path of length \(L\) has
+\(L+1\) vertices. This is \(\operatorname{cov}_{\ell}(G)\) in the final
+journal article {[}1{]}, Sections 1 and 5.
+
+Let \(T_n\) be a uniformly chosen tree on \([n]=\{1,\ldots,n\}\). We
+prove:
+
+\textbf{Theorem 1.} For every sequence of positive integers
+\(\ell=\ell(n)=o(\sqrt n)\), \[
+\frac{\ell}{n}\,\mathbb E\left|W_\ell(T_n)-\mathbb E W_\ell(T_n)\right|\longrightarrow0.
+\] In particular, for each fixed \(\delta>0\), \[
+\mathbb P\left(\left|W_\ell(T_n)-\mathbb EW_\ell(T_n)\right|
+                    \ge \frac{\delta n}{\ell}\right)\longrightarrow0.
+\]
+
+The probability statement is precisely the conclusion of Conjecture 5.2
+of {[}1{]} (where the number of vertices is denoted by \(t\)). The
+expectation statement is a stronger mode of convergence on the same
+range. We do not consider a different packing problem with merely
+edge-disjoint paths.
+
+The prior result {[}1, Theorem 1.5 and Proposition 5.1{]} gives absolute
+constants \(C_1,C_2>0\) with \[
+\mathbb EW_\ell(T_n)\le C_1 n/\ell\qquad(1\le\ell\le n),
+\] and a matching-order lower bound for \(1\le\ell\le C_2\sqrt n\). We
+use the upper bound below. The authors prove concentration by
+Talagrand's inequality on the smaller range
+\(\ell=o((n/\log n)^{1/3})\), and explain why their method does not
+reach the conjectured range. The same choice of normalization is in
+general not concentrated at the critical scale \(\ell=\Theta(\sqrt n)\),
+as already noted in {[}1, immediately after Conjecture 5.2{]}. We make
+no new assertion about that scale.
+
+The proof below uses random deletion of a fixed number of edges. The
+resulting forest law, the Borel law for component sizes, and its
+conditional representation are classical; see {[}2, Lemma 3 (attributed
+there to Moon), Theorem 5, Propositions 6--7, and Section 4.1 (Pavlov's
+representation){]}, and {[}3{]}. Our contribution is the application to
+the growing-length packing statistic, using a bound on the loss from
+deleting selected edges, a branching-process second-moment bound, and
+controlled two-component marginals under the fixed-total-size
+conditioning. We give the forest and probability calculations
+explicitly.
+
+\subsection{2. Deleting edges}\label{deleting-edges}
+
+For the remainder, assume \(\ell=o(\sqrt n)\). It suffices to consider
+large \(n\), so \(1\le\ell\le n\). Choose \[
+c=\left\lfloor\frac{n^{3/4}}{\sqrt\ell}\right\rfloor,\qquad
+p=\frac cn,\qquad \lambda=1-p.
+\] Then \(c\to\infty\), \(p\to0\), \(p\sqrt n\to\infty\) and
+\(p\ell\to0\). In particular, \(1<c<n\) and \(0<\lambda<1\) for large
+\(n\).
+
+Given \(T_n\), delete a uniformly sampled subset of exactly \(c-1\) of
+its \(n-1\) edges. Let \(F_n\) be the resulting forest, and put \[
+W=W_\ell(T_n),\qquad Z=W_\ell(F_n).
+\] A path belongs to a single connected component, so the forest
+statistic is the sum of the component statistics.
+
+Fix one optimal packing in \(T_n\), using any deterministic tie-breaking
+rule. Upon deletion of an edge of one of its current paths, split the
+path and keep every resulting fragment of length at least \(\ell\). The
+two possible discarded fragments each have at most \(\ell\) vertices.
+Edges not in the current packing do not require discarding any vertices.
+Moreover, every edge used in the current fragmented packing comes from
+the original optimal packing. If \(J\) counts deleted edges belonging to
+the original packing, this procedure gives \[
+0\le W-Z\le 2\ell J.
+\] The original packing has at most \(W\) edges. Conditional on the
+tree, each edge is deleted with probability \((c-1)/(n-1)\), and hence
+\[
+\mathbb E(W-Z)
+\le 2\ell\frac{c-1}{n-1}\mathbb EW
+=O(c)=o(n/\ell).                                      \tag{1}
+\] The last two steps use {[}1, Theorem 1.5{]} and \(p\ell\to0\). This
+is a witness-sensitive use of the deletion bound, rather than charging
+every cut edge the full worst-case cost.
+
+\subsection{3. The cut forest and a conditioned branching-process
+law}\label{the-cut-forest-and-a-conditioned-branching-process-law}
+
+Write the components of \(F_n\) in independent uniformly random order,
+with sizes \(s_1,\ldots,s_c\). For any particular forest on \([n]\) with
+these sizes, the number of trees which contain all of its edges is \[
+n^{c-2}\prod_{i=1}^c s_i.                              \tag{2}
+\] Indeed, contract the components. Each tree \(H\) on the \(c\)
+component indices can be lifted to an extension of the forest in
+\(\prod_i s_i^{\deg_H(i)}\) ways, by choosing endpoints of the new
+edges. Summing over \(H\) by the Prüfer-code identity gives (2). For
+\(c=1\) the count is one. A tree containing the forest gives exactly one
+cut set which produces it.
+
+Consequently, the probability of a particular forest is proportional to
+\(\prod_i s_i\). After the components are independently ordered, the
+probability of their ordered size vector is proportional to \[
+\frac{n!}{\prod_i s_i!}\prod_{i=1}^c s_i^{s_i-2}
+                 \prod_{i=1}^c s_i
+       =n!\prod_{i=1}^c\frac{s_i^{s_i-1}}{s_i!}.
+                                                               \tag{3}
+\] Here the one-vertex tree count is interpreted as one. Conditional on
+the ordered sizes and the sets of labels in the components, the
+component trees are independent uniform labeled trees on their
+respective label sets. Since the statistic \(W_\ell\) does not depend on
+the labels, the same independence of their statistics holds conditional
+on sizes alone. These are the classical cut-forest laws of {[}2{]}.
+
+Let \(\mathcal T\) be a branching-process tree whose offspring numbers
+are independent Poisson random variables of mean \(\lambda=1-p\). Let
+\(S=|\mathcal T|\) be its total number of vertices. Its probability
+generating function \(B(z)=\mathbb E z^S\) satisfies \[
+B(z)=z\exp(\lambda(B(z)-1)).
+\] For \(r\) independent copies \(S_1,\ldots,S_r\), Lagrange inversion
+gives \[
+\begin{aligned}
+\mathbb P(S_1+\cdots+S_r=N)
+&=[z^N]B(z)^r\\
+&=\frac rN[z^{N-r}]\exp(\lambda N(z-1))\\
+&=\frac rN\frac{e^{-\lambda N}(\lambda N)^{N-r}}{(N-r)!},
+\qquad N\ge r\ge1 .
+\end{aligned}                                  \tag{4}
+\] The probability is zero for \(N<r\). In particular, \[
+\mathbb P(S=s)=\frac{e^{-\lambda s}(\lambda s)^{s-1}}{s!},
+\qquad s\ge1.                                         \tag{5}
+\] These are the Borel--Tanner and Borel formulae, respectively. Given a
+sum of \(c\) sizes equal to \(n\), the exponential and \(\lambda\)
+factors in the product of (5) cancel as common factors. Equation (3) is
+thus exactly the law of \((S_1,\ldots,S_c)\) conditioned on
+\(S_1+\cdots+S_c=n\).
+
+For completeness, conditional on \(S=s\), the Poisson branching-process
+tree, after uniform labeling, is a uniform rooted labeled tree. To see
+this, view the offspring trees in order. A plane rooted tree with \(s\)
+vertices and child counts \(d_v\) has probability \[
+e^{-\lambda s}\lambda^{s-1}\prod_v (d_v!)^{-1}.
+\] After assigning uniformly random distinct labels, a given rooted
+labeled tree can be ordered in \(\prod_v d_v!\) ways. Summing these
+probabilities therefore cancels the factorials and gives the same mass
+for every rooted labeled tree of size \(s\). Forgetting its root gives a
+uniform (unrooted) labeled tree. Thus not just the size vector but also
+its packing statistics have the following exact description.
+
+Let \((S_i,Y_i)\), \(1\le i\le c\), be independent copies of \((S,Y)\),
+where \[
+Y=W_\ell(\mathcal T).
+\] Denoting the event \(\mathcal E=\{\sum_{i=1}^c S_i=n\}\), we have \[
+Z\ \stackrel{\mathrm d}{=}\ \left(\sum_{i=1}^cY_i\ \bigg|\ \mathcal E\right).
+                                                               \tag{6}
+\] Both \(p\) and the law of the mark \(Y\) may vary with \(n\).
+
+\subsection{4. Moments of an unconditioned packing
+mark}\label{moments-of-an-unconditioned-packing-mark}
+
+We next prove the uniform bounds \[
+\mathbb EY=O(1/(p\ell)),\qquad
+\mathbb EY^2=O(1/(p^3\ell^2)),                            \tag{7}
+\] when \(p\ell\le1\). These estimates are for the
+\textbf{unconditioned} Poisson branching process. No uniform
+conditional-on-size height tail or conditional packing variance estimate
+is needed.
+
+For an arbitrary rooted tree, let \(h=\lfloor\ell/4\rfloor\), and let
+\(X\) be the number of its vertices whose descendant subtree has height
+at least \(h\) (height measured in edges). Consider any path with
+\(L\ge\ell\) edges. At its least common ancestor the path splits into
+two arms of lengths \(a,b\ge0\), \(a+b=L\), each directed away from that
+ancestor. The ancestor itself has a descending arm of length at least
+\(L/2\ge h\). Along either arm, at most \(h\) vertices can lack a
+descendant at distance \(h\) on that arm. Thus at least
+\(L+1-2h\ge (L+1)/2\) of the path's vertices are counted by \(X\). For
+\(h=0\) every vertex is counted. As the paths in a packing have disjoint
+vertex sets, we obtain the deterministic inequality \[
+W_\ell(\mathcal T)\le 2X.                               \tag{8}
+\]
+
+Let \(q_j\) denote the probability that a Poisson(\(\lambda\))
+branching-process tree has height at least \(j\). The offspring
+recursion gives \[
+q_0=1,\qquad q_{j+1}=1-e^{-\lambda q_j}
+              \le q_j-\frac{q_j^2}{3}.
+\] For the inequality, use \(\lambda\le1\) and, for \(0\le x\le1\), the
+bound \(e^{-x}\ge1-x+x^2/3\). Taking reciprocals gives
+\(1/q_{j+1}\ge 1/q_j+1/3\), so \(q_j\le3/(j+3)\) (the bound also holds
+if a probability vanishes). In particular \(q=q_h=O(1/\ell)\), including
+\(h=0\).
+
+Let \(D\) be the root offspring count, \(X_i\) the tall-fringe counts in
+its child subtrees, and \(A\) the indicator that the root has height at
+least \(h\). The decomposition \[
+X=A+\sum_{i=1}^{D}X_i
+\] does not require \(A\) to be independent of the child subtrees. The
+moments are finite because \(X\le S\) and \(\lambda<1\). The elementary
+moments of total progeny are \[
+\mathbb ES=\frac1p,\qquad \mathbb ES^2=\frac1{p^3}.
+                                                               \tag{9}
+\] For example, the recursion \(S=1+\sum_{i=1}^{D}S_i\) gives
+\(\mathbb ES=1+\lambda\mathbb ES\). Squaring and using
+\(\mathbb ED(D-1)=\lambda^2\) gives \[
+p\,\mathbb ES^2=1+2\lambda\mathbb ES+\lambda^2(\mathbb ES)^2
+               =p^{-2}.
+\] The use of these moments is justified first for generation-truncated
+trees, whose means and second moments are bounded by the right-hand
+solutions, and then by monotone convergence.
+
+Taking expectations and squaring the decomposition of \(X\) now yields
+\[
+\begin{aligned}
+\mathbb EX&=\frac q p,\\
+p\,\mathbb EX^2
+ &=q+2\mathbb E\left[A\sum_{i=1}^D X_i\right]
+                         +\lambda^2(\mathbb EX)^2\\
+ &\le q+2\lambda\mathbb EX+\lambda^2(\mathbb EX)^2.
+\end{aligned}
+\] Here \(A\le1\), the \(X_i\) are independent conditional on \(D\), and
+are independent of \(D\) before forming \(A\). Using \(q=O(1/\ell)\) and
+\(p\ell\le1\) gives \[
+\mathbb EX^2=O\left(\frac1{p\ell}
+                  +\frac1{p^2\ell}+\frac1{p^3\ell^2}\right)
+            =O(1/(p^3\ell^2)).
+\] Together with (8) this proves (7).
+
+We also need a weighted tail bound on the component size. With \(K>0\),
+Markov's inequality from (9) and Cauchy--Schwarz from (7) give \[
+\begin{aligned}
+\mathbb P(S>K/p^2)&\le p/K,\\
+\mathbb E\left[Y\,\mathbf1_{\{S>K/p^2\}}\right]
+   &\le \sqrt{\mathbb EY^2\ \mathbb P(S>K/p^2)}
+     =O(1/(p\ell\sqrt K)).
+\end{aligned}                                                    \tag{10}
+\] The constants in (7) and (10) are absolute.
+
+\subsection{5. Controlling the fixed-total-size
+conditioning}\label{controlling-the-fixed-total-size-conditioning}
+
+We show that the conditioning in (6) changes the first and mixed second
+moments by quantities negligible on the scales in (7). We will use only
+the exact distribution (4) and elementary Poisson estimates.
+
+For \(j\in\{1,2\}\) and a possible sum \(s\) of the first \(j\) sizes,
+set \[
+R_j(s)=
+\frac{\mathbb P(S_{j+1}+\cdots+S_c=n-s)}
+     {\mathbb P(S_1+\cdots+S_c=n)}.
+\] Write \(N=n-s\), \(r=c-j\), and \(m=N-r\). When \(N<r\), set
+\(R_j(s)=0\). Otherwise (4), with \(p=c/n\) and \(\lambda=1-p\), gives
+\[
+R_j(s)
+=\frac{r/N}{p}\,
+    \frac{\pi_{\lambda N}(m)}{\pi_{\lambda n}(\lambda n)},
+\qquad
+\pi_\mu(k)=e^{-\mu}\mu^k/k! .                             \tag{11}
+\] The denominator index \(\lambda n=n-c\) is a positive integer for
+large \(n\).
+
+We claim \[
+\sup_s R_j(s)=O(1),\qquad
+\sup_{j\le s\le K/p^2}|R_j(s)-1|\longrightarrow0
+\quad\text{for each fixed }K>0.                         \tag{12}
+\] All bounds refer to \(n\to\infty\) and hold for both \(j=1,2\).
+
+By Stirling's formula, \[
+\pi_{\lambda n}(\lambda n)
+   \sim\frac1{\sqrt{2\pi\lambda n}},
+\] which is of order \(n^{-1/2}\) because \(p\to0\). For \(N\ge n/2\),
+\(\pi_{\lambda N}(m)\le C/\sqrt N\) uniformly in \(m\). This follows
+from the Poisson mass ratio \(\pi_\mu(k+1)/\pi_\mu(k)=\mu/(k+1)\) and
+Stirling at a maximizing integer. The factor \((r/N)/p\) is at most
+\(n/N\le2\), proving the first bound in this case.
+
+When \(r\le N<n/2\), the deviation from the Poisson mean satisfies \[
+\lambda N-m = r-pN \ge c/3
+\] for large \(n\). If \(m\ge\lambda N/2\), Stirling's formula implies
+\[
+\pi_{\lambda N}(m)
+\le \frac{C}{\sqrt N}
+     \exp\left(-\frac{(r-pN)^2}{2\lambda N}\right).
+\] Indeed, for \(0<m\le\mu\) the exponent in the Stirling expression for
+\(\pi_\mu(m)\) is the negative of \[
+I_\mu(m)=\mu-m+m\log(m/\mu)\ge\frac{(\mu-m)^2}{2\mu};
+\] the inequality follows from integrating the derivative of
+\((1-u)\log(1-u)+u\) for \(u=(\mu-m)/\mu\). The condition
+\(m\ge\lambda N/2\) ensures the square-root prefactor is
+\(O(N^{-1/2})\). Recalling (11), we get \[
+R_j(s)\le C(n/N)^{3/2}\exp(-a c^2/N)
+\] with an absolute \(a>0\). This is uniformly bounded:
+\(c^2/n\to\infty\), so for all large \(n\) the expression is bounded by
+\(C x^{3/2}e^{-a x}\) with \(x=n/N\ge2\).
+
+If instead \(m<\lambda N/2\) (including \(m=0\)), the Poisson lower-tail
+bound gives \(\pi_{\lambda N}(m)\le e^{-\lambda N/8}\). This follows by
+the exponential Markov inequality, or the same lower-tail rate
+inequality. Here \(N\ge r=c-j\), so (11) is at most
+\(C n^{3/2}e^{-a'(c-j)}\) for a fixed \(a'>0\), tending to zero because
+\(c/\sqrt n\to\infty\). This completes the uniform upper bound.
+
+For the convergence to one, suppose \(s\le K/p^2\) with \(K\) fixed.
+Since \(np^2\to\infty\), we have \(N/n\to1\) uniformly, and therefore
+\((r/N)/p=(1-j/c)n/N\to1\). In addition, \[
+m-\lambda N=j-ps,\qquad |j-ps|\le j+K/p=o(\sqrt N).
+\] Stirling's formula at such a central deviation gives \[
+\pi_{\lambda N}(m)=\frac{1+o(1)}{\sqrt{2\pi\lambda N}}
+\] uniformly. In detail, \(m/(\lambda N)\to1\), the square-root
+prefactor is asymptotic to \((2\pi\lambda N)^{-1/2}\), and
+\(I_{\lambda N}(m)=O((m-\lambda N)^2/N)=o(1)\) by the Taylor expansion
+of \(u\log u-u+1\) near \(1\). Both \(m\) and \(\lambda N\) tend to
+infinity uniformly. The ratio of Poisson masses in (11) therefore tends
+to one, proving (12).
+
+\subsection{6. Conditional variance and
+conclusion}\label{conditional-variance-and-conclusion}
+
+Write \(\mathbb E_*[\cdot]=\mathbb E[\cdot\mid\mathcal E]\) and
+\(\mu_Y=\mathbb EY\). Independence of the component marks before
+conditioning gives \[
+\begin{aligned}
+\mathbb E_*Y_1&=\mathbb E[Y_1 R_1(S_1)],\\
+\mathbb E_*Y_1^2&=\mathbb E[Y_1^2R_1(S_1)],\\
+\mathbb E_*(Y_1Y_2)&=\mathbb E[Y_1Y_2R_2(S_1+S_2)].
+\end{aligned}                                                   \tag{13}
+\] These identities are valid even when a mark depends on more than its
+component size, since the other components are independent of the entire
+marked components in the numerator.
+
+Using the uniform bound in (12) and (7) gives immediately \[
+\mathbb E_*Y_1^2=O(1/(p^3\ell^2)).
+                                                               \tag{14}
+\] To handle the first identity in (13), split into \(S_1\le K/p^2\) and
+its complement. On the first event, (12) gives a uniform \(o(1)\) error
+multiplying \(\mathbb EY_1=O(1/(p\ell))\). On the complement, (10) and
+the boundedness of \(R_1\) give an error \(O(1/(p\ell\sqrt K))\). First
+let \(n\to\infty\) with \(K\) fixed, then take \(K\to\infty\). We obtain
+\[
+\mathbb E_*Y_1=\mu_Y+o(1/(p\ell)).
+                                                               \tag{15}
+\]
+
+For the last identity of (13), use the event that both \(S_1\) and
+\(S_2\) are at most \(K/p^2\). Their sum is then at most \(2K/p^2\), so
+(12) applies with \(2K\). The error on this event is
+\(o(1)(\mathbb EY)^2\). Independence and (10) bound the product-weighted
+complement by \[
+\begin{aligned}
+&\mathbb E\left[Y_1Y_2\mathbf1_{\{S_1>K/p^2\ \text{or}\ S_2>K/p^2\}}\right]\\
+&\qquad\le 2\mu_Y\mathbb E[Y\,\mathbf1_{\{S>K/p^2\}}]
+=O(1/(p^2\ell^2\sqrt K)).
+\end{aligned}
+\] Using the uniform bound on \(R_2\) and again sending \(n\) to
+infinity before \(K\), we conclude \[
+\mathbb E_*(Y_1Y_2)=\mu_Y^2+o(1/(p^2\ell^2)).
+                                                               \tag{16}
+\] By (7) and (15), \((\mathbb E_*Y_1)^2=\mu_Y^2+o(1/(p^2\ell^2))\).
+Combining (14)--(16), exchangeability and (6), we have \[
+\begin{aligned}
+\operatorname{Var}(Z)
+ &=c\big(\mathbb E_*Y_1^2-(\mathbb E_*Y_1)^2\big)\\
+ &\quad+c(c-1)\big(\mathbb E_*(Y_1Y_2)-(\mathbb E_*Y_1)^2\big)\\
+ &=O\left(\frac{c}{p^3\ell^2}\right)
+    +o\left(\frac{c^2}{p^2\ell^2}\right)\\
+ &=O\left(\frac{n}{p^2\ell^2}\right)
+    +o\left(\frac{n^2}{\ell^2}\right)
+  =o\left(\frac{n^2}{\ell^2}\right).
+\end{aligned}
+\] In the third line, the variance of a single mark is bounded as
+indicated, and the covariance term is bounded in absolute value. The
+final equality uses \(np^2\to\infty\).
+
+It remains to pass from the cut forest back to the original tree. The
+expectations in the joint cut experiment satisfy \[
+|\mathbb E W-\mathbb E Z|=\mathbb E(W-Z),
+\] because \(Z\le W\). Equation (1), the triangle inequality and
+Cauchy--Schwarz give \[
+\begin{aligned}
+\mathbb E|W-\mathbb EW|
+&\le \mathbb E(W-Z)+\mathbb E|Z-\mathbb EZ|
+                  +|\mathbb EZ-\mathbb EW|\\
+&\le 2\mathbb E(W-Z)+\sqrt{\operatorname{Var}(Z)}
+ =o(n/\ell).
+\end{aligned}
+\] The distribution of \(W\) is unchanged by adding the random cut
+experiment. This proves Theorem 1. Markov's inequality applied to the
+last display proves the original probability statement for every
+\(\delta>0\).
+
+\subsection{7. Scope, reproducibility and
+references}\label{scope-reproducibility-and-references}
+
+The complete mathematical argument is in Sections 2--6. The only prior
+packing estimate used is the upper first-moment bound from {[}1, Theorem
+1.5{]}. In particular, neither a Talagrand estimate outside its
+established range nor an asymptotic conditional central limit theorem
+has been assumed. The classical forest-size conditioning {[}2--3{]} is
+used with two explicitly controlled marginals and with moments of the
+growing-length mark itself. This is a proof of Conjecture 5.2 as printed
+in the final version of {[}1{]}; it is not a result about every related
+random-graph question in that paper.
+
+A bounded search of current scholarly sources for the exact conjecture,
+its long-path statistic, and the cut-forest approach, together with a
+bounded public GitHub search, found no earlier proof of this exact
+conclusion. This is a record of the checks made, not an assertion of
+absolute priority.
+
+The companion standard-library Python program exhaustively checks small
+labeled trees, all their edge-cut subsets, exact optimal path-packing
+values and deletion losses, and the deterministic tall-fringe
+inequality. It also verifies the weighted forest extension count, the
+Borel size-multiset law, and Borel--Tanner coefficient arithmetic. These
+finite checks illustrate the identities and inequalities; they are not a
+computational substitute for the unbounded asymptotic proof.
+
+\textbf{References.}
+
+{[}1{]} Vesna Iršič Chenoweth, Julien Portier and Leo Versteegen,
+\emph{Packing Paths in Sparse Random Graphs}, Random Structures \&
+Algorithms \textbf{67}(1) (2025), e70022. DOI:
+\href{https://doi.org/10.1002/rsa.70022}{10.1002/rsa.70022}. Final
+journal text:
+\href{https://onlinelibrary.wiley.com/doi/full/10.1002/rsa.70022}{publisher
+full article}, Section 1, Theorem 1.5 and Section 5, Proposition 5.1 and
+Conjecture 5.2. The final text uses vertex-disjoint paths.
+
+{[}2{]} Jim Pitman, \emph{Coalescent Random Forests}, Journal of
+Combinatorial Theory, Series A \textbf{85}(2) (1999), 165--193. DOI:
+\href{https://doi.org/10.1006/jcta.1998.2919}{10.1006/jcta.1998.2919}.
+\href{https://www.stat.berkeley.edu/~pitman/457.pdf}{Author's full PDF}:
+Lemma 3 (p.~167), Theorem 5 (p.~169), Propositions 6--7 (p.~173),
+Section 4.1 (p.~174).
+
+{[}3{]} Yu. L. Pavlov, \emph{Limit theorems for the number of trees of a
+given size in a random forest}, Mathematics of the USSR-Sbornik
+\textbf{32}(3) (1977), 335--345. DOI:
+\href{https://doi.org/10.1070/SM1977v032n03ABEH002390}{10.1070/SM1977v032n03ABEH002390}.
+See also the attribution and conditional Borel formulation in {[}2,
+Section 4.1{]}.
+
+\subsection{Appendix. Exact finite
+checks}\label{appendix.-exact-finite-checks}
+
+Run the following code using Python 3.10 or later (no third-party
+packages). It is also provided as the separate file verify.py.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact small{-}instance checks; not a substitute for the asymptotic proof."""}
+\ImportTok{from}\NormalTok{ collections }\ImportTok{import}\NormalTok{ Counter}
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction}
+\ImportTok{from}\NormalTok{ functools }\ImportTok{import}\NormalTok{ lru\_cache}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ product}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ comb, factorial, prod}
+
+
+\KeywordTok{def}\NormalTok{ prufer\_tree(n, code):}
+\NormalTok{    deg }\OperatorTok{=}\NormalTok{ [}\DecValTok{1}\NormalTok{] }\OperatorTok{*}\NormalTok{ n}
+    \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ code:}
+\NormalTok{        deg[v] }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{    edges }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ code:}
+\NormalTok{        u }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ deg[i] }\OperatorTok{==} \DecValTok{1}\NormalTok{)}
+\NormalTok{        edges.append(}\BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{((u, v))))}
+\NormalTok{        deg[u] }\OperatorTok{{-}=} \DecValTok{1}
+\NormalTok{        deg[v] }\OperatorTok{{-}=} \DecValTok{1}
+\NormalTok{    edges.append(}\BuiltInTok{tuple}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ deg[i] }\OperatorTok{==} \DecValTok{1}\NormalTok{))}
+    \ControlFlowTok{return} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(edges))}
+
+
+\KeywordTok{def}\NormalTok{ adjacency(n, edges):}
+\NormalTok{    adj }\OperatorTok{=}\NormalTok{ [[] }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+    \ControlFlowTok{for}\NormalTok{ i, (u, v) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(edges):}
+\NormalTok{        adj[u].append((v, i))}
+\NormalTok{        adj[v].append((u, i))}
+    \ControlFlowTok{return}\NormalTok{ adj}
+
+
+\KeywordTok{def}\NormalTok{ all\_paths(n, edges):}
+\NormalTok{    adj }\OperatorTok{=}\NormalTok{ adjacency(n, edges)}
+\NormalTok{    out }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{        todo }\OperatorTok{=}\NormalTok{ [(a, }\OperatorTok{{-}}\DecValTok{1}\NormalTok{, }\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ a, }\DecValTok{0}\NormalTok{)]}
+        \ControlFlowTok{while}\NormalTok{ todo:}
+\NormalTok{            v, parent, vs, es }\OperatorTok{=}\NormalTok{ todo.pop()}
+            \ControlFlowTok{if}\NormalTok{ a }\OperatorTok{\textless{}}\NormalTok{ v:}
+\NormalTok{                out.append((vs, es))}
+            \ControlFlowTok{for}\NormalTok{ w, i }\KeywordTok{in}\NormalTok{ adj[v]:}
+                \ControlFlowTok{if}\NormalTok{ w }\OperatorTok{!=}\NormalTok{ parent:}
+\NormalTok{                    todo.append((w, v, vs }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ w), es }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ i)))}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(out) }\OperatorTok{==}\NormalTok{ comb(n, }\DecValTok{2}\NormalTok{)}
+    \ControlFlowTok{return}\NormalTok{ out}
+
+
+\KeywordTok{def}\NormalTok{ best(n, paths, ell, cut):}
+\NormalTok{    candidates }\OperatorTok{=}\NormalTok{ [(vs, es) }\ControlFlowTok{for}\NormalTok{ vs, es }\KeywordTok{in}\NormalTok{ paths}
+                  \ControlFlowTok{if}\NormalTok{ es.bit\_count() }\OperatorTok{\textgreater{}=}\NormalTok{ ell }\KeywordTok{and} \KeywordTok{not}\NormalTok{ es }\OperatorTok{\&}\NormalTok{ cut]}
+\NormalTok{    groups }\OperatorTok{=}\NormalTok{ [[(vs, es) }\ControlFlowTok{for}\NormalTok{ vs, es }\KeywordTok{in}\NormalTok{ candidates }\ControlFlowTok{if}\NormalTok{ vs }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{]}
+              \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+
+    \AttributeTok{@lru\_cache}\NormalTok{(}\VariableTok{None}\NormalTok{)}
+    \KeywordTok{def}\NormalTok{ rec(left):}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ left:}
+            \ControlFlowTok{return}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{0}\NormalTok{)}
+\NormalTok{        b }\OperatorTok{=}\NormalTok{ left }\OperatorTok{\&} \OperatorTok{{-}}\NormalTok{left}
+\NormalTok{        i }\OperatorTok{=}\NormalTok{ b.bit\_length() }\OperatorTok{{-}} \DecValTok{1}
+\NormalTok{        ans }\OperatorTok{=}\NormalTok{ rec(left }\OperatorTok{\^{}}\NormalTok{ b)}
+        \ControlFlowTok{for}\NormalTok{ vs, es }\KeywordTok{in}\NormalTok{ groups[i]:}
+            \ControlFlowTok{if}\NormalTok{ left }\OperatorTok{\&}\NormalTok{ vs }\OperatorTok{==}\NormalTok{ vs:}
+\NormalTok{                val, used }\OperatorTok{=}\NormalTok{ rec(left }\OperatorTok{\^{}}\NormalTok{ vs)}
+\NormalTok{                alt }\OperatorTok{=}\NormalTok{ (val }\OperatorTok{+}\NormalTok{ vs.bit\_count(), used }\OperatorTok{|}\NormalTok{ es)}
+\NormalTok{                ans }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(ans, alt)}
+        \ControlFlowTok{return}\NormalTok{ ans}
+
+    \ControlFlowTok{return}\NormalTok{ rec((}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ n) }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ heights(n, edges, root):}
+\NormalTok{    adj }\OperatorTok{=}\NormalTok{ adjacency(n, edges)}
+\NormalTok{    result }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*}\NormalTok{ n}
+
+    \KeywordTok{def}\NormalTok{ go(v, parent):}
+\NormalTok{        result[v] }\OperatorTok{=} \BuiltInTok{max}\NormalTok{((}\DecValTok{1} \OperatorTok{+}\NormalTok{ go(w, v) }\ControlFlowTok{for}\NormalTok{ w, \_ }\KeywordTok{in}\NormalTok{ adj[v]}
+                         \ControlFlowTok{if}\NormalTok{ w }\OperatorTok{!=}\NormalTok{ parent), default}\OperatorTok{=}\DecValTok{0}\NormalTok{)}
+        \ControlFlowTok{return}\NormalTok{ result[v]}
+
+\NormalTok{    go(root, }\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{return}\NormalTok{ result}
+
+
+\KeywordTok{def}\NormalTok{ sizes(n, edges):}
+\NormalTok{    adj }\OperatorTok{=}\NormalTok{ adjacency(n, edges)}
+\NormalTok{    unseen }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(n))}
+\NormalTok{    parts }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{while}\NormalTok{ unseen:}
+\NormalTok{        todo }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{min}\NormalTok{(unseen)]}
+\NormalTok{        unseen.remove(todo[}\DecValTok{0}\NormalTok{])}
+\NormalTok{        k }\OperatorTok{=} \DecValTok{0}
+        \ControlFlowTok{while}\NormalTok{ todo:}
+\NormalTok{            v }\OperatorTok{=}\NormalTok{ todo.pop()}
+\NormalTok{            k }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{for}\NormalTok{ w, \_ }\KeywordTok{in}\NormalTok{ adj[v]:}
+                \ControlFlowTok{if}\NormalTok{ w }\KeywordTok{in}\NormalTok{ unseen:}
+\NormalTok{                    unseen.remove(w)}
+\NormalTok{                    todo.append(w)}
+\NormalTok{        parts.append(k)}
+    \ControlFlowTok{return} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(parts))}
+
+
+\KeywordTok{def}\NormalTok{ weight(s):}
+    \ControlFlowTok{return}\NormalTok{ Fraction(s }\OperatorTok{**}\NormalTok{ (s }\OperatorTok{{-}} \DecValTok{1}\NormalTok{), factorial(s))}
+
+
+\KeywordTok{def}\NormalTok{ power(n, r):}
+    \CommentTok{\# coefficient of z\^{}n in (sum\_\{s\textgreater{}=1\} weight(s) z\^{}s)\^{}r}
+    \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ r:}
+        \ControlFlowTok{return}\NormalTok{ Fraction(}\BuiltInTok{int}\NormalTok{(n }\OperatorTok{==} \DecValTok{0}\NormalTok{))}
+    \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{\textless{}}\NormalTok{ r:}
+        \ControlFlowTok{return}\NormalTok{ Fraction(}\DecValTok{0}\NormalTok{)}
+    \ControlFlowTok{return}\NormalTok{ Fraction(r }\OperatorTok{*}\NormalTok{ n }\OperatorTok{**} \BuiltInTok{max}\NormalTok{(n}\OperatorTok{{-}}\NormalTok{r}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, }\DecValTok{0}\NormalTok{),}
+\NormalTok{                    factorial(n}\OperatorTok{{-}}\NormalTok{r) }\OperatorTok{*}\NormalTok{ (n }\ControlFlowTok{if}\NormalTok{ n }\OperatorTok{==}\NormalTok{ r }\ControlFlowTok{else} \DecValTok{1}\NormalTok{))}
+
+
+\KeywordTok{def}\NormalTok{ check\_series(N}\OperatorTok{=}\DecValTok{20}\NormalTok{):}
+\NormalTok{    prev }\OperatorTok{=}\NormalTok{ [Fraction(}\DecValTok{1}\NormalTok{)] }\OperatorTok{+}\NormalTok{ [Fraction(}\DecValTok{0}\NormalTok{)] }\OperatorTok{*}\NormalTok{ N}
+\NormalTok{    checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, N }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+\NormalTok{        cur }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{((prev[n}\OperatorTok{{-}}\NormalTok{s] }\OperatorTok{*}\NormalTok{ weight(s) }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, n}\OperatorTok{+}\DecValTok{1}\NormalTok{)),}
+\NormalTok{                   Fraction(}\DecValTok{0}\NormalTok{)) }\ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(N }\OperatorTok{+} \DecValTok{1}\NormalTok{)]}
+        \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(N }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+            \ControlFlowTok{assert}\NormalTok{ cur[n] }\OperatorTok{==}\NormalTok{ power(n, r)}
+\NormalTok{            checks }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{        prev }\OperatorTok{=}\NormalTok{ cur}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Borel{-}Tanner coefficient identities:"}\NormalTok{, checks)}
+
+
+\KeywordTok{def}\NormalTok{ check\_trees(max\_n}\OperatorTok{=}\DecValTok{6}\NormalTok{):}
+\NormalTok{    trees }\OperatorTok{=}\NormalTok{ cut\_pairs }\OperatorTok{=}\NormalTok{ packing\_checks }\OperatorTok{=}\NormalTok{ tall\_checks }\OperatorTok{=}\NormalTok{ forest\_checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{, max\_n }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+\NormalTok{        forests }\OperatorTok{=}\NormalTok{ Counter()}
+        \ControlFlowTok{for}\NormalTok{ code }\KeywordTok{in}\NormalTok{ product(}\BuiltInTok{range}\NormalTok{(n), repeat}\OperatorTok{=}\NormalTok{n}\OperatorTok{{-}}\DecValTok{2}\NormalTok{):}
+\NormalTok{            edges }\OperatorTok{=}\NormalTok{ prufer\_tree(n, code)}
+\NormalTok{            paths }\OperatorTok{=}\NormalTok{ all\_paths(n, edges)}
+\NormalTok{            trees }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{            opt }\OperatorTok{=}\NormalTok{ [}\VariableTok{None}\NormalTok{] }\OperatorTok{+}\NormalTok{ [best(n, paths, ell, }\DecValTok{0}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ ell }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, n}\OperatorTok{+}\DecValTok{1}\NormalTok{)]}
+            \ControlFlowTok{for}\NormalTok{ root }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{                hs }\OperatorTok{=}\NormalTok{ heights(n, edges, root)}
+                \ControlFlowTok{for}\NormalTok{ ell }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, n}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+                    \ControlFlowTok{assert}\NormalTok{ opt[ell][}\DecValTok{0}\NormalTok{] }\OperatorTok{\textless{}=} \DecValTok{2} \OperatorTok{*} \BuiltInTok{sum}\NormalTok{(h }\OperatorTok{\textgreater{}=}\NormalTok{ ell}\OperatorTok{//}\DecValTok{4} \ControlFlowTok{for}\NormalTok{ h }\KeywordTok{in}\NormalTok{ hs)}
+\NormalTok{                    tall\_checks }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{for}\NormalTok{ cut }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (n}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)):}
+\NormalTok{                remaining }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(e }\ControlFlowTok{for}\NormalTok{ i,e }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(edges) }\ControlFlowTok{if} \KeywordTok{not}\NormalTok{ cut }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{)}
+\NormalTok{                forests[remaining] }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{                cut\_pairs }\OperatorTok{+=} \DecValTok{1}
+                \ControlFlowTok{for}\NormalTok{ ell }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, n}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+\NormalTok{                    val, used }\OperatorTok{=}\NormalTok{ opt[ell]}
+\NormalTok{                    z, \_ }\OperatorTok{=}\NormalTok{ best(n, paths, ell, cut)}
+                    \ControlFlowTok{assert} \DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ val}\OperatorTok{{-}}\NormalTok{z }\OperatorTok{\textless{}=} \DecValTok{2}\OperatorTok{*}\NormalTok{ell}\OperatorTok{*}\NormalTok{(used }\OperatorTok{\&}\NormalTok{ cut).bit\_count()}
+\NormalTok{                    packing\_checks }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{        hist }\OperatorTok{=}\NormalTok{ Counter()}
+        \ControlFlowTok{for}\NormalTok{ es, multiplicity }\KeywordTok{in}\NormalTok{ forests.items():}
+\NormalTok{            ss }\OperatorTok{=}\NormalTok{ sizes(n, es)}
+\NormalTok{            r }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(ss)}
+\NormalTok{            expected }\OperatorTok{=} \DecValTok{1} \ControlFlowTok{if}\NormalTok{ r }\OperatorTok{==} \DecValTok{1} \ControlFlowTok{else}\NormalTok{ n}\OperatorTok{**}\NormalTok{(r}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}\OperatorTok{*}\NormalTok{prod(ss)}
+            \ControlFlowTok{assert}\NormalTok{ multiplicity }\OperatorTok{==}\NormalTok{ expected}
+\NormalTok{            hist[ss] }\OperatorTok{+=}\NormalTok{ multiplicity}
+\NormalTok{            forest\_checks }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{for}\NormalTok{ ss, count }\KeywordTok{in}\NormalTok{ hist.items():}
+\NormalTok{            r }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(ss)}
+\NormalTok{            orders }\OperatorTok{=}\NormalTok{ factorial(r)}\OperatorTok{//}\NormalTok{prod(factorial(v) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ Counter(ss).values())}
+\NormalTok{            prob }\OperatorTok{=}\NormalTok{ Fraction(count, n}\OperatorTok{**}\NormalTok{(n}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}\OperatorTok{*}\NormalTok{comb(n}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, r}\OperatorTok{{-}}\DecValTok{1}\NormalTok{))}
+            \ControlFlowTok{assert}\NormalTok{ prob }\OperatorTok{==}\NormalTok{ orders}\OperatorTok{*}\NormalTok{prod(weight(s) }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ ss)}\OperatorTok{/}\NormalTok{power(n, r)}
+        \BuiltInTok{print}\NormalTok{(}\StringTok{"n ="}\NormalTok{, n, }\StringTok{"distinct forests ="}\NormalTok{, }\BuiltInTok{len}\NormalTok{(forests),}
+              \StringTok{"size multisets ="}\NormalTok{, }\BuiltInTok{len}\NormalTok{(hist))}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Pruefer trees:"}\NormalTok{, trees, }\StringTok{"tree/cut pairs:"}\NormalTok{, cut\_pairs)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Optimal{-}packing cut checks:"}\NormalTok{, packing\_checks)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Rooted tall{-}fringe checks:"}\NormalTok{, tall\_checks)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Forest completion checks:"}\NormalTok{, forest\_checks)}
+
+
+\KeywordTok{def}\NormalTok{ check\_long\_paths():}
+\NormalTok{    checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ L }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{101}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ ell }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, L}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+\NormalTok{            h }\OperatorTok{=}\NormalTok{ ell}\OperatorTok{//}\DecValTok{4}
+            \ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(L}\OperatorTok{+}\DecValTok{1}\NormalTok{):}
+\NormalTok{                b }\OperatorTok{=}\NormalTok{ L}\OperatorTok{{-}}\NormalTok{a}
+\NormalTok{                tall }\OperatorTok{=} \DecValTok{1} \OperatorTok{+} \BuiltInTok{max}\NormalTok{(}\DecValTok{0}\NormalTok{,a}\OperatorTok{{-}}\NormalTok{h) }\OperatorTok{+} \BuiltInTok{max}\NormalTok{(}\DecValTok{0}\NormalTok{,b}\OperatorTok{{-}}\NormalTok{h)}
+                \ControlFlowTok{assert} \DecValTok{2}\OperatorTok{*}\NormalTok{tall }\OperatorTok{\textgreater{}=}\NormalTok{ L}\OperatorTok{+}\DecValTok{1}
+\NormalTok{                checks }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Long{-}path arm arithmetic checks:"}\NormalTok{, checks)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    check\_series()}
+\NormalTok{    check\_trees()}
+\NormalTok{    check\_long\_paths()}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All exact finite checks passed."}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

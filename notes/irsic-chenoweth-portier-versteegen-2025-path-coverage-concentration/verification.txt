@@ -1,0 +1,12 @@
+Borel-Tanner coefficient identities: 420
+n = 2 distinct forests = 2 size multisets = 2
+n = 3 distinct forests = 7 size multisets = 3
+n = 4 distinct forests = 38 size multisets = 5
+n = 5 distinct forests = 291 size multisets = 7
+n = 6 distinct forests = 2932 size multisets = 11
+Pruefer trees: 1441 tree/cut pairs: 43614
+Optimal-packing cut checks: 259384
+Rooted tall-fringe checks: 50068
+Forest completion checks: 3270
+Long-path arm arithmetic checks: 343400
+All exact finite checks passed.
