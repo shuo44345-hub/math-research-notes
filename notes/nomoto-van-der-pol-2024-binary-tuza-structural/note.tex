@@ -1,0 +1,1020 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Coset-density and quadratic regimes for Tuza's conjecture for binary geometries},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Coset-density and quadratic regimes for Tuza's conjecture for
+binary geometries}
+\author{}
+\date{2027-01-02}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+Let \(E\) be a set of nonzero vectors in a binary vector space. Write
+\(\nu(E)\) for the maximum number of pairwise point-disjoint triangles
+in \(E\), and \(\tau(E)\) for the minimum number of points whose
+deletion eliminates all triangles. Nomoto and van der Pol conjectured
+\(\tau(E)\le 2\nu(E)\) for every simple binary geometry with no
+Fano-plane restriction. We give two unbounded structural regimes and a
+robustness result. For a codimension-two subspace, a quantitative
+condition on its inside population and the deficit in its three outer
+cosets suffices; if two outer cosets are full, the inequality holds for
+every Fano-free choice of the remaining points. This includes explicit
+rank-unbounded geometries of critical number three that are not graphic,
+cographic, tripartite, or nontrivial full fibre lifts. Independently,
+the inequality holds on the set of ones of every nonsingular binary
+quadratic form. In dimensions at least six we obtain the stronger
+factors \(3/2\) or \(7/4\), according to its type, by elementary
+explicit packings. The latter constructions also prove the conjectured
+inequality after arbitrary deletions of up to specified positive
+fractions of the points. The general conjecture remains open in this
+note.
+
+\section{1. Problem and previous
+scope}\label{problem-and-previous-scope}
+
+We use vector-space rank throughout. Over \(\mathbb F_2\) a simple
+represented matroid can be identified with a subset
+\(E\subseteq V\setminus\{0\}\), where \(V\) is a finite-dimensional
+vector space. When \(E\) spans \(V\), its critical number \(\chi(E)\) is
+the least codimension of a linear subspace disjoint from \(E\). A
+triangle is a set \(\{a,b,a+b\}\) contained in \(E\) with \(a,b\)
+distinct and nonzero. We call \(E\) Fano-free if there is no
+three-dimensional linear subspace \(W\) with
+\(W\setminus\{0\}\subseteq E\). This excludes the Fano plane as a
+restriction, not as a minor.
+
+The exact source problem is Conjecture 1.2 in the 2024 paper of K.
+Nomoto and J. van der Pol {[}1{]}:
+
+\[
+\tau(E)\le 2\nu(E)
+\quad\text{for simple binary geometries without a Fano-plane restriction}.
+\]
+
+The authors record Haxell's general estimate \(66\nu/23\) transferred to
+Fano-free simple binary geometries in Theorem 1.3 and the cographic case
+in Theorem 1.4. Their Section 4 includes projective-geometric spread
+cases, Bose--Burton cases (in the applicable nonexceptional ranks), and
+all critical numbers at most two (Proposition 4.7). They also record
+computational verification for at most fourteen elements. We credit
+these results. In particular, a subset of the three nonzero cosets of a
+fixed codimension-two subspace is an old case of critical number at most
+two. Our new coset statements permit points \emph{inside} the subspace,
+and our witnesses genuinely have critical number three. We use a direct
+construction of the full three-coset spread in rank at least four
+(cf.~{[}1, Lemma 4.4{]}). As printed, that lemma includes rank three,
+where such a partition is impossible: the six points obtained by
+deleting one Fano point cannot contain two point-disjoint lines, because
+every two lines of the Fano plane meet. Our arguments do not use this
+exceptional instance.
+
+The nonsingular quadratic point sets used here belong to a class of
+even-plane binary geometries studied in {[}2{]}, including their
+high-critical-number behavior. We do not claim the underlying geometries
+themselves are new. The results below concern the triangle packing and
+covering inequalities, and explicit deletion margins. The
+graph-theoretic Tuza problem is a special context, not a theorem proved
+here; the separately formulated extension to general tent-free
+hypergraphs in {[}3{]} is false by {[}4{]}, which does not refute the
+binary-geometric conjecture. A late-2026 public manuscript {[}5{]}
+reports eventual inequalities for full linear fibre lifts of fixed
+geometric hypergraphs. We use no such lift theorem or its proof. Our
+exhibited examples are not nontrivial full fibre lifts; the
+arbitrary-deletion result also allows partial, not necessarily complete,
+families. A targeted priority check of the literature and public problem
+notes found no matching statement of the precise coset and quadratic
+bounds below. This is a scoped mathematical note, not a claim of
+absolute priority.
+
+We first record two elementary facts. For any \(E\), a uniformly random
+linear functional \(f:V\to\mathbb F_2\) has \(f(x)=0\) with probability
+\(1/2\) for every fixed nonzero \(x\). The set of points with \(f(x)=1\)
+is triangle-free, since three ones do not sum to zero in
+\(\mathbb F_2\). Therefore, deleting the points in \(\ker f\) for a
+suitable \(f\) gives
+
+\[
+\tau(E)\le |E|/2.
+\tag{1}
+\]
+
+Also, small ambient ranks cause no difficulty for the required
+inequality. In rank at most two there is at most one triangle. In rank
+three, if \(E\) is Fano-free, some nonzero point \(p\) is absent. Delete
+from \(E\) the other points, at most two, on any line containing \(p\).
+The remainder is in the complement of the line's two-dimensional linear
+subspace, hence triangle-free. If \(E\) has a triangle, this is a cover
+of size at most \(2\le2\nu(E)\), while if it has none then
+\(\tau(E)=\nu(E)=0\).
+
+\section{2. Three outer cosets}\label{three-outer-cosets}
+
+Let \(V=\mathbb F_2^r\), \(r\ge4\), and let \(U\) be a codimension-two
+subspace. Put \(Q=|U|=2^{r-2}\). Choose vectors \(v,w\) whose
+projections form a basis of \(V/U\). The three other cosets are
+
+\[
+A=v+U,\qquad B=w+U,\qquad C=v+w+U.
+\]
+
+For a point set \(E\subseteq V\setminus\{0\}\) put
+
+\[
+D=E\cap U,\quad d_0=|D|,\quad
+a=|E\cap A|,\quad b=|E\cap B|,\quad c=|E\cap C|,\quad
+d=3Q-a-b-c.
+\]
+
+\subsection{2.1. A full outer-coset
+partition}\label{a-full-outer-coset-partition}
+
+There is a linear map \(L:U\to U\) for which both \(L\) and \(I+L\) are
+invertible. Indeed, \(\dim U\ge2\) can be written as a sum of twos and
+threes: use only twos when even, and one three followed by twos when
+odd. On each two-dimensional or three-dimensional summand take
+multiplication by the residue of \(t\) in the fields with defining
+polynomials \(t^2+t+1\) and \(t^3+t+1\), respectively. These polynomials
+have no roots in \(\mathbb F_2\) and are irreducible in their indicated
+degrees. In each field the residues of \(t\) and \(1+t\) are nonzero, so
+their multiplication maps are invertible. Take the direct sum of the
+maps.
+
+For each \(u\in U\) form the triangle
+
+\[
+\{v+u,\ w+Lu,\ v+w+(I+L)u\}.
+\tag{2}
+\]
+
+The vectors sum to zero. As \(u\) varies, each of the three cosets is
+enumerated exactly once, by invertibility of the three maps. Thus (2)
+partitions \(A\cup B\cup C\) into \(Q\) triangles. This argument proves
+the rank-at-least-four spread instance needed below without the
+small-rank issue mentioned in Section 1.
+
+\subsection{2.2. A density criterion}\label{a-density-criterion}
+
+\textbf{Theorem 1.} With the notation above,
+
+\[
+\tau(E)\le d_0+\min(a,b,c),\qquad
+\nu(E)\ge Q-d.
+\tag{3}
+\]
+
+Consequently \(\tau(E)\le2\nu(E)\) whenever
+
+\[
+d_0+\min(a,b,c)\le 2(Q-d).
+\tag{4}
+\]
+
+A sufficient numerical condition, independent of how the deficit is
+divided among the three cosets, is
+
+\[
+d_0+\frac{5d}{3}\le Q.
+\tag{5}
+\]
+
+\textbf{Proof.} Delete the points of \(D\) and all occupied points of a
+smallest outer coset. A triple of points in the other two nonzero cosets
+cannot sum to zero in \(V/U\): three points in two nonzero labels have
+at least one label of odd multiplicity, and the resulting sum is
+nonzero. This gives the upper bound. Each of the \(d\) missing outer
+points lies in a unique triangle of (2), and so destroys at most one
+triangle of that partition. This gives the lower bound on \(\nu\).
+Condition (4) follows immediately. Finally,
+
+\[
+\min(a,b,c)\le\frac{a+b+c}{3}=Q-\frac d3,
+\]
+
+which converts (5) into (4). \(\square\)
+
+Neither bound (3) by itself assumes Fano-freeness; in particular Theorem
+1 gives a sufficient condition for the desired inequality in the
+Fano-free domain of {[}1{]}.
+
+\subsection{2.3. Two full outer cosets}\label{two-full-outer-cosets}
+
+\textbf{Theorem 2.} Suppose \(A\cup B\subseteq E\). Write
+\(C'=E\cap C\). Then \(E\) is Fano-free if and only if both
+
+\[
+D\text{ is triangle-free},\qquad (C'+C')\cap D=\varnothing
+\tag{6}
+\]
+
+hold. In that case
+
+\[
+\tau(E)\le |D|+|C'|,\qquad
+\nu(E)\ge\max(|D|,|C'|).
+\tag{7}
+\]
+
+In particular \(\tau(E)\le2\nu(E)\), without requiring the density
+condition (5).
+
+\textbf{Proof of (6).} Suppose \(D\) contains the three nonzero vectors
+of a two-dimensional subspace \(R\) of \(U\). For any \(a_0\in A\), the
+span of \(R\) and \(a_0\) has all its nonzero points in
+\(D\cup A\subseteq E\). Thus this would be a Fano restriction. Next, if
+\(x\in D\) and \(c_0,c_0+x\in C'\), choose any \(a_0\in A\). The
+independent vectors \(x,c_0,a_0\) span a three-dimensional subspace. Its
+nonzero points consist of \(x\), the pair in \(C'\), a pair in \(A\),
+and a pair in \(B\), all in \(E\). This too is a Fano restriction.
+
+Conversely, suppose all seven nonzero points of a three-dimensional
+subspace \(W\) lie in \(E\). The projection to the two-dimensional space
+\(V/U\) has nontrivial kernel on \(W\). If \(\dim(W\cap U)\ge2\), its
+nonzero vectors contain a triangle in \(D\). Otherwise
+\(W\cap U=\{0,x\}\) for some \(x\in D\), and the image of \(W\) is all
+of \(V/U\). Its two points in \(C\) then differ by \(x\) and both belong
+to \(C'\). In either case (6) fails. \(\square\)
+
+\textbf{Proof of (7).} Deletion of \(D\cup C'\) gives the cover bound.
+In the full outer partition (2), each member of \(C'\) lies in its own
+triangle, whose other two points are in the full cosets \(A,B\). Hence
+\(\nu(E)\ge |C'|\).
+
+Independently, we can pack a triangle through each point of \(D\). If
+\(D\) is empty there is nothing to prove. Otherwise \(D\) is a sum-free
+subset of \(U\) by (6). For any \(x_0\in D\), the sets \(D\) and
+\(x_0+D\) are disjoint, so \(|D|\le Q/2\). Process the distinct points
+\(x\in D\) in any order. The pairs \(\{a_0,a_0+x\}\) as \(a_0\) varies
+over \(A\) partition \(A\) into \(Q/2\) pairs; the analogous pairs
+partition \(B\). For this \(x\) there are thus \(Q\) disjoint candidate
+pairs in the two full cosets combined. Before processing \(x\) at a step
+when \(t<|D|\) triangles have been chosen, only \(2t<Q\) outer points
+have been used. They block at most \(2t\) of the \(Q\) pairs. A
+surviving pair together with \(x\) is a triangle disjoint from all
+previous triangles. The process therefore yields \(|D|\) disjoint
+triangles. Taking the larger of the two packings proves (7). \(\square\)
+
+\subsection{2.4. Witnesses beyond critical number two and the old
+geometric
+cases}\label{witnesses-beyond-critical-number-two-and-the-old-geometric-cases}
+
+For every \(r\ge5\), let \(e_1,\ldots,e_{r-2}\) be a basis of \(U\) and
+put
+
+\[
+\begin{split}
+D&=\{e_1\},\\
+C'&=\left\{v+w+z_2z_3e_1+
+\sum_{i=2}^{r-2}z_i e_i: z_i\in\mathbb F_2\right\},\\
+E&=A\cup B\cup C'\cup D .
+\end{split}
+\tag{8}
+\]
+
+The set \(C'\) contains exactly one point from each pair in \(C\)
+differing by \(e_1\). Consequently (6) holds. Theorem 2 applies. The
+full \(A,B\) span \(V\), since their differences span \(U\) and their
+quotient projections form a basis.
+
+We verify the critical number precisely. If a codimension-two subspace
+\(P\) is disjoint from \(E\), its image in \(V/U\) cannot contain the
+label of either \(A\) or \(B\). If its image is zero, \(P=U\) and it
+contains \(e_1\). Otherwise its image is the line generated by the label
+of \(C\). The set \(P\cap C\) would then be an affine subspace of \(C\)
+of size \(Q/2\). It would have to be exactly \(C\setminus C'\). But
+relative to the origin \(v+w\) this missing set is the graph with first
+coordinate \(1+z_2z_3\). It is not affine: it contains
+\(e_1,e_1+e_2,e_1+e_3\) but not their sum \(e_1+e_2+e_3\). Thus no such
+\(P\) exists. A hyperplane of \(U\) avoiding \(e_1\) is disjoint from
+\(E\) and has codimension three in \(V\). Hence \(\chi(E)=3\).
+
+In fact its triangle hypergraph is not tripartite, meaning that there is
+no assignment of three colors to the points so that every triangle gets
+all three colors. Suppose such a coloring exists and let \(e_1\) have
+color 1. The \(e_1\)-pairs in \(A\) and \(B\), together with \(e_1\),
+are triangles; all points of \(A,B\) have colors 2 or 3, with opposite
+colors in each pair. For every \(c_0\in C'\) and \(a_0\in A\), the
+points \(\{a_0,a_0+c_0,c_0\}\) form a triangle with \(a_0+c_0\in B\).
+Thus \(c_0\) has color 1 and the colors of \(a_0\) and \(a_0+c_0\) are
+opposite. Comparing this for two points \(c_0,c_1\in C'\) gives equality
+of the colors of \(a_0\) and \(a_0+c_0+c_1\) for every \(a_0\in A\). The
+differences \(c_0+c_1\) span \(U\): the graph defining \(C'\) contains,
+relative to \(v+w\), the points \(0,e_2,e_3,e_1+e_2+e_3\) and the
+remaining \(e_i\) for \(i\ge4\). The coloring of \(A\) must therefore be
+constant, contradicting the opposite colors in each \(e_1\)-pair.
+
+For completeness, use the elementary size bounds for simple graphic and
+cographic matroids of rank \(r\):
+
+\[
+|E|\le\binom{r+1}{2}\quad\text{(graphic)},\qquad
+|E|\le3r\quad\text{(cographic)}.
+\tag{9}
+\]
+
+The first follows by representing the matroid by a simple graph and
+summing the complete-graph bound over its nontrivial components. For the
+second, a graph representing the dual of a simple cographic matroid has
+no bridge or two-edge bond (they would give a loop or a parallel pair of
+the cographic matroid). In the graph after removal of graph loops, every
+nontrivial component therefore has minimum degree at least three. If it
+has \(m\) edges, \(n\) vertices and \(k\) components, including isolated
+vertices if any, the nontrivial components give \(m\le 3(m-n+k)\) after
+summing \(2m_i\ge3n_i\); isolated vertices contribute zero. Graph loops
+each add one to the cographic rank and one to the size, preserving the
+stated inequality. This proves (9).
+
+The size in (8) is \(5Q/2+1=5\cdot 2^{r-3}+1\), exceeding both bounds in
+(9) for every \(r\ge5\) (at rank five it is \(21>15\), and doubling the
+exponential term preserves the strict inequalities). Thus these are
+neither graphic nor cographic. Their cardinality is odd, so they cannot
+be inverse images of point sets under a quotient with nonzero binary
+kernel, which would have even cardinality. They are therefore not
+positive-dimensional full binary fibre lifts either. This is an
+unbounded family in the new regime of Theorem 2, not a classification of
+all critical-number-three geometries.
+
+\section{3. Nonsingular quadratic
+geometries}\label{nonsingular-quadratic-geometries}
+
+Let \(V=\mathbb F_2^{2s}\), \(s\ge1\), and let \(q:V\to\mathbb F_2\) be
+a quadratic form. Thus \(q(0)=0\) and its polar form
+
+\[
+B(x,y)=q(x+y)+q(x)+q(y)
+\]
+
+is bilinear and alternating. We assume that \(B\) is nonsingular: for
+nonzero \(x\), \(B(x,y)=1\) for some \(y\). Write
+
+\[
+E(q)=\{x\in V:q(x)=1\},\qquad m=|E(q)|.
+\]
+
+The restriction of \(q\) to a three-dimensional linear subspace is a
+polynomial of degree at most two in three binary coordinates. Each of
+its monomials has zero sum modulo two over the eight coordinate vectors.
+Therefore the number of its ones is even, and cannot be seven (the
+origin has value zero). In particular \(E(q)\) is Fano-free.
+
+We distinguish the two usual binary planes \(H\) and \(A_2\), whose
+quadratic forms in coordinates \((x,y)\) are
+
+\[
+H(x,y)=xy,\qquad A_2(x,y)=x+y+xy .
+\tag{10}
+\]
+
+The second plane is anisotropic: its three nonzero vectors all have
+value one. We use \(A_2\) rather than \(A\) here to distinguish a
+quadratic plane from the coset \(A\) of Section 2.
+
+\textbf{Theorem 3.} The conjectured inequality
+\(\tau(E(q))\le2\nu(E(q))\) holds for every nonsingular \(q\) as above.
+More precisely:
+
+\begin{itemize}
+\tightlist
+\item
+  If \(q\) is isometric to an orthogonal sum \(A_2^s\) of \(s\)
+  anisotropic planes, \(E(q)\) has a perfect partition into triangles.
+  Hence \(\tau(E(q))\le(3/2)\nu(E(q))\).
+\item
+  For the other type, isometric to \(H\perp A_2^{s-1}\), when \(s\ge3\)
+  there is a triangle packing leaving at most \(m/7\) points. Hence
+  \(\tau(E(q))\le(7/4)\nu(E(q))\).
+\item
+  The other type in dimensions two and four is handled directly.
+\end{itemize}
+
+The form type describes all nonsingular binary forms, not a subclass of
+a single Arf invariant.
+
+\subsection{3.1. Elementary form
+reduction}\label{elementary-form-reduction}
+
+Split off a plane with basis \(e,f\) satisfying \(B(e,f)=1\) and take
+its orthogonal complement, on which the polar form remains nonsingular.
+Each plane is isometric to \(H\) or \(A_2\). If both basis vectors have
+value one, so does their sum, and the plane is \(A_2\). If just one of
+the basis vectors has value one, replacing that vector by their sum
+gives a basis of two vectors of value zero, and if both already have
+value zero it is \(H\). Induction gives a decomposition into binary
+planes.
+
+Two hyperbolic planes together are isometric to two anisotropic planes.
+For an explicit basis check, label the vectors of \(\mathbb F_2^4\) by
+four binary bits, with the first coordinate the least significant bit.
+In \(H\perp H\), the vector pairs \((3,13)\) and \((7,11)\) consist of
+vectors of value one, have polar form one within each pair, and every
+cross-pair polar value is zero. Their block-diagonal polar matrix is
+nonsingular, so the four vectors are a basis exhibiting
+\(A_2\perp A_2\). The change is reversible. Replacing pairs of
+hyperbolic planes yields precisely the two forms in Theorem 3. They are
+distinct: the signed sum \(\sum_x(-1)^{q(x)}\) is \(2\) for \(H\) and
+\(-2\) for \(A_2\), and multiplies under orthogonal sums. In particular
+the cardinality of \(E(q)\) is one of
+
+\[
+m=\frac{4^s-2^s}{2},\quad \frac{4^s+2^s}{2}
+\tag{11}
+\]
+
+according to that signed sum. The type \(A_2^s\) has Arf invariant
+congruent to \(s\) modulo two in the customary convention; we will only
+use the explicit plane description.
+
+\subsection{3.2. The type with a perfect
+partition}\label{the-type-with-a-perfect-partition}
+
+On each \(A_2\) take the linear automorphism \(g_0\) cycling the three
+nonzero vectors. For example, in an anisotropic basis \(e,f\) take
+\(g_0(e)=f\), \(g_0(f)=e+f\). It preserves \(A_2\) and satisfies
+\(I+g_0+g_0^2=0\). On \(A_2^s\) let \(g\) act as \(g_0\) in each factor.
+It is an isometry of order three with no nonzero fixed vector. Every
+orbit on \(E(q)\) thus consists of three distinct nonzero vectors
+\(x,gx,g^2x\) with sum zero. These orbits partition \(E(q)\) into
+triangles, proving \(\nu(E(q))=m/3\). In view of (1),
+\(\tau(E(q))\le m/2=(3/2)\nu(E(q))\).
+
+\subsection{3.3. The other type in dimensions at least
+six}\label{the-other-type-in-dimensions-at-least-six}
+
+We construct packings simultaneously in the two nonzero level sets
+
+\[
+E_i(q)=\{x\ne0:q(x)=i\},\qquad
+m_i=|E_i(q)|,\qquad i\in\{0,1\}.
+\]
+
+The base \(H^3\), on six bits, is isometric to \(H\perp A_2^2\) by
+Section 3.1. Give a binary vector the integer label with the first
+coordinate the least significant bit. Thus, for the seed,
+\(q(x)=x_0x_1+x_2x_3+x_4x_5\) in binary coordinates, and vector addition
+is bitwise exclusive-or of the integer labels. The following explicit
+disjoint triangle lists are used.
+
+For the zero level, excluding the zero vector, take
+
+\[
+\begin{gathered}
+(5,33,36),\ (15,21,26),\ (6,32,38),\ (1,60,61),\\
+(4,51,55),\ (2,40,42),\ (8,16,24),\ (18,41,59),\\
+(17,47,62),\ (9,22,31).
+\end{gathered}
+\]
+
+For the one level take
+
+\[
+\begin{gathered}
+(12,23,27),\ (28,45,49),\ (7,50,53),\ (19,35,48),\\
+(11,39,44),\ (14,54,56),\ (3,29,30),\ (13,52,57).
+\end{gathered}
+\]
+
+Each triple has exclusive-or zero, its three vectors are distinct, and
+each has the required quadratic value. All entries are pairwise distinct
+within each list. The nonzero zero level has size \(35\) and the one
+level size \(28\), either by counting directly or by (11). The leftover
+sets are \(\{10,20,25,34,37\}\) and \(\{43,46,58,63\}\), respectively.
+We record their sizes as \(\ell_0=5=m_0/7\) and \(\ell_1=4=m_1/7\).
+These finite identities are also checked by the supplied verifier.
+
+Suppose the two nonzero level sets of a quadratic space \(W\) have such
+packings, leaving \(\ell_0,\ell_1\) points. Extend it by an orthogonal
+anisotropic plane \(A_2\) with three nonzero vectors
+\(\alpha,\beta,\gamma\) (sum zero). The nonzero one level in the
+extension is the disjoint union
+
+\[
+(E_1(q)\times\{0\})\ \dot\cup\
+(E_0(q)\times\{\alpha,\beta,\gamma\})\ \dot\cup\
+(\{0\}\times\{\alpha,\beta,\gamma\}),
+\]
+
+while the nonzero zero level is
+
+\[
+(E_0(q)\times\{0\})\ \dot\cup\
+(E_1(q)\times\{\alpha,\beta,\gamma\}).
+\]
+
+Copy each old triangle into its own level with second coordinate zero.
+For any old triangle \(\{x,y,z\}\), its product with the nonzero vectors
+of \(A_2\) can be partitioned into three triangles
+
+\[
+\begin{split}
+&\{(x,\alpha),(y,\beta),(z,\gamma)\},\\
+&\{(x,\beta),(y,\gamma),(z,\alpha)\},\\
+&\{(x,\gamma),(y,\alpha),(z,\beta)\}.
+\end{split}
+\]
+
+They are distinct, disjoint, and sum to zero because both coordinate
+triples sum to zero. These new triangles belong to the opposite level.
+Finally the three points over the zero vector of \(W\) form a triangle
+entirely in the one level. This is a genuine construction of both new
+packings, with exact recurrences
+
+\[
+\begin{array}{lll}
+m_0'=m_0+3m_1,&\qquad&\ell_0'=\ell_0+3\ell_1,\\
+m_1'=m_1+3m_0+3,&&\ell_1'=\ell_1+3\ell_0.
+\end{array}
+\tag{12}
+\]
+
+The invariant \(\ell_i\le m_i/7\) is preserved by these recurrences.
+Starting from \(H^3\) we obtain the desired packings in every
+\(H^3\perp A_2^{s-3}\), \(s\ge3\). These forms are isometric to
+\(H\perp A_2^{s-1}\) by Section 3.1. Thus, on the one level, for this
+second form type,
+
+\[
+\nu(E(q))\ge\frac{m-\ell_1}{3}\ge\frac{2m}{7}.
+\]
+
+Together with (1) this gives \(\tau(E(q))\le(7/4)\nu(E(q))\). In
+particular the bound is strict in factor compared with two whenever
+\(\nu(E(q))>0\).
+
+\subsection{3.4. Small remaining
+dimensions}\label{small-remaining-dimensions}
+
+For \(s=1\) the other type is \(H\), whose one level consists of a
+single point. It has no triangle, so \(\tau=\nu=0\).
+
+For \(s=2\) the other type is \(H\perp A_2\). Label vectors by four bits
+as in Section 3.1, with the first two bits the \(H\) coordinates, and
+set \(q(x)=x_0x_1+x_2+x_3+x_2x_3\). Its one level is
+
+\[
+\{3,4,5,6,8,9,10,12,13,14\}.
+\]
+
+It has two disjoint triangles \((3,5,6)\) and \((4,8,12)\), and deleting
+the four points \(\{3,4,8,12\}\) leaves the triangle-free set
+\(\{5,6,9,10,13,14\}\). To see the latter, the six remaining points have
+first two bits either \(01\) or \(10\). The sum of these two bits equals
+one for each remaining point, so that set is triangle-free. Hence
+\(\tau\le4\le2\nu\). This completes the proof of Theorem 3. \(\square\)
+
+\section{4. Arbitrary deletions of quadratic point
+sets}\label{arbitrary-deletions-of-quadratic-point-sets}
+
+The constructive bound yields another regime.
+
+\textbf{Theorem 4.} Suppose \(E(q)\) admits a triangle packing leaving
+\(\ell\) of its \(m\) points. Delete an arbitrary subset
+\(S\subseteq E(q)\) of size \(d\), and put \(E'=E(q)\setminus S\). If
+
+\[
+9d\le m-4\ell,
+\tag{13}
+\]
+
+then \(\tau(E')\le2\nu(E')\). In particular:
+
+\begin{itemize}
+\tightlist
+\item
+  for the type \(A_2^s\), any \(d\le m/9\) suffices;
+\item
+  for the other type \(H\perp A_2^{s-1}\) with \(s\ge3\), any
+  \(d\le m/21\) suffices.
+\end{itemize}
+
+\textbf{Proof.} Each deleted point destroys at most one triangle of the
+packing, so
+
+\[
+\nu(E')\ge(m-\ell)/3-d.
+\]
+
+By (1), \(\tau(E')\le(m-d)/2\). The inequality
+\((m-d)/2\le2((m-\ell)/3-d)\) is exactly (13). In the type with a
+perfect partition take \(\ell=0\). For the other type constructed above
+\(\ell\le m/7\), and hence \(m-4\ell\ge3m/7\). The two fractions follow.
+\(\square\)
+
+The condition is on the number of points deleted with no restriction on
+their arrangement. Fano-freeness is inherited upon deletion. We do not
+assert that arbitrary such deletions must preserve the critical number.
+The following observations exhibit genuinely high-critical-number
+examples in both full and punctured families.
+
+\section{5. Scope of the quadratic
+examples}\label{scope-of-the-quadratic-examples}
+
+For \(s\ge2\), \(E(q)\) spans \(V\). In fact if a nonzero functional
+vanished on \(E(q)\), \(q\) would vanish on the complementary affine
+hyperplane \(a+P\), with \(P\) its kernel and \(a\notin P\). Since
+\(q(a)=0\), the identity \(q(a+y)=q(y)+B(a,y)\) for \(y\in P\) would
+give \(q(y)=B(a,y)\) on \(P\). Thus \(B\) would vanish on pairs in
+\(P\). A subspace on which a nonsingular alternating form vanishes has
+dimension at most half the ambient dimension: it lies inside its own
+orthogonal complement, whose dimension is \(2s-\dim P\). This
+contradicts \(\dim P=2s-1>s\).
+
+Likewise any linear subspace disjoint from \(E(q)\) is totally singular
+for \(q\) and hence totally isotropic for \(B\). Its dimension is at
+most \(s\), so
+
+\[
+\chi(E(q))\ge s.
+\tag{14}
+\]
+
+For \(s\ge3\) the one level therefore has critical number at least
+three. Its size (11) exceeds both bounds (9) of rank \(2s\): the smaller
+size at \(s=3\) is \(28>21\), and it grows by more than a factor of
+three per increase of \(s\), while the polynomial rank bounds grow by
+less than a factor of two. The same inequalities hold after deleting a
+single point. Full binary fibre lifts with nonzero kernel have a nonzero
+translation period. A period \(t\) of \(E(q)\) would give
+\(q(x+t)=q(x)\) for every \(x\in V\), and thus \(q(t)+B(x,t)=0\) for
+every \(x\). Taking \(x=0\) and using nonsingularity gives \(t=0\).
+Hence \(E(q)\) itself is not a nontrivial full fibre lift.
+
+These full examples are also nontripartite. Any nonsingular form in
+dimension \(2s\), \(s\ge3\), has \(H\perp A_2\) as an orthogonal
+summand: for the second type this is immediate, and for the first type
+replace two anisotropic planes by two hyperbolic planes and retain one
+anisotropic plane. In the \(H\perp A_2\) summand the four
+integer-labeled points \(3,5,9,13\) all have value one and all six
+pairwise sums also have value one (checked directly from (10)). Hence
+every two are in a common triangle of \(E(q)\), needing different
+colors. No three-color rainbow triangle coloring is possible.
+
+There are likewise punctured examples with unbounded critical number and
+without a full-lift explanation. For every \(s\ge3\), delete exactly one
+point from \(E(q)\). Both deletion fractions of Theorem 4 allow this
+(the smaller \(m\) for \(s=3\) is \(28\)). To check that the punctured
+set still spans \(V\), note that restriction of \(q\) to any affine
+hyperplane has degree at most two in its \(2s-1\ge5\) free binary
+variables. Its number of ones is even, by summing its monomials modulo
+two. If the punctured set were in a linear hyperplane, there would have
+been at most one point of \(E(q)\) in the complementary affine
+hyperplane, and thus none, contrary to the spanning assertion for
+\(E(q)\).
+
+If a linear subspace of dimension greater than \(s\) were disjoint from
+the punctured set, restriction of \(q\) to it would again have degree at
+most two on at least three variables, and hence an even number of ones.
+That number would be at most one, so would be zero. This contradicts the
+isotropic dimension bound. Thus the punctured set still has critical
+number at least \(s\). The cardinalities in (11) are even for \(s\ge2\),
+so deleting one leaves odd cardinality, ruling out any
+positive-dimensional full binary fibre lift. These examples are outside
+the old critical-number-at-most-two result and the graphic/cographic
+size ranges. No claim is made that \emph{every} Fano-free geometry of
+critical number three or larger belongs to either regime of this note.
+
+\section{6. Checkable certificates and
+scope}\label{checkable-certificates-and-scope}
+
+The proofs of Theorems 1--4 are mathematical arguments for all indicated
+parameters. The only fixed-dimension triangle lists used in the
+induction are displayed explicitly. The accompanying standard-library
+Python verifier checks those seeds, the small-dimensional cases and form
+basis change, the concrete coset witnesses and full partitions in
+several ranks, actual anisotropic-extension packings through rank
+twelve, and the integer recurrence and deletion margins through larger
+illustrative ranks. The verifier is not a finite search offered as a
+proof of the unrestricted conjecture. Its complete output is included in
+the accompanying verification text.
+
+In particular, Theorem 1 gives a sufficient condition, Theorem 2 solves
+the two-full-coset case, Theorem 3 establishes both quadratic types, and
+Theorem 4 establishes a deletion neighborhood. We have not proved a
+stronger universal bound in {[}1{]}, solved the entire
+critical-number-three case, or resolved Conjecture 1.2 outside the
+stated regimes.
+
+This is AI-assisted exploratory mathematics, independently checked
+within the research team. Separate final source audits precede public
+release. The code uses exact integer arithmetic. Internal review and
+public availability are not external peer review or formal journal
+publication.
+
+\section{References}\label{references}
+
+{[}1{]} K. Nomoto and J. van der Pol, ``Tuza's Conjecture for Binary
+Geometries,'' \emph{SIAM Journal on Discrete Mathematics} 38(2) (2024),
+1676--1685. DOI:
+\href{https://doi.org/10.1137/22M1511229}{10.1137/22M1511229}.
+\href{https://epubs.siam.org/eprint/4CCHVG53FK4KHYYHTEUN/full}{Author
+full text}; \href{https://arxiv.org/abs/2112.06385}{preprint}.
+Conjecture 1.2, Theorems 1.3--1.4, Section 4 (especially Lemma 4.4 and
+Proposition 4.7).
+
+{[}2{]} M. Bonamy, F. Kardoš, T. Kelly, P. Nelson and L. Postle, ``The
+structure of binary matroids with no induced claw or Fano plane
+restriction,'' \emph{Advances in Combinatorics} (2019), article 1, 17
+pp.~DOI: \href{https://doi.org/10.19086/aic.10256}{10.19086/aic.10256}.
+\href{https://arxiv.org/abs/1806.04188v4}{arXiv:1806.04188v4}. In
+particular the example class of geometries meeting every plane evenly
+and its high-critical-number context.
+
+{[}3{]} R. Aharoni and S. Zerbib, ``A generalization of Tuza's
+conjecture,'' \emph{Journal of Graph Theory} 94 (2020), 445--462. DOI:
+\href{https://doi.org/10.1002/jgt.22533}{10.1002/jgt.22533}. The related
+tent-free question is distinct from the simple binary geometry
+conjecture.
+
+{[}4{]} V. Guruswami and S. Sandeep, ``Approximate Hypergraph Vertex
+Cover and Generalized Tuza's Conjecture,'' \emph{SIAM Journal on
+Discrete Mathematics} 39(2) (2025), 1312--1334.
+\href{https://arxiv.org/abs/2008.07344}{arXiv:2008.07344}; journal
+version DOI:
+\href{https://doi.org/10.1137/23M1570351}{10.1137/23M1570351}. Its
+arbitrary hypergraph counterexamples are not asserted here to be binary
+geometries.
+
+{[}5{]} ``Linear fibre lifts of finite geometric hypergraphs and
+eventual binary Tuza inequalities,'' public manuscript status dated
+2026-12-29,
+\href{https://github.com/blakestone-x/math/blob/64b234dcc6b82be78bce4a0aa8d92278690e7d4e/Combinatorics/Kelvin-Geometric-Fibre-Lifts-Eventual-Tuza-20261229/manuscript.tex}{pinned
+source}. Cited solely for publicly stated full-lift scope, not for a
+proof or external validation.
+
+\section{Appendix: exact verifier}\label{appendix-exact-verifier}
+
+The following code is supplied verbatim in the standalone verifier.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact finite checks for the constructive parts of the note."""}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ comb}
+
+
+\KeywordTok{def}\NormalTok{ span(xs):}
+\NormalTok{    s }\OperatorTok{=}\NormalTok{ \{}\DecValTok{0}\NormalTok{\}}
+    \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ xs:}
+\NormalTok{        s }\OperatorTok{|=}\NormalTok{ \{x }\OperatorTok{\^{}}\NormalTok{ y }\ControlFlowTok{for}\NormalTok{ y }\KeywordTok{in}\NormalTok{ s\}}
+    \ControlFlowTok{return}\NormalTok{ s}
+
+
+\KeywordTok{def}\NormalTok{ check\_pack(target, triples):}
+\NormalTok{    seen }\OperatorTok{=} \BuiltInTok{set}\NormalTok{()}
+    \ControlFlowTok{for}\NormalTok{ a, b, c }\KeywordTok{in}\NormalTok{ triples:}
+\NormalTok{        t }\OperatorTok{=}\NormalTok{ \{a, b, c\}}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(t) }\OperatorTok{==} \DecValTok{3} \KeywordTok{and}\NormalTok{ a }\OperatorTok{\^{}}\NormalTok{ b }\OperatorTok{\^{}}\NormalTok{ c }\OperatorTok{==} \DecValTok{0}
+        \ControlFlowTok{assert}\NormalTok{ t }\OperatorTok{\textless{}=}\NormalTok{ target }\KeywordTok{and} \KeywordTok{not}\NormalTok{ t }\OperatorTok{\&}\NormalTok{ seen}
+\NormalTok{        seen }\OperatorTok{|=}\NormalTok{ t}
+    \ControlFlowTok{return}\NormalTok{ target }\OperatorTok{{-}}\NormalTok{ seen}
+
+
+\KeywordTok{def}\NormalTok{ hyperbolic(x, s):}
+    \ControlFlowTok{return} \BuiltInTok{sum}\NormalTok{((x }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ (}\DecValTok{2}\OperatorTok{*}\NormalTok{i) }\OperatorTok{\&} \DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{(x }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ (}\DecValTok{2}\OperatorTok{*}\NormalTok{i}\OperatorTok{+}\DecValTok{1}\NormalTok{) }\OperatorTok{\&} \DecValTok{1}\NormalTok{)}
+               \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(s)) }\OperatorTok{\%} \DecValTok{2}
+
+
+\KeywordTok{def}\NormalTok{ aniso(x):}
+    \ControlFlowTok{assert} \DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ x }\OperatorTok{\textless{}} \DecValTok{4}
+    \ControlFlowTok{return} \BuiltInTok{int}\NormalTok{(x }\OperatorTok{!=} \DecValTok{0}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ L(x, n):}
+    \CommentTok{\# Quotient fields by t\^{}2+t+1, t\^{}3+t+1; multiply by t.}
+\NormalTok{    sizes }\OperatorTok{=}\NormalTok{ ([}\DecValTok{3}\NormalTok{] }\ControlFlowTok{if}\NormalTok{ n }\OperatorTok{\%} \DecValTok{2} \ControlFlowTok{else}\NormalTok{ []) }\OperatorTok{+}\NormalTok{ [}\DecValTok{2}\NormalTok{]}\OperatorTok{*}\NormalTok{(n}\OperatorTok{//}\DecValTok{2} \OperatorTok{{-}}\NormalTok{ (n }\OperatorTok{\%} \DecValTok{2}\NormalTok{))}
+\NormalTok{    y }\OperatorTok{=} \DecValTok{0}
+\NormalTok{    shift }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in}\NormalTok{ sizes:}
+\NormalTok{        v }\OperatorTok{=}\NormalTok{ (x }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ shift) }\OperatorTok{\&}\NormalTok{ ((}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ k)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}
+\NormalTok{        w }\OperatorTok{=}\NormalTok{ v }\OperatorTok{\textless{}\textless{}} \DecValTok{1}
+        \ControlFlowTok{if}\NormalTok{ w }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ k:}
+\NormalTok{            w }\OperatorTok{\^{}=}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ k) }\OperatorTok{|} \DecValTok{3}
+\NormalTok{        y }\OperatorTok{|=}\NormalTok{ w }\OperatorTok{\textless{}\textless{}}\NormalTok{ shift}
+\NormalTok{        shift }\OperatorTok{+=}\NormalTok{ k}
+    \ControlFlowTok{assert}\NormalTok{ shift }\OperatorTok{==}\NormalTok{ n}
+    \ControlFlowTok{return}\NormalTok{ y}
+
+
+\KeywordTok{def}\NormalTok{ full\_outer(n):}
+\NormalTok{    Q }\OperatorTok{=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ n}
+\NormalTok{    A }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(Q, }\DecValTok{2}\OperatorTok{*}\NormalTok{Q))}
+\NormalTok{    B }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{Q, }\DecValTok{3}\OperatorTok{*}\NormalTok{Q))}
+\NormalTok{    C }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(}\BuiltInTok{range}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{Q, }\DecValTok{4}\OperatorTok{*}\NormalTok{Q))}
+\NormalTok{    triples }\OperatorTok{=}\NormalTok{ [(Q}\OperatorTok{+}\NormalTok{u, }\DecValTok{2}\OperatorTok{*}\NormalTok{Q}\OperatorTok{+}\NormalTok{L(u, n), }\DecValTok{3}\OperatorTok{*}\NormalTok{Q}\OperatorTok{+}\NormalTok{(u }\OperatorTok{\^{}}\NormalTok{ L(u, n)))}
+               \ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(Q)]}
+    \ControlFlowTok{assert} \KeywordTok{not}\NormalTok{ check\_pack(A }\OperatorTok{|}\NormalTok{ B }\OperatorTok{|}\NormalTok{ C, triples)}
+    \ControlFlowTok{return}\NormalTok{ A, B, C, triples}
+
+
+\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{4}\NormalTok{, }\DecValTok{10}\NormalTok{):}
+\NormalTok{    A, B, C, T }\OperatorTok{=}\NormalTok{ full\_outer(r}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"BB partition"}\NormalTok{, r, }\BuiltInTok{len}\NormalTok{(T))}
+
+\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{, }\DecValTok{9}\NormalTok{):}
+\NormalTok{    n }\OperatorTok{=}\NormalTok{ r}\OperatorTok{{-}}\DecValTok{2}
+\NormalTok{    Q }\OperatorTok{=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ n}
+\NormalTok{    A, B, C, T }\OperatorTok{=}\NormalTok{ full\_outer(n)}
+\NormalTok{    D }\OperatorTok{=}\NormalTok{ \{}\DecValTok{1}\NormalTok{\}}
+\NormalTok{    C1 }\OperatorTok{=}\NormalTok{ \{}\DecValTok{3}\OperatorTok{*}\NormalTok{Q}\OperatorTok{+}\NormalTok{z}\OperatorTok{+}\NormalTok{((z }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{1} \OperatorTok{\&} \DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{(z }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{2} \OperatorTok{\&} \DecValTok{1}\NormalTok{))}
+          \ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{0}\NormalTok{, Q, }\DecValTok{2}\NormalTok{)\}}
+\NormalTok{    E }\OperatorTok{=}\NormalTok{ A }\OperatorTok{|}\NormalTok{ B }\OperatorTok{|}\NormalTok{ C1 }\OperatorTok{|}\NormalTok{ D}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(C1) }\OperatorTok{==}\NormalTok{ Q}\OperatorTok{//}\DecValTok{2}
+    \ControlFlowTok{assert} \KeywordTok{not} \BuiltInTok{any}\NormalTok{(c }\OperatorTok{\^{}} \DecValTok{1} \KeywordTok{in}\NormalTok{ C1 }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ C1)}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(span(E)) }\OperatorTok{==} \DecValTok{4}\OperatorTok{*}\NormalTok{Q}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(span([c }\OperatorTok{\^{}} \BuiltInTok{next}\NormalTok{(}\BuiltInTok{iter}\NormalTok{(C1)) }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ C1])) }\OperatorTok{==}\NormalTok{ Q}
+\NormalTok{    missing }\OperatorTok{=}\NormalTok{ C }\OperatorTok{{-}}\NormalTok{ C1}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(span([c }\OperatorTok{\^{}} \BuiltInTok{next}\NormalTok{(}\BuiltInTok{iter}\NormalTok{(missing)) }\ControlFlowTok{for}\NormalTok{ c }\KeywordTok{in}\NormalTok{ missing])) }\OperatorTok{==}\NormalTok{ Q}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(T) }\OperatorTok{==}\NormalTok{ Q}
+\NormalTok{    pack }\OperatorTok{=}\NormalTok{ [t }\ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ T }\ControlFlowTok{if} \BuiltInTok{set}\NormalTok{(t) }\OperatorTok{\textless{}=}\NormalTok{ E]}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(pack) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(C1)}
+\NormalTok{    check\_pack(E, pack)}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\KeywordTok{not}\NormalTok{ (a }\OperatorTok{\^{}}\NormalTok{ b }\KeywordTok{in}\NormalTok{ A }\OperatorTok{|}\NormalTok{ B) }\ControlFlowTok{for}\NormalTok{ a, b }\KeywordTok{in}\NormalTok{ combinations(A }\OperatorTok{|}\NormalTok{ B, }\DecValTok{2}\NormalTok{))}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(E) }\OperatorTok{==} \DecValTok{5}\OperatorTok{*}\NormalTok{Q}\OperatorTok{//}\DecValTok{2}\OperatorTok{+}\DecValTok{1} \OperatorTok{\textgreater{}} \BuiltInTok{max}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{r, comb(r}\OperatorTok{+}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{))}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(E) }\OperatorTok{\%} \DecValTok{2}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"two{-}full witness"}\NormalTok{, r, }\BuiltInTok{len}\NormalTok{(E), }\BuiltInTok{len}\NormalTok{(pack), }\BuiltInTok{len}\NormalTok{(C1)}\OperatorTok{+}\DecValTok{1}\NormalTok{)}
+
+\CommentTok{\# Directly enumerate all rank{-}3 subspaces and codimension{-}2}
+\CommentTok{\# subspaces for the smallest witness, independently of the lemma.}
+\NormalTok{r }\OperatorTok{=} \DecValTok{5}
+\NormalTok{Q }\OperatorTok{=} \DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (r}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}
+\NormalTok{A, B, C, \_ }\OperatorTok{=}\NormalTok{ full\_outer(r}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}
+\NormalTok{C1 }\OperatorTok{=}\NormalTok{ \{}\DecValTok{3}\OperatorTok{*}\NormalTok{Q}\OperatorTok{+}\NormalTok{z}\OperatorTok{+}\NormalTok{((z }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{1} \OperatorTok{\&} \DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{(z }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{2} \OperatorTok{\&} \DecValTok{1}\NormalTok{))}
+      \ControlFlowTok{for}\NormalTok{ z }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{0}\NormalTok{, Q, }\DecValTok{2}\NormalTok{)\}}
+\NormalTok{E }\OperatorTok{=}\NormalTok{ A }\OperatorTok{|}\NormalTok{ B }\OperatorTok{|}\NormalTok{ C1 }\OperatorTok{|}\NormalTok{ \{}\DecValTok{1}\NormalTok{\}}
+\NormalTok{spaces }\OperatorTok{=}\NormalTok{ \{}\BuiltInTok{frozenset}\NormalTok{(span(t)}\OperatorTok{{-}}\NormalTok{\{}\DecValTok{0}\NormalTok{\}) }\ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}
+\NormalTok{          combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ r), }\DecValTok{3}\NormalTok{) }\ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(span(t)) }\OperatorTok{==} \DecValTok{8}\NormalTok{\}}
+\ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(S }\OperatorTok{\&}\NormalTok{ E }\KeywordTok{and} \KeywordTok{not}\NormalTok{ S }\OperatorTok{\textless{}=}\NormalTok{ E }\ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ spaces)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"rank{-}5 subspaces: no F7 and no disjoint codim{-}2"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(spaces))}
+
+\CommentTok{\# Hyperbolic square equals anisotropic square.}
+\NormalTok{basis }\OperatorTok{=}\NormalTok{ [}\DecValTok{3}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{11}\NormalTok{]}
+\ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(span(basis)) }\OperatorTok{==} \DecValTok{16}
+\ControlFlowTok{for}\NormalTok{ mask }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{16}\NormalTok{):}
+\NormalTok{    x }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ i, b }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(basis):}
+        \ControlFlowTok{if}\NormalTok{ mask }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{:}
+\NormalTok{            x }\OperatorTok{\^{}=}\NormalTok{ b}
+    \ControlFlowTok{assert}\NormalTok{ hyperbolic(x, }\DecValTok{2}\NormalTok{) }\OperatorTok{==}\NormalTok{ (aniso(mask }\OperatorTok{\&} \DecValTok{3}\NormalTok{) }\OperatorTok{\^{}}\NormalTok{ aniso(mask }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{2}\NormalTok{))}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"H\^{}2 = A\^{}2 basis map: all 16 vectors"}\NormalTok{)}
+
+\CommentTok{\# The exceptional 4{-}dimensional H+A geometry.}
+\NormalTok{q }\OperatorTok{=} \KeywordTok{lambda}\NormalTok{ x: hyperbolic(x }\OperatorTok{\&} \DecValTok{3}\NormalTok{, }\DecValTok{1}\NormalTok{) }\OperatorTok{\^{}}\NormalTok{ aniso(x }\OperatorTok{\textgreater{}\textgreater{}} \DecValTok{2}\NormalTok{)}
+\NormalTok{E }\OperatorTok{=}\NormalTok{ \{x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{16}\NormalTok{) }\ControlFlowTok{if}\NormalTok{ q(x)\}}
+\ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(E) }\OperatorTok{==} \DecValTok{10}
+\NormalTok{check\_pack(E, [(}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{6}\NormalTok{), (}\DecValTok{4}\NormalTok{, }\DecValTok{8}\NormalTok{, }\DecValTok{12}\NormalTok{)])}
+\NormalTok{cover }\OperatorTok{=}\NormalTok{ \{}\DecValTok{3}\NormalTok{, }\DecValTok{4}\NormalTok{, }\DecValTok{8}\NormalTok{, }\DecValTok{12}\NormalTok{\}}
+\ControlFlowTok{assert} \KeywordTok{not} \BuiltInTok{any}\NormalTok{(a }\OperatorTok{\^{}}\NormalTok{ b }\KeywordTok{in}\NormalTok{ E}\OperatorTok{{-}}\NormalTok{cover }\ControlFlowTok{for}\NormalTok{ a, b }\KeywordTok{in}\NormalTok{ combinations(E}\OperatorTok{{-}}\NormalTok{cover, }\DecValTok{2}\NormalTok{))}
+\ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(q(x) }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ [}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{13}\NormalTok{])}
+\ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(q(a }\OperatorTok{\^{}}\NormalTok{ b) }\ControlFlowTok{for}\NormalTok{ a, b }\KeywordTok{in}\NormalTok{ combinations([}\DecValTok{3}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{13}\NormalTok{], }\DecValTok{2}\NormalTok{))}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"H+A: size 10, packing 2, cover 4, four pairwise co{-}triangular points"}\NormalTok{)}
+
+\CommentTok{\# Six{-}dimensional hyperbolic{-}cube seed.}
+\NormalTok{packs }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{    [(}\DecValTok{5}\NormalTok{,}\DecValTok{33}\NormalTok{,}\DecValTok{36}\NormalTok{),(}\DecValTok{15}\NormalTok{,}\DecValTok{21}\NormalTok{,}\DecValTok{26}\NormalTok{),(}\DecValTok{6}\NormalTok{,}\DecValTok{32}\NormalTok{,}\DecValTok{38}\NormalTok{),(}\DecValTok{1}\NormalTok{,}\DecValTok{60}\NormalTok{,}\DecValTok{61}\NormalTok{),(}\DecValTok{4}\NormalTok{,}\DecValTok{51}\NormalTok{,}\DecValTok{55}\NormalTok{),}
+\NormalTok{     (}\DecValTok{2}\NormalTok{,}\DecValTok{40}\NormalTok{,}\DecValTok{42}\NormalTok{),(}\DecValTok{8}\NormalTok{,}\DecValTok{16}\NormalTok{,}\DecValTok{24}\NormalTok{),(}\DecValTok{18}\NormalTok{,}\DecValTok{41}\NormalTok{,}\DecValTok{59}\NormalTok{),(}\DecValTok{17}\NormalTok{,}\DecValTok{47}\NormalTok{,}\DecValTok{62}\NormalTok{),(}\DecValTok{9}\NormalTok{,}\DecValTok{22}\NormalTok{,}\DecValTok{31}\NormalTok{)],}
+\NormalTok{    [(}\DecValTok{12}\NormalTok{,}\DecValTok{23}\NormalTok{,}\DecValTok{27}\NormalTok{),(}\DecValTok{28}\NormalTok{,}\DecValTok{45}\NormalTok{,}\DecValTok{49}\NormalTok{),(}\DecValTok{7}\NormalTok{,}\DecValTok{50}\NormalTok{,}\DecValTok{53}\NormalTok{),(}\DecValTok{19}\NormalTok{,}\DecValTok{35}\NormalTok{,}\DecValTok{48}\NormalTok{),}
+\NormalTok{     (}\DecValTok{11}\NormalTok{,}\DecValTok{39}\NormalTok{,}\DecValTok{44}\NormalTok{),(}\DecValTok{14}\NormalTok{,}\DecValTok{54}\NormalTok{,}\DecValTok{56}\NormalTok{),(}\DecValTok{3}\NormalTok{,}\DecValTok{29}\NormalTok{,}\DecValTok{30}\NormalTok{),(}\DecValTok{13}\NormalTok{,}\DecValTok{52}\NormalTok{,}\DecValTok{57}\NormalTok{)]}
+\NormalTok{]}
+\NormalTok{q\_seed }\OperatorTok{=} \KeywordTok{lambda}\NormalTok{ x: hyperbolic(x, }\DecValTok{3}\NormalTok{)}
+\NormalTok{q }\OperatorTok{=}\NormalTok{ q\_seed}
+\NormalTok{lefts }\OperatorTok{=}\NormalTok{ [\{}\DecValTok{10}\NormalTok{,}\DecValTok{20}\NormalTok{,}\DecValTok{25}\NormalTok{,}\DecValTok{34}\NormalTok{,}\DecValTok{37}\NormalTok{\}, \{}\DecValTok{43}\NormalTok{,}\DecValTok{46}\NormalTok{,}\DecValTok{58}\NormalTok{,}\DecValTok{63}\NormalTok{\}]}
+\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{):}
+\NormalTok{    E }\OperatorTok{=}\NormalTok{ \{x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{64}\NormalTok{) }\ControlFlowTok{if}\NormalTok{ q(x) }\OperatorTok{==}\NormalTok{ i\}}
+\NormalTok{    rem }\OperatorTok{=}\NormalTok{ check\_pack(E, packs[i])}
+    \ControlFlowTok{assert}\NormalTok{ rem }\OperatorTok{==}\NormalTok{ lefts[i] }\KeywordTok{and} \DecValTok{7}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(rem) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(E)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"H\^{}3 seed"}\NormalTok{, i, }\BuiltInTok{len}\NormalTok{(E), }\BuiltInTok{len}\NormalTok{(packs[i]), }\BuiltInTok{sorted}\NormalTok{(rem))}
+
+\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, }\DecValTok{7}\NormalTok{):}
+\NormalTok{    targets }\OperatorTok{=}\NormalTok{ [\{x }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{4}\OperatorTok{**}\NormalTok{s) }\ControlFlowTok{if}\NormalTok{ q(x) }\OperatorTok{==}\NormalTok{ i\}}
+               \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{)]}
+\NormalTok{    remainders }\OperatorTok{=}\NormalTok{ [check\_pack(targets[i], packs[i]) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{)]}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\DecValTok{7}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(remainders[i]) }\OperatorTok{\textless{}=} \BuiltInTok{len}\NormalTok{(targets[i]) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{))}
+\NormalTok{    m, ell }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(targets[}\DecValTok{1}\NormalTok{]), }\BuiltInTok{len}\NormalTok{(remainders[}\DecValTok{1}\NormalTok{])}
+\NormalTok{    d }\OperatorTok{=}\NormalTok{ (m}\OperatorTok{{-}}\DecValTok{4}\OperatorTok{*}\NormalTok{ell)}\OperatorTok{//}\DecValTok{9}
+    \ControlFlowTok{assert}\NormalTok{ d }\OperatorTok{\textgreater{}=}\NormalTok{ m}\OperatorTok{//}\DecValTok{21}
+    \ControlFlowTok{assert} \DecValTok{2}\OperatorTok{*}\NormalTok{m }\OperatorTok{\textless{}=} \DecValTok{7}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(packs[}\DecValTok{1}\NormalTok{])}
+    \ControlFlowTok{assert} \DecValTok{3}\OperatorTok{*}\NormalTok{(m}\OperatorTok{{-}}\NormalTok{d) }\OperatorTok{\textless{}=} \DecValTok{4}\OperatorTok{*}\NormalTok{(m}\OperatorTok{{-}}\NormalTok{ell)}\OperatorTok{{-}}\DecValTok{12}\OperatorTok{*}\NormalTok{d}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"anisotropic extensions"}\NormalTok{, s, }\BuiltInTok{len}\NormalTok{(targets[}\DecValTok{0}\NormalTok{]), m,}
+          \BuiltInTok{len}\NormalTok{(remainders[}\DecValTok{0}\NormalTok{]), ell, d)}
+    \ControlFlowTok{if}\NormalTok{ s }\OperatorTok{==} \DecValTok{6}\NormalTok{:}
+        \ControlFlowTok{break}
+\NormalTok{    shift }\OperatorTok{=} \DecValTok{2}\OperatorTok{*}\NormalTok{s}
+\NormalTok{    extended }\OperatorTok{=}\NormalTok{ [[}\BuiltInTok{tuple}\NormalTok{(t) }\ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ p] }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ packs]}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in}\NormalTok{ packs[i]:}
+            \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{):}
+\NormalTok{                extended[}\DecValTok{1}\OperatorTok{{-}}\NormalTok{i].append(}\BuiltInTok{tuple}\NormalTok{(x }\OperatorTok{|}\NormalTok{ ((}\DecValTok{1}\OperatorTok{+}\NormalTok{(j}\OperatorTok{+}\NormalTok{k)}\OperatorTok{\%}\DecValTok{3}\NormalTok{) }\OperatorTok{\textless{}\textless{}}\NormalTok{ shift)}
+                                         \ControlFlowTok{for}\NormalTok{ k, x }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(t)))}
+\NormalTok{    extended[}\DecValTok{1}\NormalTok{].append(}\BuiltInTok{tuple}\NormalTok{(j }\OperatorTok{\textless{}\textless{}}\NormalTok{ shift }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ (}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{)))}
+\NormalTok{    old }\OperatorTok{=}\NormalTok{ q}
+\NormalTok{    q }\OperatorTok{=} \KeywordTok{lambda}\NormalTok{ x, old}\OperatorTok{=}\NormalTok{old, shift}\OperatorTok{=}\NormalTok{shift: (}
+\NormalTok{        old(x }\OperatorTok{\&}\NormalTok{ ((}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ shift)}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)) }\OperatorTok{\^{}}\NormalTok{ aniso(x }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ shift))}
+\NormalTok{    packs }\OperatorTok{=}\NormalTok{ extended}
+
+\CommentTok{\# The exact recurrence and deletion margins at larger ranks;}
+\CommentTok{\# no claim that a finite check proves the unbounded statements.}
+\NormalTok{m0, m1, ell0, ell1 }\OperatorTok{=} \DecValTok{35}\NormalTok{, }\DecValTok{28}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{4}
+\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{, }\DecValTok{51}\NormalTok{):}
+    \ControlFlowTok{assert}\NormalTok{ m0}\OperatorTok{+}\NormalTok{m1 }\OperatorTok{==} \DecValTok{4}\OperatorTok{**}\NormalTok{s}\OperatorTok{{-}}\DecValTok{1}
+    \ControlFlowTok{assert} \DecValTok{7}\OperatorTok{*}\NormalTok{ell0 }\OperatorTok{\textless{}=}\NormalTok{ m0 }\KeywordTok{and} \DecValTok{7}\OperatorTok{*}\NormalTok{ell1 }\OperatorTok{\textless{}=}\NormalTok{ m1}
+    \ControlFlowTok{assert}\NormalTok{ m1}\OperatorTok{{-}}\DecValTok{4}\OperatorTok{*}\NormalTok{ell1 }\OperatorTok{\textgreater{}=} \DecValTok{3}\OperatorTok{*}\NormalTok{m1}\OperatorTok{//}\DecValTok{7}
+\NormalTok{    d }\OperatorTok{=}\NormalTok{ m1}\OperatorTok{//}\DecValTok{21}
+    \ControlFlowTok{assert} \DecValTok{9}\OperatorTok{*}\NormalTok{d }\OperatorTok{\textless{}=}\NormalTok{ m1}\OperatorTok{{-}}\DecValTok{4}\OperatorTok{*}\NormalTok{ell1}
+\NormalTok{    m0, m1 }\OperatorTok{=}\NormalTok{ m0}\OperatorTok{+}\DecValTok{3}\OperatorTok{*}\NormalTok{m1, m1}\OperatorTok{+}\DecValTok{3}\OperatorTok{*}\NormalTok{m0}\OperatorTok{+}\DecValTok{3}
+\NormalTok{    ell0, ell1 }\OperatorTok{=}\NormalTok{ ell0}\OperatorTok{+}\DecValTok{3}\OperatorTok{*}\NormalTok{ell1, ell1}\OperatorTok{+}\DecValTok{3}\OperatorTok{*}\NormalTok{ell0}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"integer recurrence: s=3..50"}\NormalTok{)}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"PASS"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}
