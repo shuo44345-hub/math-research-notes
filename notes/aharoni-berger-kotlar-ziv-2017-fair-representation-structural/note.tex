@@ -1,0 +1,1080 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Fair representation from short polytope edges, rank defects and pseudoforest blocks},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Fair representation from short polytope edges, rank defects and
+pseudoforest blocks}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+For the almost-fair representation conjecture of Aharoni, Berger, Kotlar
+and Ziv {[}1, Conjecture 2.2{]}, we give three structural sufficient
+conditions. The first is a more general convex-geometric rounding
+theorem: if each edge of a binary polytope changes at most \(k\)
+selected coordinates in either direction, then any prescribed fractional
+point can be rounded with one-sided additive error strictly less than
+\(k\Delta\) for every row of a nonnegative matrix of maximum column sum
+\(\Delta\). The rounding preserves any chosen linear objective in the
+desired direction; there is also a distribution supported on good
+integral vertices with the prescribed marginals. With \(k=2\) and
+disjoint color classes this gives exactly the conjectured
+floor-minus-one bound. It applies, for example, to matching polytopes of
+forests whose longest path has at most four edges, including connected
+trees of unbounded matching rank and maximum degree.
+
+The other conditions are a rank-defect bound on unions of active color
+classes and a pseudoforest condition on the interaction of common
+direct-sum blocks with colors. The latter permits arbitrary fractional
+covering parameters, even when the expected cardinality within a block
+is not an integer. Explicit unbounded examples illustrate the scope.
+These results are partial: the unrestricted conjecture is not resolved.
+
+This is an AI-assisted mathematical research note, with exact
+illustrative checks supplied in Appendix A and the accompanying Python
+file. The general conclusions follow from the proofs, not finite
+experiments. No external peer review or absolute priority is asserted.
+
+\section{1. Statement and previously known
+results}\label{statement-and-previously-known-results}
+
+Let \(E\) be a nonempty finite set and \(M,N\) two matroids on \(E\).
+Throughout, unless explicitly stated otherwise, the matroids are
+loopless, so the following numbers are finite: \[
+\zeta(M)=\max_{\varnothing\ne X\subseteq E}\frac{|X|}{r_M(X)},
+\qquad
+\zeta=\max\{\zeta(M),\zeta(N)\},
+\qquad
+\alpha=\frac1\zeta .
+\] Here \(r_M\) is the rank function. A loop would make the covering
+parameter infinite; with the convention \(\alpha=0\), the desired bound
+would be vacuous.
+
+Write \(D=\mathcal I(M)\cap\mathcal I(N)\) for the common independent
+sets, and let \(E=A_1\sqcup\cdots\sqcup A_m\) be a partition. In the
+final published paper {[}1{]}, the definition on p.~4 and Conjecture 2.2
+on p.~5 give the following precise question.
+
+\textbf{Conjecture (ABKZ, fractional form).} There exists \(S\in D\)
+with \[
+|S\cap A_i|\ge \lfloor\alpha|A_i|\rfloor-1
+\quad(1\le i\le m).                                           \tag{1}
+\]
+
+The earlier integer-cover form, Conjecture 1.11 in {[}1{]}, replaces
+\(\zeta\) by the maximum of the two integer matroid covering numbers.
+The floor is part of the formal definition; the abstract of {[}1{]}
+states a stronger-looking unrounded expression. Our target is (1), not
+that stronger real-valued expression. We use the final numbered
+conjectures. Theorem 1.10 of {[}1{]} identifies \(\zeta\) with the
+fractional covering number of \(D\).
+
+Theorem 2.1 of {[}1{]} already gives \(\lfloor |A_i|/\zeta(M)\rfloor\)
+simultaneously for one matroid. The path and two partition matroids with
+parts of size two are known (indeed {[}1, Theorems 2.3--2.4{]} gives a
+stronger path result using unrounded bounds). The complete bipartite
+graph case with a partition into at most three parts is also credited
+there. Theorem 2.5 concerns two complementary spanning trees and one
+designated set. In {[}2, Theorem 1.1, Corollary 1.2 and Section 1.2{]},
+the related integer-cover conjecture is proved when the two matroids are
+duals of one another, the ground set is the disjoint union of two bases,
+and the color partition has at most three parts. The 2024 paper of
+Othman and Berger {[}3{]} treats integer color targets in a single
+complete bipartite graph and gives a bound of eleven on the spread of
+deviations for four colors.
+
+Theorem 2.7 of {[}1{]} states a two-part result with the weakened
+parameter \(1/\zeta-1/|E|\). We do \textbf{not} claim the exact floor
+version for two parts as a new result: it follows directly from the
+truncation and one-hole argument already in its proof, as explained in
+Section 4. Luo {[}12, Conjecture 5.5{]} records a stronger unrounded
+two-part statement for the integer-cover parameter two; this note does
+not claim that stronger statement.
+
+Recent work of Balasubramanian, Kalyanasundaram and Velauthapillai
+{[}4{]} gives deterministic logarithmic additive rounding in the general
+weighted colored intersection of two matroids. Related subsequent public
+repository work {[}11{]} claims a logarithmic algorithmic bound for
+general multigraph b-matching from a feasible hull point, per-color loss
+at most six for matching, and constant existential loss for two strongly
+base-orderable matroids. Neither statement is the unrestricted
+floor-minus-one conclusion. Our first theorem uses a different
+structural hypothesis, and the two further conditions concern matroid
+ranks and direct-sum color incidences.
+
+We use standard matroid intersection, including its polyhedral form: the
+convex hull of common independent-set indicators is \[
+P_D=\{x\ge0:\ x(X)\le r_M(X),\ x(X)\le r_N(X)
+                          \text{ for every }X\subseteq E\},
+\qquad x(X)=\sum_{e\in X}x_e .                                 \tag{2}
+\] In particular \(\alpha\mathbf 1\in P_D\), directly by the definition
+of \(\zeta\). This is also the fractional-cover observation used in
+{[}1, Theorem 1.10{]}. We do not introduce a new matroid intersection
+min-max theorem.
+
+\section{2. A one-sided rounding theorem for binary
+polytopes}\label{a-one-sided-rounding-theorem-for-binary-polytopes}
+
+\subsection{2.1. Statement}\label{statement}
+
+Let \(P\subseteq [0,1]^n\) be a nonempty polytope all of whose vertices
+belong to \(\{0,1\}^n\). Suppose \(k\ge1\) is an integer such that each
+edge \([u,v]\) of \(P\) satisfies \[
+|\{e:u_e=1,\ v_e=0\}|\le k,\qquad
+|\{e:v_e=1,\ u_e=0\}|\le k.                                  \tag{3}
+\] Let \(W=(w_{ie})\) be any nonnegative real matrix with column sums at
+most \(\Delta>0\). Fix \(x^0\in P\), and set \(t_i=\sum_e w_{ie}x^0_e\).
+The rows need not have disjoint support.
+
+\textbf{Theorem 1.} For every \(c\in\mathbb R^n\), there is a vertex
+\(v\) of \(P\) satisfying \[
+\sum_e w_{ie}v_e>t_i-k\Delta
+                   \quad\text{for every row }i,
+\qquad
+c\cdot v\ge c\cdot x^0 .                                    \tag{4}
+\] Moreover \(x^0\) belongs to the convex hull of vertices satisfying
+the row inequalities in (4). Thus a distribution on such vertices has
+mean \(x^0\).
+
+In particular, for the indicator rows of disjoint sets \(A_i\) we may
+take \(\Delta=1\). When \(k=2\) the integer bound in (4) is precisely \[
+v(A_i)\ge\lfloor x^0(A_i)\rfloor-1 .                          \tag{5}
+\] For \(k=1\), the corresponding floor bound is the familiar one
+available for matroid polytopes. The new sufficient condition here
+allows edge exchanges deleting two (or, in the general statement, \(k\))
+elements, and does not assume the feasible sets form a matroid.
+
+\subsection{2.2. A face bound}\label{a-face-bound}
+
+Let \(F\) be a nonempty face of \(P\), of dimension \(d\), and write
+\(U(F)\) for the set of coordinates that are not constant on \(F\). All
+remaining coordinates are fixed at zero or one.
+
+For every vertex \(v\) of \(F\) we claim \[
+\sum_{e\in U(F)}v_e\le kd.                                    \tag{6}
+\] Indeed, the directions from \(v\) along the incident edges of \(F\)
+span the \(d\)-dimensional linear space parallel to its affine hull.
+This is the elementary tangent-cone property at a polytope vertex: the
+cone is generated by its edge directions, and its linear span is the
+affine-hull direction space. Select \(d\) linearly independent such
+directions. If \(e\in U(F)\) and \(v_e=1\), then the \(e\)-coordinate
+linear functional does not vanish on that space. At least one selected
+direction therefore has a nonzero \(e\)-coordinate, and because its
+other endpoint is binary, that coordinate decreases from one to zero.
+Each direction deletes at most \(k\) such coordinates by (3), proving
+(6). Edges of a face are also edges of the original polytope. By
+convexity, (6) holds for every point of \(F\).
+
+This is a one-sided bound on the selected coordinates that can vary in a
+face, not just a bound on the number of all varying coordinates. The
+closely related Hamming-support face-dimension observation appears in
+Ercan {[}10, Proposition 16.5{]} in the context of Gaussian rounding.
+The cost and marginal preservation techniques have numerous precedents;
+see the discussion below.
+
+\subsection{2.3. Iterated relaxation on nested
+faces}\label{iterated-relaxation-on-nested-faces}
+
+Start with the face \(P\) itself and with every row active. At each
+step, maximize \(c\cdot x\) over the current face subject to the active
+equalities \(W_i x=t_i\), choosing an extreme point \(x\) of this
+feasible polytope. Initially \(x^0\) is feasible. Replace the current
+face by its minimal face \(F\) containing \(x\). This restriction
+retains \(x\) and therefore does not reduce the current objective value.
+We always have \(x\in\operatorname{relint}F\).
+
+If \(d=\dim F=0\), the selected point is a vertex of \(P\) and we are
+done. Otherwise let \(C\) be the number of active rows. Extreme point
+optimality implies that their restrictions to the direction space of
+\(F\) have rank at least \(d\), and hence \[
+C\ge d .                                                      \tag{7}
+\] To see this, a nonzero direction in that space annihilated by all
+active rows would permit sufficiently small moves in both directions
+inside \(F\) from its relative interior point \(x\), contradicting
+extremality.
+
+For an active row define its still-variable mass to be \[
+R_i=t_i-\sum_{e\notin U(F)}w_{ie}x_e
+   =\sum_{e\in U(F)}w_{ie}x_e .
+\] The fixed-coordinate contribution is permanent as we descend through
+faces. If \(R_i<k\Delta\), drop this row from the system of active
+equalities. At any later integral vertex in the current face its row sum
+is at least the fixed-coordinate contribution, by nonnegativity of the
+weights, so it meets (4).
+
+Such a row must exist. Otherwise, using (6), the column-sum hypothesis
+and (7), we would have \[
+Ck\Delta
+ \le \sum_{i\ \mathrm{active}}R_i
+ = \sum_{e\in U(F)}\biggl(\sum_{i\ \mathrm{active}}w_{ie}\biggr)x_e
+ \le \Delta\sum_{e\in U(F)}x_e
+ \le \Delta kd
+ \le \Delta kC .
+\] All inequalities would then be equalities and \(C=d\). The linear
+function \[
+y\longmapsto
+\sum_{e\in U(F)}\biggl(\sum_{i\ \mathrm{active}}w_{ie}\biggr)y_e
+\] is at most \(\Delta kd\) at every point of \(F\) and attains this
+value at \(x\in\operatorname{relint}F\). It is consequently constant
+throughout \(F\). Adding the fixed-coordinate contributions shows that
+the sum of the active row functionals is constant on \(F\). Their
+restrictions to the direction space have a nontrivial linear dependence,
+so their rank is at most \(C-1=d-1\). This contradicts (7).
+
+Dropping a row leaves the previous point feasible. Every subsequent
+maximization therefore has objective value at least that at the previous
+step. Each nonterminal step drops a row; after all rows have been
+dropped, an extreme point of the face without extra equalities is a
+vertex. The process terminates with a vertex of \(P\), with all
+still-active rows exact and all dropped rows meeting (4), and
+\(c\cdot v\ge c\cdot x^0\).
+
+Finally let \(\mathcal G\) be the finite collection of vertices
+satisfying the row inequalities in (4). If \(x^0\) were outside
+\(\operatorname{conv}\mathcal G\), strict separation would give a vector
+\(c\) with \(c\cdot v<c\cdot x^0\) for every \(v\in\mathcal G\),
+contradicting the just-proved statement for this objective. This proves
+the distribution assertion; the usual Carathéodory bound on its support
+is at most \(\dim P+1\).
+
+The algorithmic description is an existence proof based on exact
+polytope optimization; no assumption about a computationally efficient
+description of an arbitrary \(P\) is made. It is a one-sided discrepancy
+bound, not a two-sided guarantee. Classical iterative degree dropping
+for a single matroid and sparse degree constraints is due to earlier
+work including Bansal, Khandekar and Nagarajan and Király, Lau and
+Singh; see {[}5{]} and Bansal's discussion in {[}6, Section 4.3{]}. More
+recent cost-preserving dependent rounding and weighted discrepancy work
+includes {[}7--9{]}. Our argument is specifically the
+selected-coordinate face bound (6), its equality-case rank
+contradiction, and the consequent strict one-sided bound for polytopes
+satisfying (3). Neither objective-preserving rounding nor separation for
+exact marginals is asserted to be a new technique.
+
+\subsection{2.4. Application to matroid
+intersection}\label{application-to-matroid-intersection}
+
+\textbf{Corollary 2.} If the common independent-set polytope \(P_D\)
+satisfies (3) with \(k=2\), then ABKZ (1) holds, for every partition of
+\(E\) and every fractional parameter \(\zeta\). More strongly, there is
+a distribution on almost-fair common independent sets with every
+marginal equal to \(\alpha\).
+
+This follows by applying Theorem 1 to (2), \(x^0=\alpha\mathbf1\) and
+the color indicators.
+
+For example, suppose that \(M,N\) have a common direct-sum decomposition
+(both are direct sums over the same blocks), and in each block the
+maximum common independent-set size is at most two. Then \(P_D\) is a
+Cartesian product of binary polytopes whose vertices in each factor have
+at most two ones. An edge of a Cartesian product changes just one
+factor, so (3) holds. This application does not depend on the rank of
+either constituent matroid in isolation. Matroid polytope factors, with
+their usual one-element exchange directions, may also be included.
+
+\subsection{2.5. A connected high-rank matching
+example}\label{a-connected-high-rank-matching-example}
+
+Take a graph \(G\) whose simple paths have at most four edges and whose
+even cycles have at most four edges. In its matching polytope, any two
+adjacent matching vertices \(S,T\) have a connected symmetric
+difference, which is an alternating path or even cycle. Here is the
+necessary adjacency fact directly: if the difference had two or more
+components, switching on one component in both matchings would give two
+other feasible vertices with the same midpoint as \(S,T\). That midpoint
+could not lie in the relative interior of the edge
+\([\mathbf1_S,\mathbf1_T]\), because a convex representation of a point
+in a face uses only vertices of that face. Thus the difference is
+connected, and the length assumption implies at most two deletions in
+either direction. For bipartite \(G\) the matching family is the
+intersection of its two star partition matroids, so Corollary 2 applies.
+
+For a concrete connected family, let \(b\ge6\) and let \(T_b\) be the
+tree with one center, \(b\) children of the center, and \(b-1\) private
+leaves joined to each child. Its maximum degree is \(b\), it has \(b^2\)
+edges, and its matching number is \(b\) (choose one private leaf edge at
+each child). The star partition matroids have \(\zeta=b\). Every simple
+path has at most four edges. Consequently (1) holds for every partition
+of its edges, with arbitrary numbers of colors, and the stronger
+arbitrary-fractional-point Theorem 1 holds on the matching polytope.
+
+The matching family here is not a matroid: a center edge at one child is
+incompatible with both a private leaf edge at that child and a center
+edge at another, while those latter two edges form a matching. This
+violates independence augmentation. For even \(b\), one may use \(b/2\)
+color classes, each consisting of the edges incident with two distinct
+children. Each then has \(2b\) edges and its demand in (1) is one, so
+the family has unboundedly many positive demands.
+
+This colored example does not require the other two criteria developed
+below. In fact it lies outside them: the children form one side of the
+bipartition and the center and private leaves the other. On the \(b-1\)
+private leaf edges at one child, all in one color, the rank in the
+child-star matroid is one and in the other matroid it is \(b-1\). In the
+reversed direction, on all \(b\) center edges the ranks are \(b\) and
+one, respectively, while there are only \(b/2\) active colors. Both
+directions therefore violate the rank condition of Theorem 3. Moreover
+any common direct-sum decomposition into blocks would have to keep the
+edges at each vertex together, since every pair of such edges is
+parallel in one of the two matroids. The connected tree forces a single
+block, meeting more than two colors, so Theorem 4's condition fails for
+this partition.
+
+\section{3. A rank-defect criterion on the active
+colors}\label{a-rank-defect-criterion-on-the-active-colors}
+
+We retain the notation of Section 1. Set \[
+q_i=\max\{0,\lfloor\alpha|A_i|\rfloor-1\},
+\qquad
+C=\{i:q_i>0\},
+\qquad
+U_J=\bigcup_{i\in J}A_i .
+\] The colors in \(C\) have positive demands. Those outside \(C\) can be
+ignored.
+
+\textbf{Theorem 3.} Suppose that for all nonempty \(J\subseteq C\) and
+all \(X\subseteq U_J\), \[
+r_M(X)\ge r_N(X)-|J| .                                       \tag{8}
+\] Then (1) holds. In particular this is true for every partition
+whenever, on the whole ground set, \[
+r_M(X)\ge r_N(X)-1\quad\text{for every }X\subseteq E.           \tag{9}
+\] The roles of the two matroids may of course be interchanged.
+
+\textbf{Proof.} If \(C\) is empty take \(S=\varnothing\). Otherwise use
+the single-matroid result {[}1, Theorem 2.1{]} for \(N\). It gives an
+\(N\)-independent \(I\) meeting each active class in at least \(q_i+1\)
+elements, since \(\zeta(N)\le\zeta\). Trim \(I\) to exactly \(q_i+1\) in
+each active class and discard the inactive colors. Since \(I\) is
+\(N\)-independent, (8) gives \[
+r_M(I\cap U_J)\ge |I\cap U_J|-|J|
+                    =\sum_{i\in J}q_i
+                   \quad(J\subseteq C).                      \tag{10}
+\] The empty \(J\) presents no condition. The rank test (10) is the
+standard Rado condition for finding an \(M\)-independent subset of \(I\)
+with exactly \(q_i\) elements of each active color. For completeness,
+equip \(I\) with a partition matroid of capacities \(q_i\). For any
+\(T\subseteq I\) let \(J\) consist of active colors with
+\(|(I\setminus T)\cap A_i|<q_i\). Then (10) implies \[
+r_M(T)\ge \sum_{i\in J}q_i
+                 -\sum_{i\in J}|(I\setminus T)\cap A_i|.
+\] The partition matroid's rank on \(I\setminus T\) is \[
+\sum_{i\in J}|(I\setminus T)\cap A_i|
+                         +\sum_{i\in C\setminus J}q_i .
+\] Hence every split in the matroid intersection min-max formula has
+value at least \(\sum_{i\in C}q_i\). There is a common independent set
+of this size, necessarily attaining every capacity. As a subset of \(I\)
+it is still independent in \(N\). This proves (1).
+
+The condition (8) is color dependent and allows a larger rank defect
+where a subset meets several active classes. The uniform condition (9),
+which in particular allows noncomparable pairs, is a simple
+all-partitions corollary. This argument uses the rank condition and the
+classical Rado or matroid intersection theorem; the latter is not a new
+result.
+
+\subsection{3.1. Noncomparable graphic matroids, noninteger
+parameter}\label{noncomparable-graphic-matroids-noninteger-parameter}
+
+Let \(H\) be the complete graph on \(s\ge9\) vertices except for two
+disjoint missing edges \(ab\) and \(cd\), with \(a,b,c,d\) distinct.
+Label the remaining edges by themselves. Let \(G_M\) be obtained by
+identifying \(a,b\), and \(G_N\) by identifying \(c,d\) (parallel edges
+are retained). Take \(M,N\) to be the respective graphic matroids on the
+same edge labels.
+
+An identification of two vertices decreases the rank of any edge subset
+of a graph by either zero or one: on the spanning subgraph using that
+subset it decreases the number of vertices by one, and decreases the
+number of components by one if and only if the identified vertices were
+in different components. Thus \(|r_M(X)-r_N(X)|\le1\) for every \(X\).
+Theorem 3 applies.
+
+The parameter is exactly \[
+n=\binom{s}{2}-2,\qquad
+\zeta=\frac{n}{s-2}=\frac{s+1}{2}-\frac1{s-2}.                 \tag{11}
+\] Here is a direct density proof. In the first quotient, a connected
+edge-subgraph that uses the merged vertex and \(t\) ordinary vertices
+has at most \(2t+\binom t2\) edges and rank \(t\). For \(1\le t\le s-3\)
+its density is at most \((t+3)/2\le s/2\). If it uses all \(s-2\)
+ordinary vertices the number of edges is at most \(n\) and its rank is
+\(s-2\). A connected edge-subgraph avoiding the merged vertex has
+density at most \((s-2)/2\) by the complete simple graph bound. The
+density of any nonempty edge subset is a rank-weighted average of its
+nonempty connected components. The full quotient is connected, so its
+density \(n/(s-2)>s/2\) is the maximum. The second quotient is
+symmetric. This proves (11), which is noninteger for \(s\ge9\).
+
+The matroids are neither equal nor comparable. Indeed, on the three
+edges \(e=ac,\ f=bc,\ g=ad\), the set \(\{e,f\}\) is dependent in \(M\)
+and independent in \(N\); \(\{e,g\}\) is dependent in \(N\) and
+independent in \(M\); and \(\{f,g\}\) is independent in both. The
+singleton \(\{e\}\) and the two-element set \(\{f,g\}\) also show that
+the common family is not a matroid, by failed augmentation. Both
+matroids have rank \(s-2\), while the ground-set size is \(n\), so these
+are not the two-complementary-base dual pairs discussed in {[}2{]}.
+Moreover \(\lceil2\zeta\rceil=s+1\), and \(n\ge3(s+1)\) for \(s\ge9\),
+so one may partition the edge set into at least three positive-demand
+classes (for example, three classes of size at least
+\(\lceil2\zeta\rceil\)). The theorem gives (1) for all partitions, not
+just these choices. This illustrates a high-rank family with a genuinely
+fractional covering parameter and nonmatroid common independence.
+
+\section{4. Pseudoforest interaction of common direct-sum
+blocks}\label{pseudoforest-interaction-of-common-direct-sum-blocks}
+
+Suppose \(E\) is partitioned into nonempty blocks \(V_b\), and both
+\(M\) and \(N\) are direct sums of their respective restrictions to
+these blocks. Assume that every block meets at most two colors. Make a
+multigraph on the colors: each block meeting two colors is one edge
+between those colors; a block meeting a single color is omitted from the
+multigraph. A pseudoforest is a graph in which every connected component
+has at most one cycle, with a pair of parallel edges counted as a cycle
+of length two. Equivalently each component has at most as many edges as
+vertices. These conditions allow arbitrary rank and arbitrary block
+sizes.
+
+\textbf{Theorem 4.} If this color multigraph is a pseudoforest, then
+ABKZ (1) holds. In particular there is no requirement that
+\(\alpha|V_b|\) or the expected count \(\alpha|A_i\cap V_b|\) be
+integral.
+
+We first prove the local ingredients, then the global rounding.
+
+\subsection{4.1. A one-hole chain}\label{a-one-hole-chain}
+
+The following is the old common-independent-set interpolation mechanism
+{[}1, Lemma 3.2{]}, with its size-one extension spelled out. Suppose
+there is a common independent set \(T\) of size \(h\ge1\). Any common
+independent set \(R\) of size \(h\) or \(h-1\) can be joined to \(T\) by
+a sequence of common independent sets of those sizes, in which the count
+in any fixed color changes by at most one at each step.
+
+Indeed, if a size-\(h\) current set differs from \(T\), remove an
+element outside \(T\). At a size-\((h-1)\) current set \(R\), augment in
+\(M\) by an element \(t\in T\setminus R\). If \(R+t\) is also
+independent in \(N\), take it. Otherwise its unique \(N\)-circuit
+contains an element of \(R\setminus T\): if not, that circuit would be
+contained in the \(N\)-independent set \(T\). Delete this element,
+simultaneously making the swap from \(R\) to another size-\((h-1)\)
+common independent set. Each such augmentation step increases
+\(|R\cap T|\) by one, while any preparatory deletion was outside \(T\).
+Eventually the sequence reaches \(T\). A deletion, addition, or single
+swap changes a color count by at most one. This argument makes no claim
+about reconfiguration through size-\(h\) sets alone.
+
+\subsection{4.2. Rounding the total size of one
+block}\label{rounding-the-total-size-of-one-block}
+
+Fix a block \(V_b\), and let \[
+F_b=\lfloor\alpha|V_b|\rfloor,\qquad
+G_b=\lceil\alpha|V_b|\rceil .
+\] The restriction of \(\alpha\mathbf1\) is in the local common
+independent polytope \(P_b\) by (2). We claim that it is a convex
+combination of local common independent sets whose sizes belong to
+\(\{F_b,G_b\}\).
+
+Indeed, intersecting \(P_b\) with the upper cardinality bound
+\(x(V_b)\le G_b\) gives the common independent polytope of the two
+matroids truncated at \(G_b\), hence an integral polytope by (2).
+Intersect it further with \(x(V_b)\ge F_b\). Every vertex of the
+resulting slice strictly above the lower plane is already a vertex of
+the first polytope. A vertex on the lower plane is a vertex of its
+section \(x(V_b)=F_b\). This section is also the upper-cardinality face
+of \(P_b\) truncated at \(F_b\), and is therefore integral. (If a
+section is empty it contributes no vertices.) Thus the whole slice is
+integral, and contains the restricted uniform point. Since \(G_b-F_b\)
+is zero or one, the claimed convex combination follows.
+
+Suppose the block meets two colors, with expected counts \(t_1,t_2\) and
+\(t_1+t_2=\alpha|V_b|\). Let integer quotas \(p_1,p_2\) be chosen so
+that \[
+p_i\in\{\lfloor t_i\rfloor,\lceil t_i\rceil\},\qquad
+h=p_1+p_2\in\{F_b,G_b\}.                                    \tag{12}
+\] For either designated endpoint color, there is a local common
+independent set meeting its quota minus one, and meeting the other quota
+exactly or better. To prove the assertion, assume it is the second color
+that may lose one, and aim to meet the first quota \(p_1\). If \(h=0\)
+the empty set suffices. Otherwise the preceding convex combination
+provides endpoint-heavy sets \(S_1,S_2\) with at least \(p_1,p_2\)
+elements in their respective colors: the maximum integer count on a
+support of mean \(t_i\) is at least \(\lceil t_i\rceil\).
+
+If \(h=F_b\), trim each of these sets to size \(h\) while preserving its
+indicated lower quota. This is possible since \(p_i\le h\). If
+\(h=G_b>F_b\), the two sets already have sizes \(h-1\) or \(h\), and
+there exists a size-\(h\) set because the convex combination has mean
+cardinality \(\alpha|V_b|>h-1\). If \(F_b=G_b\) use the equal-size case.
+In all cases we may use Section 4.1 to join the two endpoint-heavy sets
+by a chain of sets of sizes \(h-1\) or \(h\) (joining through a
+size-\(h\) set if necessary). The first endpoint has first-color count
+at least \(p_1\), and the second at most \(h-p_2=p_1\). At some point
+the first-color count is exactly \(p_1\). The size there is at least
+\(h-1\), so its other-color count is at least \(p_2-1\). Interchanging
+colors proves the other designation.
+
+If a block meets one color, there is simply a common independent set
+meeting any integer local quota \(\lfloor\alpha|V_b|\rfloor\) or
+\(\lceil\alpha|V_b|\rceil\), by the same convex combination. No loss is
+necessary.
+
+The original two-part bound (1) is already implicit in the old proof of
+Theorem 2.7 of {[}1{]}. Indeed, in its truncation to size
+\(g=\lfloor\alpha|E|\rfloor\) the uniform fractional support of
+size-\(g\) sets has mean color counts \(g|A_i|/|E|\). For each of the
+two colors \[
+\left\lceil g|A_i|/|E|\right\rceil
+                 \ge \lfloor\alpha|A_i|\rfloor ,
+\] since the difference before rounding is less than one. Endpoint-heavy
+sets for these two integer targets exist, their targets sum to at most
+\(g\), and the one-hole chain gives a representative meeting both
+targets minus one. In particular the local chain reasoning above is not
+claimed as new for a single two-color block. The further ingredient here
+is the coordinated accounting of the losses across overlapping colors in
+many blocks.
+
+\subsection{4.3. Global flow and
+orientation}\label{global-flow-and-orientation}
+
+For each nonempty incidence of color \(i\) with block \(V_b\) put
+\(t_{bi}=\alpha|V_b\cap A_i|\). We choose integer quotas \(p_{bi}\)
+simultaneously with \[
+\begin{split}
+\lfloor t_{bi}\rfloor &\le p_{bi}\le\lceil t_{bi}\rceil,\\
+F_b&\le \sum_i p_{bi}\le G_b,\\
+\lfloor\alpha|A_i|\rfloor
+ &\le \sum_b p_{bi}\le \lceil\alpha|A_i|\rceil .
+\end{split}                                                  \tag{13}
+\] This is an integral network flow problem. Use directed arcs from a
+source to each block with capacity interval \([F_b,G_b]\), arcs from
+blocks to their incident colors with intervals
+\([\lfloor t_{bi}\rfloor,\lceil t_{bi}\rceil]\), and arcs from colors to
+a sink with intervals given by the last line of (13). An additional arc
+from the sink to the source with interval \([0,|E|]\) closes a
+circulation. The actual values \(t_{bi}\) give a feasible fractional
+circulation since \(\alpha\le1\). All bounds are integers, so the
+integral circulation theorem gives (13). Equivalently, this is
+integrality of the node-arc incidence matrix with integral upper and
+lower bounds.
+
+Orient the multigraph of two-color blocks so that each color has
+indegree at most one. For every tree component choose a root and orient
+away from it. In each unicyclic component orient the cycle cyclically
+and direct each attached tree away from the cycle; this works also for a
+two-edge parallel cycle. Thus the pseudoforest hypothesis ensures this
+orientation.
+
+For a two-color block corresponding to a directed edge, use Section 4.2
+with its head as the designated color that may lose one. Its tail meets
+its quota. For a one-color block the quota is met. Since each color is a
+head at most once, the union \(S\) of all these local common independent
+sets satisfies \[
+|S\cap A_i|\ge\sum_b p_{bi}-1
+                     \ge\lfloor\alpha|A_i|\rfloor-1 .
+\] Both matroids are direct sums over the blocks, so their local common
+independent sets unite to a global common independent set. This proves
+Theorem 4, including noninteger local expected cardinalities.
+
+\subsection{4.4. Examples with unbounded local ranks and many
+colors}\label{examples-with-unbounded-local-ranks-and-many-colors}
+
+Let \(m\ge4\) colors form a cycle. For each successive pair \(i,i+1\)
+(indices modulo \(m\)), take a disjoint complete bipartite graph
+\(K_{r,r}\), where \(r\) is even and \(r\ge6\). Color its edges by
+checkerboard parity of the two endpoint indices: assign even parity to
+color \(i\) and odd parity to color \(i+1\). Take the two star partition
+matroids on the disjoint union of these graphs. The parameter is
+\(\zeta=r\), and each color receives half the edges of each of two
+blocks, hence \(r^2\) edges in all. Its target in (1) is \(r-1\). The
+color multigraph is a cycle, so Theorem 4 applies. The example has
+arbitrary numbers of active colors and unbounded local ranks.
+
+Neither Corollary 2 nor Theorem 3 covers this partition. A single
+\(K_{r,r}\) has two alternating perfect matchings whose union is a
+single \(2r\)-cycle. Their indicator segment is an edge of its matching
+polytope: restrict coordinates to that cycle and maximize cardinality at
+\(r\); the only two vertices on the resulting face are those matchings.
+The edge deletes \(r>2\) elements on either side. In a product with the
+other blocks this remains an edge. Also, in one color a row star
+comprises \(r/2\) edges; their ranks in the two matroids are one and
+\(r/2\). A column star gives the reversed ranks. The defect \(r/2-1>1\)
+violates (8) for a single active color in either direction. These
+examples are not the already known path case or the single \(K_{n,n}\)
+instance with at most three colors.
+
+Noninteger local totals can be illustrated separately by taking cycle
+blocks \(K_{3,3}\), each split into four and five edges (the assignment
+can alternate), and adding a single-color \(K_{4,4}\) block in a new
+color. The global parameter is four. Every cycle block has fractional
+expected size \(9/4\), not an integer, but the same flow and one-hole
+proof applies. Appendix A checks concrete choices of integer flow quotas
+and resulting local matchings for several such cycles, as well as
+integer-size cycle examples.
+
+\section{5. Scope of the results}\label{scope-of-the-results}
+
+The three sufficient conditions have different origins. Theorem 1 is
+formulated for arbitrary binary polytopes and gives a prescribed-mean,
+objective-preserving, one-sided rounding result under a local edge
+condition. Theorem 3 depends on inequalities for ranks on active color
+unions. Theorem 4 allows unrestricted common-independent behavior within
+each block, but controls how their loss budgets interact across colors.
+In particular none requires the global partition to have only two or
+three parts. We make no assertion that every matroid intersection
+satisfies any of these conditions, and do not claim (1) in full
+generality. The note does not address the separate
+balancing-of-two-common-sets conjecture, Conjecture 3.5 of {[}1{]}, or
+the general covering-number conjectures.
+
+The prior-art screen comprised the original paper, current academic
+titles and abstracts and a bounded GitHub code search. Relevant earlier
+results and closely related rounding techniques are explicitly credited.
+No matching general short-edge selected-mass bound, active-color
+rank-defect condition or pseudoforest block theorem was found in the
+material screened; this is not a certification of absolute priority.
+
+\section{References}\label{references}
+
+{[}1{]} R. Aharoni, E. Berger, D. Kotlar and R. Ziv, \emph{Fair
+representation in the intersection of two matroids}, Electronic Journal
+of Combinatorics 24(4) (2017), P4.10. Final journal PDF, pp.~4--7,
+Conjectures 1.11 and 2.2, Theorems 1.10, 2.1, 2.3--2.7, Lemmas 3.1--3.2
+and the proof of Theorem 2.7. \href{https://doi.org/10.37236/6946}{DOI};
+\href{https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i4p10/pdf/}{PDF}.
+
+{[}2{]} H. Akrami, S. Liu, R. Raj and L. A. Végh, \emph{Matroids are
+equitable}, Combinatorica 46 (2026), article 22. Theorem 1.1, Corollary
+1.2 and Section 1.2, Conjecture 1.15.
+\href{https://doi.org/10.1007/s00493-026-00217-y}{DOI}.
+
+{[}3{]} A. Othman and E. Berger, \emph{Almost fair perfect matchings in
+complete bipartite graphs}, Discrete Mathematics 347(4) (2024), 113865.
+\href{https://doi.org/10.1016/j.disc.2023.113865}{DOI}.
+
+{[}4{]} S. Balasubramanian, B. Kalyanasundaram and M. Velauthapillai,
+\emph{Achieving fairness with hard constraints in scheduling, matching,
+and matroid intersection}, arXiv:2612.47190v1 (29 December 2026),
+abstract. \href{https://arxiv.org/abs/2612.47190v1}{arXiv}.
+
+{[}5{]} T. Király, L. C. Lau and M. Singh, \emph{Degree bounded matroids
+and submodular flows}, Combinatorica 32(6) (2012), 703--720.
+\href{https://doi.org/10.1007/s00493-012-2760-6}{DOI}.
+
+{[}6{]} N. Bansal, \emph{On a generalization of iterated and randomized
+rounding}, Theory of Computing 20(6) (2024), 1--23, Section 4.3.
+\href{https://doi.org/10.4086/toc.2024.v020a006}{DOI}.
+
+{[}7{]} L. Rohwedder, A. Rouhani and L. Wennmann, \emph{Cost preserving
+dependent rounding for allocation problems}, ICALP 2025, LIPIcs 334,
+127:1--127:20.
+\href{https://doi.org/10.4230/LIPIcs.ICALP.2025.127}{DOI}.
+
+{[}8{]} K. Bérczi, S. Liu, V. Reis and J. Tarnawski, \emph{Weighted
+equitability and matroid-constrained discrepancy}, arXiv:2608.13983v1
+(14 August 2026), abstract.
+\href{https://arxiv.org/abs/2608.13983v1}{arXiv}.
+
+{[}9{]} M. Cherniavskii, A. Kupavskii, S. Moiseev and A. Shekhovtsov,
+\emph{Approximation algorithms via discrepancy with hard constraints},
+arXiv:2610.16079v1 (12 October 2026), abstract.
+\href{https://arxiv.org/abs/2610.16079v1}{arXiv}.
+
+{[}10{]} E. Ercan, \emph{Matrix balancing in every norm: positive
+multipliers and sharp Schatten discrepancy}, Hexagon preprint
+2612.02167v1 (December 2026), Proposition 16.5 and the related Gaussian
+rounding discussion.
+\href{https://hexagonmath.org/2612.02167v1}{Versioned record}.
+
+{[}11{]} Public repository note, \emph{Fair rounding beyond bipartite
+matching and the linear obstruction for three matroids}, 30 December
+2026. Abstract/status only was checked, not its proofs.
+\href{https://github.com/blakestone-x/math/blob/2b9a6f8ab9e9b8405199469d38f562b806859057/Combinatorics/BalasubramanianKalyanasundaramVelauthapillai-FairRounding-GeneralBMatching-ThreeMatroidSharpBoundary-20261230/manuscript.tex}{Pinned
+repository file}. The abstract claims logarithmic rounding for general
+multigraph b-matchings in the integral hull, per-color loss at most six
+for matching, constant existential loss for two strongly base-orderable
+matroids, and a linear obstruction for three partition matroids. It has
+a different scope from our floor-minus-one condition.
+
+{[}12{]} R. Luo, \emph{Cyclic base orderings of matroids}, MIT PRIMES
+manuscript, 18 March 2024, p.~11, Conjecture 5.5.
+\href{https://math.mit.edu/research/highschool/primes/materials/2023/Luo.pdf}{PDF}.
+
+\section{Appendix A. Exact illustrative
+verification}\label{appendix-a.-exact-illustrative-verification}
+
+The following standalone Python 3 program uses only the standard
+library. All numerical comparisons are integral or rational; no
+numerical LP tolerance is used. It enumerates the matchings of two small
+depth-two trees, checks the connected symmetric differences, tests
+weighted one-sided loss and cost comparisons for finite objective
+examples, checks the rank-gap and density examples, exhausts the
+two-color local matching quotas for \(K_{3,3}\) at parameters \(1/3\)
+and \(1/4\), constructs quota assignments and matchings for several
+cycles, and checks the checkerboard witnesses. The checks illustrate the
+formulas and constructions; they are not an exhaustive proof of the
+general rounding theorem, nor a claim that all possible weighted
+objectives have been enumerated. Run:
+
+\texttt{python3\ -B\ verify.py}
+
+The standalone file is exactly the code below; its actual output is
+stored separately in \texttt{verification.txt}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact illustrative checks for the structural theorems; not the proofs."""}
+
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction }\ImportTok{as}\NormalTok{ F}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations, product}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ ceil, floor}
+
+
+\KeywordTok{def}\NormalTok{ members(mask, n):}
+    \ControlFlowTok{return}\NormalTok{ [i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ mask }\OperatorTok{\textgreater{}\textgreater{}}\NormalTok{ i }\OperatorTok{\&} \DecValTok{1}\NormalTok{]}
+
+
+\KeywordTok{def}\NormalTok{ matching\_masks(edges):}
+    \KeywordTok{def}\NormalTok{ visit(i, used, mask):}
+        \ControlFlowTok{if}\NormalTok{ i }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(edges):}
+            \ControlFlowTok{yield}\NormalTok{ mask}
+            \ControlFlowTok{return}
+        \ControlFlowTok{yield} \ControlFlowTok{from}\NormalTok{ visit(i }\OperatorTok{+} \DecValTok{1}\NormalTok{, used, mask)}
+\NormalTok{        u, v }\OperatorTok{=}\NormalTok{ edges[i]}
+        \ControlFlowTok{if}\NormalTok{ u }\KeywordTok{not} \KeywordTok{in}\NormalTok{ used }\KeywordTok{and}\NormalTok{ v }\KeywordTok{not} \KeywordTok{in}\NormalTok{ used:}
+            \ControlFlowTok{yield} \ControlFlowTok{from}\NormalTok{ visit(i }\OperatorTok{+} \DecValTok{1}\NormalTok{, used }\OperatorTok{|}\NormalTok{ \{u, v\}, mask }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ i))}
+    \ControlFlowTok{return} \BuiltInTok{list}\NormalTok{(visit(}\DecValTok{0}\NormalTok{, }\BuiltInTok{set}\NormalTok{(), }\DecValTok{0}\NormalTok{))}
+
+
+\KeywordTok{def}\NormalTok{ connected\_edges(edges, mask):}
+\NormalTok{    remaining }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(members(mask, }\BuiltInTok{len}\NormalTok{(edges)))}
+    \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ remaining:}
+        \ControlFlowTok{return} \VariableTok{False}
+\NormalTok{    i }\OperatorTok{=}\NormalTok{ remaining.pop()}
+\NormalTok{    seen }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(edges[i])}
+    \ControlFlowTok{while}\NormalTok{ remaining:}
+\NormalTok{        hits }\OperatorTok{=}\NormalTok{ \{j }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ remaining }\ControlFlowTok{if}\NormalTok{ seen.intersection(edges[j])\}}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ hits:}
+            \ControlFlowTok{return} \VariableTok{False}
+        \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ hits:}
+\NormalTok{            seen.update(edges[j])}
+\NormalTok{        remaining }\OperatorTok{{-}=}\NormalTok{ hits}
+    \ControlFlowTok{return} \VariableTok{True}
+
+
+\KeywordTok{def}\NormalTok{ depth\_two\_tree(b):}
+    \ControlFlowTok{return}\NormalTok{ [(}\DecValTok{0}\NormalTok{, i) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, b }\OperatorTok{+} \DecValTok{1}\NormalTok{)] }\OperatorTok{+}\NormalTok{ [}
+\NormalTok{        (i, b }\OperatorTok{+} \DecValTok{1} \OperatorTok{+}\NormalTok{ (i }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{*}\NormalTok{ (b }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{+}\NormalTok{ j)}
+        \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, b }\OperatorTok{+} \DecValTok{1}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(b }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+\NormalTok{    ]}
+
+
+\KeywordTok{def}\NormalTok{ weighted\_objective\_checks(edges, masks, b):}
+    \CommentTok{\# Uniform fractional point 1/b lies in the matching polytope.}
+    \CommentTok{\# Check exact strict losses and objective comparisons by enumeration.}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(edges)}
+\NormalTok{    x }\OperatorTok{=}\NormalTok{ [F(}\DecValTok{1}\NormalTok{, b)] }\OperatorTok{*}\NormalTok{ n}
+\NormalTok{    objective\_cases }\OperatorTok{=} \DecValTok{0}
+\NormalTok{    minimum\_good }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(masks)}
+\NormalTok{    chosen }\OperatorTok{=}\NormalTok{ [members(v, n) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ masks]}
+    \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{10}\NormalTok{):}
+\NormalTok{        rows }\OperatorTok{=}\NormalTok{ [[F((}\DecValTok{7} \OperatorTok{*}\NormalTok{ j }\OperatorTok{+} \DecValTok{5} \OperatorTok{*}\NormalTok{ t }\OperatorTok{+}\NormalTok{ i }\OperatorTok{*}\NormalTok{ (j }\OperatorTok{+} \DecValTok{3}\NormalTok{)) }\OperatorTok{\%} \DecValTok{3}\NormalTok{, }\DecValTok{2}\NormalTok{)}
+                 \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{)]}
+\NormalTok{        delta }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(row[j] }\ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ rows) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+        \ControlFlowTok{assert}\NormalTok{ delta }\OperatorTok{\textgreater{}} \DecValTok{0}
+\NormalTok{        targets }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{(row[j] }\OperatorTok{*}\NormalTok{ x[j] }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)) }\ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ rows]}
+\NormalTok{        good }\OperatorTok{=}\NormalTok{ [S }\ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ chosen }\ControlFlowTok{if} \BuiltInTok{all}\NormalTok{(}
+            \BuiltInTok{sum}\NormalTok{(rows[i][j] }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ S) }\OperatorTok{\textgreater{}}\NormalTok{ targets[i] }\OperatorTok{{-}} \DecValTok{2} \OperatorTok{*}\NormalTok{ delta}
+            \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(rows))}
+\NormalTok{        )]}
+        \ControlFlowTok{assert}\NormalTok{ good}
+\NormalTok{        minimum\_good }\OperatorTok{=} \BuiltInTok{min}\NormalTok{(minimum\_good, }\BuiltInTok{len}\NormalTok{(good))}
+        \ControlFlowTok{for}\NormalTok{ h }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{15}\NormalTok{):}
+\NormalTok{            c }\OperatorTok{=}\NormalTok{ [((}\DecValTok{17} \OperatorTok{*}\NormalTok{ j }\OperatorTok{+} \DecValTok{11} \OperatorTok{*}\NormalTok{ h }\OperatorTok{+} \DecValTok{3} \OperatorTok{*}\NormalTok{ j }\OperatorTok{*}\NormalTok{ h }\OperatorTok{+}\NormalTok{ t) }\OperatorTok{\%} \DecValTok{13}\NormalTok{) }\OperatorTok{{-}} \DecValTok{6}
+                 \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+            \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(c[j] }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ S) }\ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ good) }\OperatorTok{\textgreater{}=} \BuiltInTok{sum}\NormalTok{(}
+\NormalTok{                c[j] }\OperatorTok{*}\NormalTok{ x[j] }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+\NormalTok{            objective\_cases }\OperatorTok{+=} \DecValTok{1}
+    \ControlFlowTok{return}\NormalTok{ objective\_cases, minimum\_good}
+
+
+\KeywordTok{def}\NormalTok{ tree\_checks():}
+    \ControlFlowTok{for}\NormalTok{ b }\KeywordTok{in}\NormalTok{ (}\DecValTok{3}\NormalTok{, }\DecValTok{4}\NormalTok{):}
+\NormalTok{        edges }\OperatorTok{=}\NormalTok{ depth\_two\_tree(b)}
+\NormalTok{        masks }\OperatorTok{=}\NormalTok{ matching\_masks(edges)}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(edges) }\OperatorTok{==}\NormalTok{ b }\OperatorTok{*}\NormalTok{ b}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(masks) }\OperatorTok{==} \DecValTok{2} \OperatorTok{*}\NormalTok{ b }\OperatorTok{**}\NormalTok{ b}
+        \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(v.bit\_count() }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ masks) }\OperatorTok{==}\NormalTok{ b}
+\NormalTok{        connected\_pairs }\OperatorTok{=} \DecValTok{0}
+        \ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ combinations(masks, }\DecValTok{2}\NormalTok{):}
+            \ControlFlowTok{if}\NormalTok{ connected\_edges(edges, u }\OperatorTok{\^{}}\NormalTok{ v):}
+                \ControlFlowTok{assert}\NormalTok{ (u }\OperatorTok{\&} \OperatorTok{\textasciitilde{}}\NormalTok{v).bit\_count() }\OperatorTok{\textless{}=} \DecValTok{2}
+                \ControlFlowTok{assert}\NormalTok{ (v }\OperatorTok{\&} \OperatorTok{\textasciitilde{}}\NormalTok{u).bit\_count() }\OperatorTok{\textless{}=} \DecValTok{2}
+\NormalTok{                connected\_pairs }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{        cases, good }\OperatorTok{=}\NormalTok{ weighted\_objective\_checks(edges, masks, b)}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"T\_}\SpecialCharTok{\{}\NormalTok{b}\SpecialCharTok{\}}\SpecialStringTok{: matchings=}\SpecialCharTok{\{}\BuiltInTok{len}\NormalTok{(masks)}\SpecialCharTok{\}}\SpecialStringTok{, "}
+              \SpecialStringTok{f"connected{-}difference pairs=}\SpecialCharTok{\{}\NormalTok{connected\_pairs}\SpecialCharTok{\}}\SpecialStringTok{, "}
+              \SpecialStringTok{f"weighted objective cases=}\SpecialCharTok{\{}\NormalTok{cases}\SpecialCharTok{\}}\SpecialStringTok{, min good=}\SpecialCharTok{\{}\NormalTok{good}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ graphic\_edges(s):}
+    \CommentTok{\# a,b,c,d are 0,1,2,3. The common edge labels exclude ab and cd.}
+\NormalTok{    H }\OperatorTok{=}\NormalTok{ [e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(s), }\DecValTok{2}\NormalTok{)}
+         \ControlFlowTok{if}\NormalTok{ e }\KeywordTok{not} \KeywordTok{in}\NormalTok{ ((}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{), (}\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{))]}
+\NormalTok{    P }\OperatorTok{=}\NormalTok{ [(}\DecValTok{0} \ControlFlowTok{if}\NormalTok{ u }\OperatorTok{==} \DecValTok{1} \ControlFlowTok{else}\NormalTok{ u, }\DecValTok{0} \ControlFlowTok{if}\NormalTok{ v }\OperatorTok{==} \DecValTok{1} \ControlFlowTok{else}\NormalTok{ v) }\ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ H]}
+\NormalTok{    Q }\OperatorTok{=}\NormalTok{ [(}\DecValTok{2} \ControlFlowTok{if}\NormalTok{ u }\OperatorTok{==} \DecValTok{3} \ControlFlowTok{else}\NormalTok{ u, }\DecValTok{2} \ControlFlowTok{if}\NormalTok{ v }\OperatorTok{==} \DecValTok{3} \ControlFlowTok{else}\NormalTok{ v) }\ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ H]}
+    \ControlFlowTok{return}\NormalTok{ H, P, Q}
+
+
+\KeywordTok{def}\NormalTok{ graphic\_rank(edges, mask, n):}
+\NormalTok{    parent }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(n))}
+    \KeywordTok{def}\NormalTok{ find(i):}
+        \ControlFlowTok{while}\NormalTok{ parent[i] }\OperatorTok{!=}\NormalTok{ i:}
+\NormalTok{            parent[i] }\OperatorTok{=}\NormalTok{ parent[parent[i]]}
+\NormalTok{            i }\OperatorTok{=}\NormalTok{ parent[i]}
+        \ControlFlowTok{return}\NormalTok{ i}
+\NormalTok{    r }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ members(mask, }\BuiltInTok{len}\NormalTok{(edges)):}
+\NormalTok{        u, v }\OperatorTok{=}\NormalTok{ edges[i]}
+\NormalTok{        u, v }\OperatorTok{=}\NormalTok{ find(u), find(v)}
+        \ControlFlowTok{if}\NormalTok{ u }\OperatorTok{!=}\NormalTok{ v:}
+\NormalTok{            parent[u] }\OperatorTok{=}\NormalTok{ v}
+\NormalTok{            r }\OperatorTok{+=} \DecValTok{1}
+    \ControlFlowTok{return}\NormalTok{ r}
+
+
+\KeywordTok{def}\NormalTok{ vertex\_density(edges):}
+\NormalTok{    V }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(\{u }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ edges }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in}\NormalTok{ e\})}
+\NormalTok{    best }\OperatorTok{=}\NormalTok{ F(}\DecValTok{0}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ size }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{2}\NormalTok{, }\BuiltInTok{len}\NormalTok{(V) }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ W }\KeywordTok{in}\NormalTok{ combinations(V, size):}
+\NormalTok{            W }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(W)}
+\NormalTok{            count }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(u }\KeywordTok{in}\NormalTok{ W }\KeywordTok{and}\NormalTok{ v }\KeywordTok{in}\NormalTok{ W }\ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ edges)}
+\NormalTok{            best }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(best, F(count, size }\OperatorTok{{-}} \DecValTok{1}\NormalTok{))}
+    \ControlFlowTok{return}\NormalTok{ best}
+
+
+\KeywordTok{def}\NormalTok{ graphic\_checks():}
+    \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ (}\DecValTok{4}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{6}\NormalTok{):}
+\NormalTok{        H, P, Q }\OperatorTok{=}\NormalTok{ graphic\_edges(s)}
+\NormalTok{        gap }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{abs}\NormalTok{(graphic\_rank(P, mask, s) }\OperatorTok{{-}}
+\NormalTok{                      graphic\_rank(Q, mask, s))}
+                  \ControlFlowTok{for}\NormalTok{ mask }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}} \BuiltInTok{len}\NormalTok{(H)))}
+        \ControlFlowTok{assert}\NormalTok{ gap }\OperatorTok{==} \DecValTok{1}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"graphic s=}\SpecialCharTok{\{}\NormalTok{s}\SpecialCharTok{\}}\SpecialStringTok{: all }\SpecialCharTok{\{}\DecValTok{1} \OperatorTok{\textless{}\textless{}} \BuiltInTok{len}\NormalTok{(H)}\SpecialCharTok{\}}\SpecialStringTok{ subsets, rank gap=}\SpecialCharTok{\{}\NormalTok{gap}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ (}\DecValTok{9}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{11}\NormalTok{, }\DecValTok{12}\NormalTok{):}
+\NormalTok{        H, P, Q }\OperatorTok{=}\NormalTok{ graphic\_edges(s)}
+\NormalTok{        n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(H)}
+        \ControlFlowTok{assert}\NormalTok{ n }\OperatorTok{==}\NormalTok{ s }\OperatorTok{*}\NormalTok{ (s }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{//} \DecValTok{2} \OperatorTok{{-}} \DecValTok{2}
+\NormalTok{        zeta }\OperatorTok{=}\NormalTok{ F(s }\OperatorTok{+} \DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{) }\OperatorTok{{-}}\NormalTok{ F(}\DecValTok{1}\NormalTok{, s }\OperatorTok{{-}} \DecValTok{2}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ zeta }\OperatorTok{==}\NormalTok{ F(n, s }\OperatorTok{{-}} \DecValTok{2}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ zeta.denominator }\OperatorTok{\textgreater{}} \DecValTok{1}
+        \ControlFlowTok{assert}\NormalTok{ vertex\_density(P) }\OperatorTok{==}\NormalTok{ vertex\_density(Q) }\OperatorTok{==}\NormalTok{ zeta}
+        \ControlFlowTok{assert}\NormalTok{ n }\OperatorTok{\textgreater{}=} \DecValTok{3} \OperatorTok{*}\NormalTok{ ceil(}\DecValTok{2} \OperatorTok{*}\NormalTok{ zeta)}
+\NormalTok{        e, f, g }\OperatorTok{=}\NormalTok{ (H.index(pair) }\ControlFlowTok{for}\NormalTok{ pair }\KeywordTok{in}\NormalTok{ ((}\DecValTok{0}\NormalTok{, }\DecValTok{2}\NormalTok{), (}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{), (}\DecValTok{0}\NormalTok{, }\DecValTok{3}\NormalTok{)))}
+        \ControlFlowTok{assert}\NormalTok{ graphic\_rank(P, (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ e) }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ f), s) }\OperatorTok{==} \DecValTok{1}
+        \ControlFlowTok{assert}\NormalTok{ graphic\_rank(Q, (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ e) }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ g), s) }\OperatorTok{==} \DecValTok{1}
+        \ControlFlowTok{assert}\NormalTok{ graphic\_rank(P, (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ f) }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ g), s) }\OperatorTok{==} \DecValTok{2}
+        \ControlFlowTok{assert}\NormalTok{ graphic\_rank(Q, (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ f) }\OperatorTok{|}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ g), s) }\OperatorTok{==} \DecValTok{2}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"graphic s=}\SpecialCharTok{\{}\NormalTok{s}\SpecialCharTok{\}}\SpecialStringTok{: n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{, zeta=}\SpecialCharTok{\{}\NormalTok{zeta}\SpecialCharTok{\}}\SpecialStringTok{, "}
+              \SpecialStringTok{f"three active classes possible, exchange fails"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ complete\_bipartite(r):}
+    \ControlFlowTok{return}\NormalTok{ [(u, r }\OperatorTok{+}\NormalTok{ v) }\ControlFlowTok{for}\NormalTok{ u }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r)]}
+
+
+\KeywordTok{def}\NormalTok{ local\_options(A, n, denom):}
+\NormalTok{    t1, t2 }\OperatorTok{=}\NormalTok{ F(A.bit\_count(), denom), F(n }\OperatorTok{{-}}\NormalTok{ A.bit\_count(), denom)}
+    \ControlFlowTok{return}\NormalTok{ [(q, q2) }\ControlFlowTok{for}\NormalTok{ q }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(\{floor(t1), ceil(t1)\})}
+            \ControlFlowTok{for}\NormalTok{ q2 }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(\{floor(t2), ceil(t2)\})}
+            \ControlFlowTok{if}\NormalTok{ floor(t1 }\OperatorTok{+}\NormalTok{ t2) }\OperatorTok{\textless{}=}\NormalTok{ q }\OperatorTok{+}\NormalTok{ q2 }\OperatorTok{\textless{}=}\NormalTok{ ceil(t1 }\OperatorTok{+}\NormalTok{ t2)]}
+
+
+\KeywordTok{def}\NormalTok{ local\_checks():}
+\NormalTok{    edges }\OperatorTok{=}\NormalTok{ complete\_bipartite(}\DecValTok{3}\NormalTok{)}
+\NormalTok{    masks }\OperatorTok{=}\NormalTok{ matching\_masks(edges)}
+\NormalTok{    full }\OperatorTok{=}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}} \BuiltInTok{len}\NormalTok{(edges)) }\OperatorTok{{-}} \DecValTok{1}
+    \ControlFlowTok{for}\NormalTok{ denom }\KeywordTok{in}\NormalTok{ (}\DecValTok{3}\NormalTok{, }\DecValTok{4}\NormalTok{):}
+\NormalTok{        checks }\OperatorTok{=} \DecValTok{0}
+        \ControlFlowTok{for}\NormalTok{ A }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(full }\OperatorTok{+} \DecValTok{1}\NormalTok{):}
+            \ControlFlowTok{for}\NormalTok{ q, q2 }\KeywordTok{in}\NormalTok{ local\_options(A, }\BuiltInTok{len}\NormalTok{(edges), denom):}
+\NormalTok{                h }\OperatorTok{=}\NormalTok{ q }\OperatorTok{+}\NormalTok{ q2}
+                \ControlFlowTok{for}\NormalTok{ tail\_first }\KeywordTok{in}\NormalTok{ (}\VariableTok{True}\NormalTok{, }\VariableTok{False}\NormalTok{):}
+\NormalTok{                    need1 }\OperatorTok{=}\NormalTok{ q }\OperatorTok{{-}}\NormalTok{ (}\KeywordTok{not}\NormalTok{ tail\_first)}
+\NormalTok{                    need2 }\OperatorTok{=}\NormalTok{ q2 }\OperatorTok{{-}}\NormalTok{ tail\_first}
+                    \ControlFlowTok{assert} \BuiltInTok{any}\NormalTok{(}\BuiltInTok{max}\NormalTok{(}\DecValTok{0}\NormalTok{, h }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{\textless{}=}\NormalTok{ S.bit\_count() }\OperatorTok{\textless{}=}\NormalTok{ h }\KeywordTok{and}
+\NormalTok{                               (S }\OperatorTok{\&}\NormalTok{ A).bit\_count() }\OperatorTok{\textgreater{}=}\NormalTok{ need1 }\KeywordTok{and}
+\NormalTok{                               (S }\OperatorTok{\&}\NormalTok{ (full }\OperatorTok{\^{}}\NormalTok{ A)).bit\_count() }\OperatorTok{\textgreater{}=}\NormalTok{ need2}
+                               \ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ masks)}
+\NormalTok{                    checks }\OperatorTok{+=} \DecValTok{1}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"K\_3,3 alpha=1/}\SpecialCharTok{\{}\NormalTok{denom}\SpecialCharTok{\}}\SpecialStringTok{: exhaustive local checks=}\SpecialCharTok{\{}\NormalTok{checks}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ fractional\_cycle\_checks():}
+    \CommentTok{\# K\_3,3 blocks; denominator 4 is realized by an additional}
+    \CommentTok{\# one{-}color K\_4,4 block, not part of the cycle.}
+\NormalTok{    edges }\OperatorTok{=}\NormalTok{ complete\_bipartite(}\DecValTok{3}\NormalTok{)}
+\NormalTok{    masks }\OperatorTok{=}\NormalTok{ matching\_masks(edges)}
+\NormalTok{    full }\OperatorTok{=}\NormalTok{ (}\DecValTok{1} \OperatorTok{\textless{}\textless{}} \BuiltInTok{len}\NormalTok{(edges)) }\OperatorTok{{-}} \DecValTok{1}
+    \ControlFlowTok{for}\NormalTok{ denom }\KeywordTok{in}\NormalTok{ (}\DecValTok{3}\NormalTok{, }\DecValTok{4}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ m }\KeywordTok{in}\NormalTok{ (}\DecValTok{4}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{8}\NormalTok{):}
+\NormalTok{            As }\OperatorTok{=}\NormalTok{ []}
+            \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m):}
+\NormalTok{                size }\OperatorTok{=} \DecValTok{4} \OperatorTok{+}\NormalTok{ e }\OperatorTok{\%} \DecValTok{2}
+\NormalTok{                As.append(}\BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ j }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{9}\NormalTok{)}
+                              \ControlFlowTok{if}\NormalTok{ (j }\OperatorTok{+} \DecValTok{2} \OperatorTok{*}\NormalTok{ e) }\OperatorTok{\%} \DecValTok{9} \OperatorTok{\textless{}}\NormalTok{ size))}
+\NormalTok{            ts }\OperatorTok{=}\NormalTok{ [F(A.bit\_count(), denom) }\ControlFlowTok{for}\NormalTok{ A }\KeywordTok{in}\NormalTok{ As]}
+\NormalTok{            total\_block }\OperatorTok{=}\NormalTok{ F(}\DecValTok{9}\NormalTok{, denom)}
+\NormalTok{            totals }\OperatorTok{=}\NormalTok{ [ts[i] }\OperatorTok{+}\NormalTok{ total\_block }\OperatorTok{{-}}\NormalTok{ ts[(i }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ m]}
+                      \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m)]}
+\NormalTok{            options }\OperatorTok{=}\NormalTok{ [local\_options(A, }\DecValTok{9}\NormalTok{, denom) }\ControlFlowTok{for}\NormalTok{ A }\KeywordTok{in}\NormalTok{ As]}
+\NormalTok{            qs }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(q }\ControlFlowTok{for}\NormalTok{ q }\KeywordTok{in}\NormalTok{ product(}\OperatorTok{*}\NormalTok{options) }\ControlFlowTok{if} \BuiltInTok{all}\NormalTok{(}
+\NormalTok{                floor(totals[i]) }\OperatorTok{\textless{}=}\NormalTok{ q[i][}\DecValTok{0}\NormalTok{] }\OperatorTok{+}\NormalTok{ q[(i }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ m][}\DecValTok{1}\NormalTok{]}
+                \OperatorTok{\textless{}=}\NormalTok{ ceil(totals[i]) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m)))}
+\NormalTok{            left, right }\OperatorTok{=}\NormalTok{ [], []}
+            \ControlFlowTok{for}\NormalTok{ i, A }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(As):}
+\NormalTok{                h }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(qs[i])}
+\NormalTok{                S }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(S }\ControlFlowTok{for}\NormalTok{ S }\KeywordTok{in}\NormalTok{ masks}
+                         \ControlFlowTok{if} \BuiltInTok{max}\NormalTok{(}\DecValTok{0}\NormalTok{, h }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{\textless{}=}\NormalTok{ S.bit\_count() }\OperatorTok{\textless{}=}\NormalTok{ h}
+                         \KeywordTok{and}\NormalTok{ (S }\OperatorTok{\&}\NormalTok{ A).bit\_count() }\OperatorTok{\textgreater{}=}\NormalTok{ qs[i][}\DecValTok{0}\NormalTok{]}
+                         \KeywordTok{and}\NormalTok{ (S }\OperatorTok{\&}\NormalTok{ (full }\OperatorTok{\^{}}\NormalTok{ A)).bit\_count() }\OperatorTok{\textgreater{}=}\NormalTok{ qs[i][}\DecValTok{1}\NormalTok{] }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+\NormalTok{                left.append((S }\OperatorTok{\&}\NormalTok{ A).bit\_count())}
+\NormalTok{                right.append((S }\OperatorTok{\&}\NormalTok{ (full }\OperatorTok{\^{}}\NormalTok{ A)).bit\_count())}
+\NormalTok{            counts }\OperatorTok{=}\NormalTok{ [left[i] }\OperatorTok{+}\NormalTok{ right[(i }\OperatorTok{{-}} \DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ m] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m)]}
+            \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(counts[i] }\OperatorTok{\textgreater{}=}\NormalTok{ floor(totals[i]) }\OperatorTok{{-}} \DecValTok{1} \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(m))}
+            \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"cycle alpha=1/}\SpecialCharTok{\{}\NormalTok{denom}\SpecialCharTok{\}}\SpecialStringTok{, m=}\SpecialCharTok{\{}\NormalTok{m}\SpecialCharTok{\}}\SpecialStringTok{: "}
+                  \SpecialStringTok{f"rounded=}\SpecialCharTok{\{}\NormalTok{qs}\SpecialCharTok{\}}\SpecialStringTok{, final=}\SpecialCharTok{\{}\NormalTok{counts}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ checkerboard\_checks():}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in}\NormalTok{ (}\DecValTok{6}\NormalTok{, }\DecValTok{8}\NormalTok{, }\DecValTok{10}\NormalTok{):}
+\NormalTok{        edges }\OperatorTok{=}\NormalTok{ complete\_bipartite(r)}
+        \CommentTok{\# Alternating 2r{-}cycle: two adjacent full matching vertices.}
+\NormalTok{        a }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (i }\OperatorTok{*}\NormalTok{ r }\OperatorTok{+}\NormalTok{ i) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r))}
+\NormalTok{        b }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(}\DecValTok{1} \OperatorTok{\textless{}\textless{}}\NormalTok{ (i }\OperatorTok{*}\NormalTok{ r }\OperatorTok{+}\NormalTok{ (i }\OperatorTok{+} \DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ r) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r))}
+        \ControlFlowTok{assert}\NormalTok{ connected\_edges(edges, a }\OperatorTok{\^{}}\NormalTok{ b)}
+        \ControlFlowTok{assert}\NormalTok{ (a }\OperatorTok{\&} \OperatorTok{\textasciitilde{}}\NormalTok{b).bit\_count() }\OperatorTok{==}\NormalTok{ (b }\OperatorTok{\&} \OperatorTok{\textasciitilde{}}\NormalTok{a).bit\_count() }\OperatorTok{==}\NormalTok{ r}
+        \CommentTok{\# Checkerboard color class in a single row or column is half a star.}
+        \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(v }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0} \ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r)) }\OperatorTok{==}\NormalTok{ r }\OperatorTok{//} \DecValTok{2}
+        \ControlFlowTok{assert}\NormalTok{ r }\OperatorTok{//} \DecValTok{2} \OperatorTok{{-}} \DecValTok{1} \OperatorTok{\textgreater{}=} \DecValTok{2}
+        \CommentTok{\# Explicit locally fair or one{-}hole matching, tail color even.}
+\NormalTok{        q }\OperatorTok{=}\NormalTok{ r }\OperatorTok{//} \DecValTok{2}
+\NormalTok{        pi }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(}\BuiltInTok{range}\NormalTok{(r))}
+        \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(q }\OperatorTok{//} \DecValTok{2}\NormalTok{):}
+\NormalTok{            pi[}\DecValTok{2} \OperatorTok{*}\NormalTok{ j], pi[}\DecValTok{2} \OperatorTok{*}\NormalTok{ j }\OperatorTok{+} \DecValTok{1}\NormalTok{] }\OperatorTok{=}\NormalTok{ pi[}\DecValTok{2} \OperatorTok{*}\NormalTok{ j }\OperatorTok{+} \DecValTok{1}\NormalTok{], pi[}\DecValTok{2} \OperatorTok{*}\NormalTok{ j]}
+\NormalTok{        S }\OperatorTok{=}\NormalTok{ [(i, pi[i]) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(r)]}
+        \ControlFlowTok{if}\NormalTok{ q }\OperatorTok{\%} \DecValTok{2}\NormalTok{:}
+\NormalTok{            i }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i, (u, v) }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(S) }\ControlFlowTok{if}\NormalTok{ (u }\OperatorTok{+}\NormalTok{ v) }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0}\NormalTok{)}
+\NormalTok{            S.pop(i)}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(\{u }\ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ S\}) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(\{v }\ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ S\}) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(S)}
+\NormalTok{        even }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{((u }\OperatorTok{+}\NormalTok{ v) }\OperatorTok{\%} \DecValTok{2} \OperatorTok{==} \DecValTok{0} \ControlFlowTok{for}\NormalTok{ u, v }\KeywordTok{in}\NormalTok{ S)}
+\NormalTok{        odd }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(S) }\OperatorTok{{-}}\NormalTok{ even}
+        \ControlFlowTok{assert}\NormalTok{ even }\OperatorTok{==}\NormalTok{ q }\KeywordTok{and}\NormalTok{ odd }\OperatorTok{\textgreater{}=}\NormalTok{ q }\OperatorTok{{-}} \DecValTok{1}
+        \ControlFlowTok{assert}\NormalTok{ even }\OperatorTok{+}\NormalTok{ odd }\OperatorTok{\textgreater{}=}\NormalTok{ r }\OperatorTok{{-}} \DecValTok{1}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"checkerboard r=}\SpecialCharTok{\{}\NormalTok{r}\SpecialCharTok{\}}\SpecialStringTok{: local=(}\SpecialCharTok{\{}\NormalTok{even}\SpecialCharTok{\}}\SpecialStringTok{,}\SpecialCharTok{\{}\NormalTok{odd}\SpecialCharTok{\}}\SpecialStringTok{), "}
+              \SpecialStringTok{f"global per color=}\SpecialCharTok{\{}\NormalTok{even }\OperatorTok{+}\NormalTok{ odd}\SpecialCharTok{\}}\SpecialStringTok{, long edge deletion=}\SpecialCharTok{\{}\NormalTok{r}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    tree\_checks()}
+\NormalTok{    graphic\_checks()}
+\NormalTok{    local\_checks()}
+\NormalTok{    fractional\_cycle\_checks()}
+\NormalTok{    checkerboard\_checks()}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All finite illustrative checks passed (exact arithmetic)."}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}
