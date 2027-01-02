@@ -1,0 +1,9 @@
+Strict cycle types n=6..28: 1272
+Two-row interval targets n=6..28: 11318
+Old n<=15 two-column actual witnesses: 363
+New n=16..28 two-column actual witnesses: 11908
+Auxiliary hook actual witnesses n<=24: 8672
+Distinct ordinary segment row-layer witnesses n<=22: 4953
+Distinct signed segment column-layer witnesses n<=22: 2906
+Arithmetic strip split checks: 280
+All exact checks passed.
