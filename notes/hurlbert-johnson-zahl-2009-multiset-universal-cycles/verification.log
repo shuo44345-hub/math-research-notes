@@ -1,0 +1,8 @@
+Local repeated-partition gadgets through t=12: 259
+Admissibility checks for t=4,5: 256
+Repeated cover n=30 t=4: paths=10095, repeats=13515, max side load=35, max endpoint count=6, trials=10729
+Closed partial backbone n=30 t=4: paths=40, simple=280, windows=470, max simple codegree=4
+Repeated cover n=50 t=3: paths=2400, repeats=2500, max side load=8, max endpoint count=4, trials=2400
+Closed full backbone n=50 t=3: paths=2400, simple=12000, windows=14500, max simple codegree=42
+Simple remainder: edges=7600, 50 divisible vertex degrees
+PASS: exact finite illustrations, not a complete-cycle algorithm
