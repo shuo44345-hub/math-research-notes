@@ -1,0 +1,6 @@
+Cube: 2234 integer weight lists, 10210 pivot unions, 1551 exact target constructions.
+Packing: 666 mass lists, 179 admissible, 487 failure witnesses, 6890 capacity trials.
+Single row: 2100 exact minimum-cost checks; 900 dimension/cap checks.
+Nonredundancy: 365 rational product examples; simplex example 61/60.
+Composition: 435 exact three-level weight lists.
+PASS (finite arithmetic checks; general proofs are in proof.md).
