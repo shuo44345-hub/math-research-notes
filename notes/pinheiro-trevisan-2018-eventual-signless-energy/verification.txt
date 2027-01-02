@@ -1,0 +1,7 @@
+Rank-basin, purification, sign and split-comparison constants: PASS
+N = 250000 ; variance bound = 400/53361
+Binary-diagonal exact checks: 3318
+Exact sampled incident Jensen checks: 3570
+Rational projection and rounding identity checks: 328
+Exact split formula and neighbor-size checks: 63
+Finite checks illustrate the proof; no enumeration of large graphs claimed.
