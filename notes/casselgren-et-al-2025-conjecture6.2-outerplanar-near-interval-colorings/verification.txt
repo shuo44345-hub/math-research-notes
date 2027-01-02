@@ -1,0 +1,6 @@
+Exact finite checks; the general proofs are in the note.
+Local attachment formula cases: 14000
+Recursive grammar attachments: 2100
+Eulerian non-interval witnesses: 125 order range 24 141
+Marked-ear examples: 120 ears total 5424 largest degree 7
+PASS
