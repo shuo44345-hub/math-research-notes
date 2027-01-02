@@ -1,0 +1,10 @@
+Shapes/contents: 9
+Strictly interior base cuts: 45
+Stretched cuts checked: 236
+First-difference determinant coefficients checked: 2156
+Bounded-table inclusion-exclusion checks: 6480
+Two-row illustrative base patterns: 4
+Interior cut: ((2, 1), (3, 1), (4, 2), (5, 3))
+Stretch k=0..8: [1, 3, 7, 13, 21, 31, 43, 57, 73]
+Finite difference check, order 3 : [0, 0, 0, 0, 0, 0]
+PASS (finite checks only)
