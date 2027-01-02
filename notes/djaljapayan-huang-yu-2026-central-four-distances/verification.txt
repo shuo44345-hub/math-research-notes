@@ -1,0 +1,6 @@
+Walsh expansions, convolution and twist bookkeeping: 162
+Reduced compatible-map identities: 448
+Three explicit distance-parameter families: 12 samples each
+Symmetric LRS and plane quartic identities: 1076
+Exact numerical-inequality illustrations: PASS
+All checks passed; the unbounded assertions are proved in the note.
