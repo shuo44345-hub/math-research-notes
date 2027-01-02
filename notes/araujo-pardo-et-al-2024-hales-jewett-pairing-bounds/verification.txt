@@ -1,0 +1,5 @@
+Cubic terms: 35 minimum coefficient: -42323904
+Degree-14 certificate: 3060 positive coefficients; min = 6667056 max = 2399837379693600
+Illustrative exact occupancy checks: 683 partitions, n=1..15
+Illustrative analytic M=182/125: margin >= 1/4000 ; Lipschitz = 2400
+All exact arithmetic checks passed.
