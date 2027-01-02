@@ -1,0 +1,6 @@
+PASS: 4 formal chain-rule identities
+PASS: 11 prime fields; 165 common-coordinate entropy checks
+PASS: both premise sums = (3/2) log2(3) - 2; deficit = (3/2) log2(3) - 5/2
+PASS: 165 tagged-mixture projection/rank checks
+PASS: 165 hidden-coordinate fiber/entropy checks
+Finite exact illustrations only; see proof.md for the uniform theorems.
