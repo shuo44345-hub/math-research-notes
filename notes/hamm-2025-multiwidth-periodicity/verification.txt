@@ -1,0 +1,12 @@
+k raw-M M-orbits max-m action-period even-W odd-W
+2 136 13 2 12 47 45
+3 486 31 3 30 178 175
+4 654 42 4 56 325 320
+5 822 49 5 90 493 490
+6 990 60 6 132 721 716
+7 1158 67 7 182 970 967
+8 1326 78 8 240 1279 1274
+9 1494 85 9 306 1609 1606
+10 1662 96 10 380 1999 1994
+All action residues and 27 old Table 2 entries match C5.3.
+Finite stabilization plus the proof gives every W>=k; no extrapolation.
