@@ -1,0 +1,5 @@
+PASS: Chebyshev cubic discriminants -8613/640000, 27/31250, -513/2500, 48365397/15625
+PASS: all-normalizations-one cubic discriminants -3701/1024, 1264/15625, -3751/15625, 1264/729
+PASS: 90 exact Hermite recurrence/derivative/differential/difference identities (N=2..16)
+PASS: 22 exact Sturm real-root counts at t=1/20 and t=10 (N=2..12)
+Finite illustrations only; see proof.md for all-degree and asymptotic proofs.
