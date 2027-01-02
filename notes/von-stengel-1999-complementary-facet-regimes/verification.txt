@@ -1,0 +1,13 @@
+displaced d=4: facets=17, estranged=6
+displaced d=5: facets=34, estranged=14
+displaced d=6: facets=67, estranged=30
+displaced d=7: facets=132, estranged=62
+displaced d=8: facets=261, estranged=126
+displaced d=9: facets=518, estranged=254
+displaced d=10: facets=1031, estranged=510
+Householder d=4: genericity=32, certified pairs=4
+Householder d=6: genericity=192, certified pairs=16
+Householder d=8: genericity=1024, certified pairs=64
+Householder d=10: genericity=5120, certified pairs=256
+orthogonal d=6: active sets=924, vertices=95, intersecting facet pairs=66, estranged=22
+All exact illustrative checks passed.
