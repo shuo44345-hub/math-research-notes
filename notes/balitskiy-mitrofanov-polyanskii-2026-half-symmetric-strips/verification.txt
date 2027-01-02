@@ -1,0 +1,11 @@
+Exact polynomial identities: relation, support excess, F and endpoints PASS
+Exact strip parameter regressions: 10564
+Sixgon area Q, forced P, segment product, mixed product: 59/100 3/4 177/400 59/110
+Pentagon area Q, forced P, segment product, mixed excess, doubled mixed product: 6 37/448 111/224 1/210 587/560
+Corner-family uniform exact segment-product upper bound: 36875/82668
+  N = 1 sides = 7 area Q = 1179999/2000000 segment product below uniform bound: PASS
+  N = 2 sides = 8 area Q = 4719997/8000000 segment product below uniform bound: PASS
+  N = 5 sides = 11 area Q = 29499983/50000000 segment product below uniform bound: PASS
+  N = 10 sides = 16 area Q = 117999933/200000000 segment product below uniform bound: PASS
+  N = 32 sides = 38 area Q = 1208319317/2048000000 segment product below uniform bound: PASS
+PASS all exact symbolic and rational checks.
