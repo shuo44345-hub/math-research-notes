@@ -1,0 +1,9 @@
+EL almost-Pick exact supplementary checks
+Direct-vs-histogram admissible cases (p<=31): 2304
+Second-moment congruences / candidate comparisons: 1565
+Odd-residue sparse multiset necessity on passing small cases: 31
+Residue-four integer cases: 900; passes: 12
+Residue-four Laurent factorizations: 4; exact candidate values: 19
+Odd-residue rational multiset samples: 2104; equal: 220
+Large-lift samples: 73; solutions: 10
+PASS (all-degree/parameter-range proofs in proof.md)
