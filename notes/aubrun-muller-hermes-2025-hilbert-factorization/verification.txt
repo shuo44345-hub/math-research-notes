@@ -1,0 +1,5 @@
+rational body certificate: PASS
+Q upper triangle: 16/25 27/100 9/25
+lower trace bound: 257049/250000 > 1 (upper bound)
+rational circle points: 19
+interlacing chord pairs and exact separators: 3876 PASS
