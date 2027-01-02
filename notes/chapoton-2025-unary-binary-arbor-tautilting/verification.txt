@@ -1,0 +1,6 @@
+ordered unary-binary shapes n=1..10: 1374
+direct lattice and Boolean endpoint spectra n=1..6: 38
+maximal noncrossing accordion sets, all unary orientations n=1..5: 64
+original four-vertex example: 33
+old Catalan chain checks: 10
+Finite exact illustrations only; uniform equality is proved in the note.
