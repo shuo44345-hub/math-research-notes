@@ -1,0 +1,5 @@
+Direct polynomial vs recursive coefficients, n<=4, powers 3,4: 2248
+Local Eq. (4), m<=7: partitions, distinct coefficient terms: 44 7059
+Global Eq. (2), n<=8: cases, nonzero, interior: 3738 2685 1030
+Dyson quartic constant terms and degree-one moments, n<=6: 6
+All exact checks passed. Finite checks illustrate, not replace, the proof.
