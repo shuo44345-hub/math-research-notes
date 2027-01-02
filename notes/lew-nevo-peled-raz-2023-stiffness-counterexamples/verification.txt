@@ -1,0 +1,22 @@
+symbolic common-denominator identity: (-6, 3, 6, -3)
+n=5: edges=10, trace correction=131/396, derivative=-1/396
+n=6: edges=15, trace correction=277/840, derivative=-1/280
+n=7: edges=21, trace correction=28/85, derivative=-1/255
+n=8: edges=28, trace correction=83/252, derivative=-1/252
+n=9: edges=36, trace correction=1273/3864, derivative=-5/1288
+n=10: edges=45, trace correction=617/1872, derivative=-7/1872
+n=11: edges=55, trace correction=1291/3915, derivative=-14/3915
+n=12: edges=66, trace correction=871/2640, derivative=-3/880
+n=13: edges=78, trace correction=305/924, derivative=-1/308
+n=14: edges=91, trace correction=5873/17784, derivative=-55/17784
+n=15: edges=105, trace correction=3698/11193, derivative=-11/3731
+n=16: edges=120, trace correction=509/1540, derivative=-13/4620
+n=17: edges=136, trace correction=11189/33840, derivative=-91/33840
+n=18: edges=153, trace correction=2699/8160, derivative=-7/2720
+n=19: edges=171, trace correction=2683/8109, derivative=-20/8109
+n=20: edges=190, trace correction=2377/7182, derivative=-17/7182
+n=5: C = 175/6 ; prescribed t = 1/23100
+n=5: prescribed certified deficit = 1/18295200
+n=5: t=1/100000 certified deficit = 1769/79200000000
+positive rational parameters and deficits: n=5..10000
+PASS: exact polynomial, independent matrix and strict-gap checks

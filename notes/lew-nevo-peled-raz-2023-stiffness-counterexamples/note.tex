@@ -1,0 +1,685 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Counterexamples in every order at least five to the Lew--Nevo--Peled--Raz stiffness-sum conjecture},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Counterexamples in every order at least five to the
+Lew--Nevo--Peled--Raz stiffness-sum conjecture}
+\author{}
+\date{2027-01-02}
+
+\begin{document}
+\maketitle
+
+\textbf{Research note.} We give an explicit infinite family refuting
+Conjecture 5.3 of Lew--Nevo--Peled--Raz, \emph{Israel Journal of
+Mathematics} 256 (2023), 479--511. For each integer \(n\geq 5\) the
+example has \(n\) affinely independent points, hence may be realized in
+dimension \(n-1\). Its squared distances are rational, and the strict
+inequality is certified by exact arithmetic and a proved quadratic
+perturbation estimate. No numerical eigenvalue approximation is used in
+the proof. The note has independent internal mathematical and
+reproducibility reviews, not external peer review.
+
+\subsection{1. Statement and context}\label{statement-and-context}
+
+Let \(p_1,\ldots,p_n\in\mathbb R^d\) be distinct. With \(e_i\) denoting
+the \(i\)th coordinate vector of \(\mathbb R^n\), put \[
+r_{ij}=(e_i-e_j)\otimes\frac{p_i-p_j}{\|p_i-p_j\|},
+\qquad 1\leq i<j\leq n.
+\] These are the columns of the normalized rigidity matrix \(R\) of the
+complete graph. Its stiffness matrix is \(L=RR^T\). Write \(S_n(L)\) for
+the sum of its \(n\) largest eigenvalues, counting multiplicities,
+including zeros when necessary. The authors' preprint {[}1, p.~28,
+Conjecture 5.3{]} proposes \[
+S_n(L)\geq \frac{n(n+1)}2
+\] for injective \(p:[n]\to\mathbb R^d\). We address its substantive
+range \(n\geq3\); the small cases \(n=1,2\) are not used. The original
+lower bound {[}1, Lemma 5.1, p.~25{]} is \(n^2/3+n\). The largest
+eigenvalue equals \(n\) {[}1, Lemma 4.1; 2, Lemma 4.3{]}. For points on
+a sphere with center at their centroid, {[}1, Proposition 4.2{]} already
+gives at least \(n-1\) eigenvalues equal to \(n/2\), so the conjectured
+sum bound holds on that class. Wang--Lu {[}3{]} subsequently settle the
+second-largest-eigenvalue part of the distinct centered-sphere
+Conjecture 4.3 and disprove its exact multiplicity assertion.
+
+For clarity, the new examples are not small-order exceptions, repeated
+points, unnormalized rigidity matrices, or a claim about the optimized
+minimum nontrivial eigenvalue \(a_d(K_n)\). They disprove the proposed
+inequality for individual injective configurations in every order
+\(n\geq5\).
+
+\textbf{Theorem 1.} For every integer \(n\geq5\) let \[
+k=n-2,\qquad q=\binom n2,\qquad
+\delta_n=\frac{(k-2)(k-1)}{6k(k+1)(3k+2)},\qquad
+C_n=\frac{nq}{4}+\frac{q^2}{2(n-2)},
+\qquad t_n=\frac{\delta_n}{2C_n}.
+\] Take \(s_1=s_2=1\) and \(s_i=2\) for \(3\leq i\leq n\). The
+squared-distance prescription \[
+d_{ij}=s_i+s_j+t_n\,\mathbf 1_{\{i,j\}=\{1,3\}}
+\quad (i\ne j)
+\] is realizable by \(n\) affinely independent points in
+\(\mathbb R^{n-1}\), and their normalized stiffness matrix satisfies \[
+S_n(L)\leq \frac{n(n+1)}2-\frac{\delta_n t_n}{2}
+<\frac{n(n+1)}2.
+\]
+
+The proof follows. We first identify a family where equality holds and
+then perturb one squared distance across the two types of vertices.
+
+\subsection{2. Exact realization and the lower stiffness
+matrix}\label{exact-realization-and-the-lower-stiffness-matrix}
+
+For a general parameter \(t\in[0,1/10]\) use \[
+p_1=e_1,\qquad p_2=e_2,\qquad
+p_3=-\frac t2 e_1+\sqrt{2-\frac{t^2}{4}}\,e_3,
+\qquad p_i=\sqrt2\,e_i\quad(4\leq i\leq n)
+\] in \(\mathbb R^n\). Their squared norms are \(s_i\), and the only
+nonzero inner product of two distinct points is \(p_1^Tp_3=-t/2\).
+Consequently their squared distances are exactly the prescription in
+Theorem 1 with \(t\) in place of \(t_n\). They are linearly independent:
+the coefficient of \(e_3\) in \(p_3\) is positive, and all other vectors
+are nonzero multiples of distinct coordinate vectors. In particular the
+points are affinely independent. Translating to their affine span and
+choosing orthonormal coordinates realizes the same configuration in
+\(\mathbb R^{n-1}\). Its lower stiffness matrix depends only on the
+distances, so this change of realization preserves the nonzero
+eigenvalues.
+
+Let \(\mathcal E=\binom{[n]}2\). The lower stiffness matrix
+\(M(t)=R^TR\) has size \(q\times q\). It has the same nonzero
+eigenvalues as \(L\), with the same multiplicities. Since both sizes are
+at least \(n\) in our setting, their sums of the \(n\) largest
+eigenvalues agree. In edge coordinates the formula from {[}1, Lemma
+2.1{]} is \[
+M_{ef}(t)=
+\begin{cases}
+2,&e=f,\\
+\displaystyle\frac{d_e(t)+d_f(t)-d_g(t)}
+ {2\sqrt{d_e(t)d_f(t)}},&
+ |e\cap f|=1,\quad g=e\mathbin{\triangle}f,\\
+0,&e\cap f=\varnothing.
+\end{cases}
+\] Here \(d_{\{i,j\}}(t)=\|p_i-p_j\|^2\) denotes a squared distance. For
+the middle case the expression is the cosine of the angle at the common
+endpoint. This follows also directly by taking the inner product of the
+two columns of \(R\). The sign is independent of how the unordered edge
+is written, since reversing an edge reverses both factors of its column.
+
+Let \(B\) be the unsigned \(q\times n\) vertex-edge incidence matrix,
+\(B_{ei}=\mathbf 1_{i\in e}\). Put \[
+D(t)=\operatorname{diag}(d_e(t):e\in\mathcal E),\qquad
+A=\operatorname{diag}(s_1,\ldots,s_n),\qquad
+W(t)=D(t)^{-1/2}B.
+\] In the additive case \(t=0\), the cosine formula gives the identity
+\[
+M(0)=I_q+W(0)AW(0)^T.
+\] Indeed, the second term has diagonal entry \((s_i+s_j)/d_{ij}(0)=1\),
+adjacent-edge entry \(s_i/\sqrt{d_{ij}(0)d_{i\ell}(0)}\) at common
+vertex \(i\), and zero disjoint-edge entries. This identity also holds
+for any prescription \(d_{ij}=s_i+s_j>0\) with all \(s_i\geq0\) realized
+by distinct Euclidean points. In that case the added matrix is positive
+semidefinite, has rank at most \(n\) and trace \(q\). For \(q\geq n\),
+the top \(n\) eigenvalues of \(M(0)\) therefore sum to \(n+q=n(n+1)/2\).
+This elementary equality family is the starting point of the
+perturbation, not a claim that every configuration is additive.
+
+For our strictly positive \(s_i\), \(W(0)\) has full column rank:
+\(B^TB=(n-2)I_n+J_n\), where \(J_n\) has every entry equal to one. Write
+\[
+H=W(0)^TW(0)=B^TD(0)^{-1}B,\qquad
+P=W(0)H^{-1}W(0)^T.
+\] Then \(P\) is the orthogonal projector onto the top \(n\)
+eigenvectors of \(M(0)\) in the sense of their entire invariant
+subspace. The eigenvalues on its orthogonal complement are all \(1\).
+There is a uniform positive separation from this complement: as
+\(d_e(0)\leq4\) and \(A\succeq I_n\), \[
+H\succeq \frac{(n-2)I_n+J_n}{4},\qquad
+\lambda_{\min}(A^{1/2}HA^{1/2})\geq\frac{n-2}{4}.
+\] The nonzero eigenvalues of \(W(0)AW(0)^T\) equal those of
+\(A^{1/2}HA^{1/2}\). Thus a valid spectral gap across the top \(n\)
+subspace is \(\gamma=(n-2)/4\). Also \(\operatorname{tr}(PM(0))=n+q\).
+
+\subsection{3. Exact first-order change}\label{exact-first-order-change}
+
+Let \(e_*=\{1,3\}\) and \(\eta_e=\mathbf 1_{e=e_*}\). Define the
+symmetric constant \(q\times q\) matrix \(T\) by \[
+T_{ef}=
+\begin{cases}
+\eta_e,&e=f,\\
+(\eta_e+\eta_f-\eta_{e\triangle f})/2,&|e\cap f|=1,\\
+0,&e\cap f=\varnothing.
+\end{cases}
+\] The cosine formula gives the exact decomposition \[
+M(t)=I_q+W(t)AW(t)^T+
+t D(t)^{-1/2}T D(t)^{-1/2}.
+\] For a diagonal entry the last term supplies \(t\eta_e/d_e(t)\),
+making the whole entry equal to \(2\). For adjacent edges it supplies
+precisely the three varied distances in the cosine law. Disjoint-edge
+entries are zero throughout.
+
+Differentiating the middle term at zero gives
+\(W'(0)AW(0)^T+W(0)AW'(0)^T\). Because \(PW(0)=W(0)\), its trace against
+\(P\) equals its ordinary trace, by cyclic invariance of the trace. The
+ordinary trace of the middle term is \[
+\sum_{e=\{i,j\}}\frac{s_i+s_j}{d_e(t)}
+=q-1+\frac{3}{3+t}.
+\] Its derivative at zero is \(-1/3\). For the last term the derivative
+at zero is \(D(0)^{-1/2}T D(0)^{-1/2}\). Thus, writing \(N=BH^{-1}B^T\),
+we have \[
+\operatorname{tr}(PM'(0))=
+-\frac13+\sum_{e,f\in\mathcal E}
+\frac{T_{ef}N_{ef}}{d_e(0)d_f(0)}.
+\tag{1}
+\]
+
+We now compute this trace exactly in terms of \(k=n-2\).
+
+\subsubsection{3.1 The inverse incidence
+matrix}\label{the-inverse-incidence-matrix}
+
+Split the vertices into the two small vertices \(1,2\) and the \(k\)
+large vertices \(3,\ldots,n\). The entries of \(H\) are as follows:
+small diagonal \(1/2+k/3\), small off-diagonal \(1/2\); large diagonal
+\(2/3+(k-1)/4\), large off-diagonal \(1/4\); and mixed entry \(1/3\).
+This is immediate from the unsigned incidence formula for \(H\).
+
+On the subspace of small-coordinate contrasts, \(H\) acts as \(k/3\),
+and on large-coordinate contrasts it acts as \((3k+2)/12\). On vectors
+constant on each group its matrix in the two constants is \[
+Q=\begin{pmatrix}
+1+k/3&k/3\\
+2/3&(3k+1)/6
+\end{pmatrix},\qquad
+Q^{-1}=\frac{1}{(k+1)^2}
+\begin{pmatrix}3k+1&-2k\\-4&2(k+3)\end{pmatrix}.
+\] A contrast is a vector whose coordinates in the relevant group sum to
+zero, with zero coordinates in the other group. Every vector decomposes
+uniquely as the two group means plus these contrasts. Inverting the
+three actions gives the five entry values of \(H^{-1}\): \[
+\begin{aligned}
+a_d&=\frac{6k^2+7k+3}{2k(k+1)^2},
+& a_o&=-\frac{5k+3}{2k(k+1)^2},\\
+b_d&=\frac{2(6k^2+9k+5)}{(k+1)^2(3k+2)},
+& b_o&=-\frac{2(3k+1)}{(k+1)^2(3k+2)},\\
+c&=-\frac{2}{(k+1)^2}.
+\end{aligned}
+\tag{2}
+\] Here \(a_d,a_o\) are the small diagonal and off-diagonal entries,
+\(b_d,b_o\) are the corresponding large entries, and \(c\) is the mixed
+entry. For example, the mixed entry is \((Q^{-1})_{12}/k\); the small
+diagonal is \(3/(2k)+(Q^{-1})_{11}/2\) and the small off-diagonal is
+\(-3/(2k)+(Q^{-1})_{11}/2\). The large diagonal and off-diagonal are
+respectively \((1-1/k)12/(3k+2)+(Q^{-1})_{22}/k\) and
+\(-12/(k(3k+2))+(Q^{-1})_{22}/k\). These expressions simplify to (2).
+
+\subsubsection{3.2 Cancellation of the affected edge
+pairs}\label{cancellation-of-the-affected-edge-pairs}
+
+Put \(a=1\) and \(b=3\), so \(e_*=ab\) is a mixed edge with
+\(d_{ab}(0)=3\). We use \(ij\) as shorthand for \(\{i,j\}\). The sum in
+(1) has its diagonal term at \(ab\) and, for every vertex
+\(w\notin\{a,b\}\), the following three unordered pairs: \((ab,aw)\)
+with coefficient \(1/2\), \((ab,bw)\) with coefficient \(1/2\), and
+\((aw,bw)\) with coefficient \(-1/2\). Each unordered off-diagonal pair
+occurs twice in the ordered sum. No other entry of \(T\) is nonzero.
+Consequently the sum in (1) is exactly \[
+\frac{N_{ab,ab}}{9}
++\sum_{w\notin\{a,b\}}
+\left(
+\frac{N_{ab,aw}}{3d_{aw}(0)}
++\frac{N_{ab,bw}}{3d_{bw}(0)}
+-\frac{N_{aw,bw}}{d_{aw}(0)d_{bw}(0)}
+\right).
+\tag{3}
+\] For any two edges \(e,f\) we have
+\(N_{ef}=\sum_{i\in e,j\in f}(H^{-1})_{ij}\).
+
+First, the diagonal term in (3) is \((a_d+2c+b_d)/9\). If \(w\) is the
+one additional small vertex, \(d_{aw}(0)=2\) and \(d_{bw}(0)=3\). In (3)
+the first and third terms cancel: their numerators both equal
+\(a_d+a_o+2c\). The second term is \((a_o+2c+b_d)/9\). If \(w\) is any
+of the \(k-1\) additional large vertices, \(d_{aw}(0)=3\) and
+\(d_{bw}(0)=4\). Now the second and third terms cancel, with the common
+numerator \(b_d+b_o+2c\). The first term is \((a_d+2c+b_o)/9\).
+Combining all terms of (3) gives \[
+\operatorname{tr}(PM'(0))=
+-\frac13+
+\frac{k a_d+a_o+2b_d+(k-1)b_o+2(k+1)c}{9}.
+\] Substitution from (2) simplifies this to \[
+\boxed{\displaystyle
+\operatorname{tr}(PM'(0))=
+-\frac{(k-2)(k-1)}{6k(k+1)(3k+2)}=-\delta_n<0.}
+\tag{4}
+\] For a direct check of the simplification, use the common denominator
+\(D_*=2k(k+1)^2(3k+2)\) for the five entries in (2). The respective
+numerators are \[
+\begin{gathered}
+(6k^2+7k+3)(3k+2),\quad -(5k+3)(3k+2),\\
+4k(6k^2+9k+5),\quad -4k(3k+1),\quad -4k(3k+2).
+\end{gathered}
+\] The linear combination of these numerators with weights
+\(k,1,2,k-1,2(k+1)\), minus \(3D_*\), is \(-3(k+1)(k-1)(k-2)\). Dividing
+by \(9D_*\) yields (4); the accompanying verifier independently checks
+this polynomial identity.
+
+\subsection{4. A finite perturbation with a certified strict
+inequality}\label{a-finite-perturbation-with-a-certified-strict-inequality}
+
+We use the Ky Fan variational characterization {[}4{]}: the sum of the
+\(n\) largest eigenvalues of a real symmetric matrix equals the maximum
+of its trace against an orthogonal projector of rank \(n\). The
+following short estimate makes the perturbation rigorous without any
+eigenvalue computation.
+
+Let \(E(t)=M(t)-M(0)\). For any rank-\(n\) orthogonal projector \(U\),
+set \(z=\operatorname{tr}((I_q-P)U)\). Since \(P\) and \(U\) have the
+same rank, \(z=\operatorname{tr}(P(I_q-U))\geq0\). The spectral
+separation from Section 2 implies \[
+\operatorname{tr}((U-P)M(0))\leq-\gamma z.
+\] To see this, diagonalize \(M(0)\) in a basis respecting \(P\). The
+sum of the lost diagonal weights on the top subspace is \(z\), each with
+eigenvalue at least \(1+\gamma\), while the sum of the gained weights on
+its complement is \(z\), each with eigenvalue \(1\). All weights lie
+between zero and one. Also \(\|U-P\|_F^2=2z\), using \(P^2=P\) and
+\(U^2=U\). Here \(\|\cdot\|_F\) denotes the Frobenius norm. The trace
+Cauchy--Schwarz inequality therefore gives \[
+\begin{aligned}
+\operatorname{tr}(UM(t))
+&\leq \operatorname{tr}(PM(0))
+   +\operatorname{tr}(PE(t))
+   -\gamma z+\sqrt{2z}\,\|E(t)\|_F\\
+&\leq n+q+\operatorname{tr}(PE(t))
+   +\frac{\|E(t)\|_F^2}{2\gamma}.
+\end{aligned}
+\] The second inequality follows by maximizing the quadratic in
+\(\sqrt z\geq0\). Maximizing over \(U\) yields \[
+S_n(M(t))\leq n+q+\operatorname{tr}(PE(t))
++\frac{\|E(t)\|_F^2}{2\gamma}.
+\tag{5}
+\] The projector \(P\) itself also supplies a lower bound with no last
+term, so the first-order trace in (4) is indeed the right derivative of
+this top-eigenvalue sum at zero.
+
+\subsubsection{4.1 Entrywise derivative
+bounds}\label{entrywise-derivative-bounds}
+
+All squared distances throughout \(0\leq t\leq1/10\) are at least \(2\).
+The diagonal and disjoint-edge entries of \(M(t)\) are constant. For
+adjacent edges, write the relevant entry as \[
+f(t)=\frac{N_0(t)}{2\sqrt{d_e(t)d_f(t)}},
+\] where \(N_0(t)=d_e(t)+d_f(t)-d_{e\triangle f}(t)\). Since the three
+edges are distinct and only one squared distance varies, \(N_0\) is
+affine with \(|N_0'|\leq1\). The matrix entry is a cosine, so
+\(|f(t)|\leq1\). If neither denominator distance varies, the first
+derivative has magnitude at most \(1/4\) and the second derivative is
+zero. If one varies, say \(d_e(t)\), then \(d_e'=1\), \(d_f'=0\), and \[
+f'=\frac{N_0'}{2\sqrt{d_e d_f}}-\frac{f}{2d_e},
+\qquad
+f''=-\frac{N_0'}{2d_e\sqrt{d_e d_f}}+\frac{3f}{4d_e^2}.
+\] The same formula with the roles interchanged covers the other
+denominator. These formulas give \(|f'|\leq1/2\) and
+\(|f''|\leq1/8+3/16<1/2\) uniformly.
+
+Applying these entrywise bounds to the \(q\times q\) matrix, the
+fundamental theorem of calculus and the integral Taylor remainder give
+\[
+\|E(t)\|_F\leq\frac{qt}{2},\qquad
+\|E(t)-tM'(0)\|_F\leq\frac{qt^2}{4}.
+\] The Frobenius norm of \(P\) is \(\sqrt n\). Using (4), \[
+\operatorname{tr}(PE(t))
+\leq-\delta_n t+\frac{\sqrt n\,q t^2}{4}
+\leq-\delta_n t+\frac{nqt^2}{4}.
+\] With \(\gamma=(n-2)/4\) in (5), this proves the fully explicit bound
+\[
+S_n(M(t))\leq n+q-\delta_n t+C_n t^2
+\quad (0\leq t\leq1/10).
+\tag{6}
+\] There is no approximation in (6).
+
+\subsubsection{4.2 The parameter and
+conclusion}\label{the-parameter-and-conclusion}
+
+For \(k\geq3\), the number \(\delta_n\) is strictly positive and less
+than \(1/(6(3k+2))\leq1/66\). Also \(C_n\geq nq/4\geq25/2\). It follows
+that \(t_n=\delta_n/(2C_n)\) belongs to \((0,1/10)\). Substituting this
+parameter in (6) gives \[
+S_n(L)=S_n(M(t_n))\leq n+q-\frac{\delta_n t_n}{2}
+<n+q=\frac{n(n+1)}2.
+\] All squared distances are rational and the configuration is affinely
+independent by Section 2. This proves Theorem 1.
+
+For instance, \(n=5\) gives \(\delta_5=1/396\), \(C_5=175/6\) and
+\(t_5=1/23100\). One can also choose \(t=1/100000\) in this order: the
+right side of (6) is \(15-t/396+(175/6)t^2<15\). The example consists of
+five points spanning an affine four-dimensional space. For every fixed
+\(n\geq5\), (6) actually yields the same strict inequality throughout
+\(0<t\leq t_n\).
+
+\subsection{5. Scope and
+reproducibility}\label{scope-and-reproducibility}
+
+The LP-free, finite-dimensional argument resolves the proposed universal
+lower bound negatively. It does not identify the optimal general value
+of \(S_n(L)\), nor does it assert a result for all configurations of a
+fixed ambient dimension as \(n\) grows. The original Lemma 5.1 lower
+estimate is not contradicted. The centered-sphere results in {[}1, 3{]},
+the separate repeated-point blow-up conjecture (subsequent work
+{[}5{]}), and the optimized \(d\)-dimensional algebraic connectivity
+questions (for example {[}6{]}) are distinct. In the planar case the old
+largest eigenvalue and rank bound already immediately give the proposed
+inequality: for a full planar affine span the remaining eigenvalues have
+sum \(n(n-2)\) and at most \(2n-4\) nonzero entries after the largest
+one, so the largest \(n-1\) of them have average at least \(n/2\) when
+\(n\geq3\). The collinear case is the complete-graph Laplacian up to
+zero eigenvalues. Neither case is the basis of the result here.
+
+Our bounded searches of the original and related literature and public
+GitHub metadata did not identify an earlier claim of the same
+counterexamples or a disproof of this precise conjecture. This is not an
+assertion of absolute priority.
+
+The following standard-library Python verifier is supplied as
+\texttt{verify.py}. It checks the polynomial identity, independently
+inverts the incidence Gram matrix and sums the full first-order trace at
+several orders, and checks the rational parameter inequalities over an
+illustrating finite range. The proof of the all-order claim is the
+preceding argument, not a finite sample.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{"""Exact arithmetic checks for the stiffness counterexample family.}
+
+\CommentTok{No numerical eigensolver or third{-}party package is used. The proof gives}
+\CommentTok{the all{-}n estimates; the finite matrix checks independently replay them.}
+\CommentTok{"""}
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction }\ImportTok{as}\NormalTok{ F}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations}
+
+
+\KeywordTok{def}\NormalTok{ add(}\OperatorTok{*}\NormalTok{polys):}
+\NormalTok{    out }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{map}\NormalTok{(}\BuiltInTok{len}\NormalTok{, polys))}
+    \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ polys:}
+        \ControlFlowTok{for}\NormalTok{ i, a }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(p):}
+\NormalTok{            out[i] }\OperatorTok{+=}\NormalTok{ a}
+    \ControlFlowTok{while} \BuiltInTok{len}\NormalTok{(out) }\OperatorTok{\textgreater{}} \DecValTok{1} \KeywordTok{and}\NormalTok{ out[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{] }\OperatorTok{==} \DecValTok{0}\NormalTok{:}
+\NormalTok{        out.pop()}
+    \ControlFlowTok{return} \BuiltInTok{tuple}\NormalTok{(out)}
+
+
+\KeywordTok{def}\NormalTok{ mul(}\OperatorTok{*}\NormalTok{polys):}
+\NormalTok{    out }\OperatorTok{=}\NormalTok{ (}\DecValTok{1}\NormalTok{,)}
+    \ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in}\NormalTok{ polys:}
+\NormalTok{        nxt }\OperatorTok{=}\NormalTok{ [}\DecValTok{0}\NormalTok{] }\OperatorTok{*}\NormalTok{ (}\BuiltInTok{len}\NormalTok{(out) }\OperatorTok{+} \BuiltInTok{len}\NormalTok{(p) }\OperatorTok{{-}} \DecValTok{1}\NormalTok{)}
+        \ControlFlowTok{for}\NormalTok{ i, a }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(out):}
+            \ControlFlowTok{for}\NormalTok{ j, b }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(p):}
+\NormalTok{                nxt[i}\OperatorTok{+}\NormalTok{j] }\OperatorTok{+=}\NormalTok{ a}\OperatorTok{*}\NormalTok{b}
+\NormalTok{        out }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(nxt)}
+    \ControlFlowTok{return}\NormalTok{ out}
+
+
+\KeywordTok{def}\NormalTok{ polynomial\_check():}
+    \CommentTok{\# Coefficients in increasing degree; common denominator}
+    \CommentTok{\# D = 2*k*(k+1)\^{}2*(3*k+2).}
+\NormalTok{    k, kp, km, v }\OperatorTok{=}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{), (}\DecValTok{1}\NormalTok{, }\DecValTok{1}\NormalTok{), (}\OperatorTok{{-}}\DecValTok{1}\NormalTok{, }\DecValTok{1}\NormalTok{), (}\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{)}
+\NormalTok{    D }\OperatorTok{=}\NormalTok{ mul((}\DecValTok{2}\NormalTok{,), k, kp, kp, v)}
+\NormalTok{    ad }\OperatorTok{=}\NormalTok{ mul((}\DecValTok{3}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{6}\NormalTok{), v)}
+\NormalTok{    ao }\OperatorTok{=}\NormalTok{ mul((}\OperatorTok{{-}}\DecValTok{3}\NormalTok{, }\OperatorTok{{-}}\DecValTok{5}\NormalTok{), v)}
+\NormalTok{    bd }\OperatorTok{=}\NormalTok{ mul((}\DecValTok{4}\NormalTok{,), k, (}\DecValTok{5}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{6}\NormalTok{))}
+\NormalTok{    bo }\OperatorTok{=}\NormalTok{ mul((}\OperatorTok{{-}}\DecValTok{4}\NormalTok{,), k, (}\DecValTok{1}\NormalTok{, }\DecValTok{3}\NormalTok{))}
+\NormalTok{    c }\OperatorTok{=}\NormalTok{ mul((}\OperatorTok{{-}}\DecValTok{4}\NormalTok{,), k, v)}
+\NormalTok{    lhs }\OperatorTok{=}\NormalTok{ add(mul(k, ad), ao, mul((}\DecValTok{2}\NormalTok{,), bd), mul(km, bo),}
+\NormalTok{              mul((}\DecValTok{2}\NormalTok{,), kp, c), mul((}\OperatorTok{{-}}\DecValTok{3}\NormalTok{,), D))}
+\NormalTok{    rhs }\OperatorTok{=}\NormalTok{ mul((}\OperatorTok{{-}}\DecValTok{3}\NormalTok{,), kp, km, (}\OperatorTok{{-}}\DecValTok{2}\NormalTok{, }\DecValTok{1}\NormalTok{))}
+    \ControlFlowTok{assert}\NormalTok{ lhs }\OperatorTok{==}\NormalTok{ rhs}
+    \ControlFlowTok{return}\NormalTok{ lhs}
+
+
+\KeywordTok{def}\NormalTok{ inverse(H):}
+\NormalTok{    n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(H)}
+\NormalTok{    A }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{list}\NormalTok{(}\BuiltInTok{map}\NormalTok{(F, row)) }\OperatorTok{+}\NormalTok{ [F(i }\OperatorTok{==}\NormalTok{ j) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+         \ControlFlowTok{for}\NormalTok{ i, row }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(H)]}
+    \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{        j }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(j }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(i, n) }\ControlFlowTok{if}\NormalTok{ A[j][i])}
+\NormalTok{        A[i], A[j] }\OperatorTok{=}\NormalTok{ A[j], A[i]}
+\NormalTok{        p }\OperatorTok{=}\NormalTok{ A[i][i]}
+\NormalTok{        A[i] }\OperatorTok{=}\NormalTok{ [x}\OperatorTok{/}\NormalTok{p }\ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ A[i]]}
+        \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+            \ControlFlowTok{if}\NormalTok{ j }\OperatorTok{!=}\NormalTok{ i:}
+\NormalTok{                p }\OperatorTok{=}\NormalTok{ A[j][i]}
+\NormalTok{                A[j] }\OperatorTok{=}\NormalTok{ [x}\OperatorTok{{-}}\NormalTok{p}\OperatorTok{*}\NormalTok{y }\ControlFlowTok{for}\NormalTok{ x, y }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(A[j], A[i])]}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(A[i][j] }\OperatorTok{==}\NormalTok{ (i }\OperatorTok{==}\NormalTok{ j)}
+               \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+    \ControlFlowTok{return}\NormalTok{ [row[n:] }\ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ A]}
+
+
+\KeywordTok{def}\NormalTok{ group\_inverse(n):}
+\NormalTok{    k }\OperatorTok{=}\NormalTok{ n}\OperatorTok{{-}}\DecValTok{2}
+\NormalTok{    ad }\OperatorTok{=}\NormalTok{ F(}\DecValTok{6}\OperatorTok{*}\NormalTok{k}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{7}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{3}\NormalTok{, }\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{*}\NormalTok{(k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{**}\DecValTok{2}\NormalTok{)}
+\NormalTok{    ao }\OperatorTok{=} \OperatorTok{{-}}\NormalTok{F(}\DecValTok{5}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{3}\NormalTok{, }\DecValTok{2}\OperatorTok{*}\NormalTok{k}\OperatorTok{*}\NormalTok{(k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{**}\DecValTok{2}\NormalTok{)}
+\NormalTok{    bd }\OperatorTok{=}\NormalTok{ F(}\DecValTok{2}\OperatorTok{*}\NormalTok{(}\DecValTok{6}\OperatorTok{*}\NormalTok{k}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{9}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{5}\NormalTok{), (k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{**}\DecValTok{2}\OperatorTok{*}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{2}\NormalTok{))}
+\NormalTok{    bo }\OperatorTok{=} \OperatorTok{{-}}\NormalTok{F(}\DecValTok{2}\OperatorTok{*}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{1}\NormalTok{), (k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{**}\DecValTok{2}\OperatorTok{*}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{2}\NormalTok{))}
+\NormalTok{    c }\OperatorTok{=} \OperatorTok{{-}}\NormalTok{F(}\DecValTok{2}\NormalTok{, (k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{**}\DecValTok{2}\NormalTok{)}
+    \ControlFlowTok{return}\NormalTok{ [[(ad }\ControlFlowTok{if}\NormalTok{ i }\OperatorTok{==}\NormalTok{ j }\ControlFlowTok{else}\NormalTok{ ao) }\ControlFlowTok{if}\NormalTok{ i }\OperatorTok{\textless{}} \DecValTok{2} \KeywordTok{and}\NormalTok{ j }\OperatorTok{\textless{}} \DecValTok{2}
+             \ControlFlowTok{else}\NormalTok{ (bd }\ControlFlowTok{if}\NormalTok{ i }\OperatorTok{==}\NormalTok{ j }\ControlFlowTok{else}\NormalTok{ bo) }\ControlFlowTok{if}\NormalTok{ i }\OperatorTok{\textgreater{}=} \DecValTok{2} \KeywordTok{and}\NormalTok{ j }\OperatorTok{\textgreater{}=} \DecValTok{2}
+             \ControlFlowTok{else}\NormalTok{ c }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+
+
+\KeywordTok{def}\NormalTok{ delta(n):}
+\NormalTok{    k }\OperatorTok{=}\NormalTok{ n}\OperatorTok{{-}}\DecValTok{2}
+    \ControlFlowTok{return}\NormalTok{ F((k}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}\OperatorTok{*}\NormalTok{(k}\OperatorTok{{-}}\DecValTok{1}\NormalTok{), }\DecValTok{6}\OperatorTok{*}\NormalTok{k}\OperatorTok{*}\NormalTok{(k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{(}\DecValTok{3}\OperatorTok{*}\NormalTok{k}\OperatorTok{+}\DecValTok{2}\NormalTok{))}
+
+
+\KeywordTok{def}\NormalTok{ constants(n):}
+\NormalTok{    q }\OperatorTok{=}\NormalTok{ n}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{//}\DecValTok{2}
+\NormalTok{    C }\OperatorTok{=}\NormalTok{ F(n}\OperatorTok{*}\NormalTok{q, }\DecValTok{4}\NormalTok{) }\OperatorTok{+}\NormalTok{ F(q}\OperatorTok{*}\NormalTok{q, }\DecValTok{2}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\DecValTok{2}\NormalTok{))}
+\NormalTok{    t }\OperatorTok{=}\NormalTok{ delta(n)}\OperatorTok{/}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{C)}
+    \ControlFlowTok{assert} \DecValTok{0} \OperatorTok{\textless{}}\NormalTok{ t }\OperatorTok{\textless{}}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{10}\NormalTok{)}
+\NormalTok{    deficit }\OperatorTok{=}\NormalTok{ delta(n)}\OperatorTok{*}\NormalTok{t}\OperatorTok{{-}}\NormalTok{C}\OperatorTok{*}\NormalTok{t}\OperatorTok{*}\NormalTok{t}
+    \ControlFlowTok{assert}\NormalTok{ deficit }\OperatorTok{==}\NormalTok{ delta(n)}\OperatorTok{*}\NormalTok{t}\OperatorTok{/}\DecValTok{2} \OperatorTok{\textgreater{}} \DecValTok{0}
+    \ControlFlowTok{return}\NormalTok{ C, t, deficit}
+
+
+\KeywordTok{def}\NormalTok{ matrix\_check(n):}
+\NormalTok{    s }\OperatorTok{=}\NormalTok{ [}\DecValTok{1}\NormalTok{, }\DecValTok{1}\NormalTok{] }\OperatorTok{+}\NormalTok{ [}\DecValTok{2}\NormalTok{]}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\DecValTok{2}\NormalTok{)}
+\NormalTok{    E }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(combinations(}\BuiltInTok{range}\NormalTok{(n), }\DecValTok{2}\NormalTok{))}
+\NormalTok{    q }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(E)}
+\NormalTok{    d }\OperatorTok{=}\NormalTok{ [s[i]}\OperatorTok{+}\NormalTok{s[j] }\ControlFlowTok{for}\NormalTok{ i, j }\KeywordTok{in}\NormalTok{ E]}
+\NormalTok{    h }\OperatorTok{=}\NormalTok{ [[}\BuiltInTok{sum}\NormalTok{(F(}\DecValTok{1}\NormalTok{, z) }\ControlFlowTok{for}\NormalTok{ e, z }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(E, d) }\ControlFlowTok{if}\NormalTok{ i }\KeywordTok{in}\NormalTok{ e }\KeywordTok{and}\NormalTok{ j }\KeywordTok{in}\NormalTok{ e)}
+          \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{    K }\OperatorTok{=}\NormalTok{ inverse(h)}
+    \ControlFlowTok{assert}\NormalTok{ K }\OperatorTok{==}\NormalTok{ group\_inverse(n)}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(h[i][r]}\OperatorTok{*}\NormalTok{K[r][j] }\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)) }\OperatorTok{==}\NormalTok{ (i }\OperatorTok{==}\NormalTok{ j)}
+               \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+    \CommentTok{\# Direct summation of the residual derivative trace, using the full}
+    \CommentTok{\# edge{-}pair formula, not the cancellation simplification.}
+\NormalTok{    target }\OperatorTok{=}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{2}\NormalTok{)}
+    \KeywordTok{def}\NormalTok{ mark(e):}
+        \ControlFlowTok{return} \BuiltInTok{int}\NormalTok{(e }\OperatorTok{==}\NormalTok{ target)}
+\NormalTok{    corr }\OperatorTok{=}\NormalTok{ F(}\DecValTok{0}\NormalTok{)}
+\NormalTok{    nterms }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ e, a }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(E, d):}
+        \ControlFlowTok{for}\NormalTok{ f, b }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(E, d):}
+            \ControlFlowTok{if}\NormalTok{ e }\OperatorTok{==}\NormalTok{ f:}
+\NormalTok{                c }\OperatorTok{=}\NormalTok{ F(mark(e))}
+            \ControlFlowTok{elif} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(e) }\OperatorTok{\&} \BuiltInTok{set}\NormalTok{(f)) }\OperatorTok{==} \DecValTok{1}\NormalTok{:}
+\NormalTok{                opposite }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(}\BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{set}\NormalTok{(e) }\OperatorTok{\^{}} \BuiltInTok{set}\NormalTok{(f)))}
+\NormalTok{                c }\OperatorTok{=}\NormalTok{ F(mark(e)}\OperatorTok{+}\NormalTok{mark(f)}\OperatorTok{{-}}\NormalTok{mark(opposite), }\DecValTok{2}\NormalTok{)}
+            \ControlFlowTok{else}\NormalTok{:}
+\NormalTok{                c }\OperatorTok{=}\NormalTok{ F(}\DecValTok{0}\NormalTok{)}
+            \ControlFlowTok{if}\NormalTok{ c:}
+\NormalTok{                Nij }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(K[i][j] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ e }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in}\NormalTok{ f)}
+\NormalTok{                corr }\OperatorTok{+=}\NormalTok{ c}\OperatorTok{*}\NormalTok{Nij}\OperatorTok{/}\NormalTok{(a}\OperatorTok{*}\NormalTok{b)}
+\NormalTok{                nterms }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{    deriv }\OperatorTok{=}\NormalTok{ corr}\OperatorTok{{-}}\NormalTok{F(}\DecValTok{1}\NormalTok{, }\DecValTok{3}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ deriv }\OperatorTok{==} \OperatorTok{{-}}\NormalTok{delta(n)}
+    \CommentTok{\# A second route via group inverse entries and third{-}vertex cancellation.}
+\NormalTok{    ad, ao, bd, bo, c }\OperatorTok{=}\NormalTok{ K[}\DecValTok{0}\NormalTok{][}\DecValTok{0}\NormalTok{], K[}\DecValTok{0}\NormalTok{][}\DecValTok{1}\NormalTok{], K[}\DecValTok{2}\NormalTok{][}\DecValTok{2}\NormalTok{], K[}\DecValTok{2}\NormalTok{][}\DecValTok{3}\NormalTok{], K[}\DecValTok{0}\NormalTok{][}\DecValTok{2}\NormalTok{]}
+\NormalTok{    k }\OperatorTok{=}\NormalTok{ n}\OperatorTok{{-}}\DecValTok{2}
+    \ControlFlowTok{assert}\NormalTok{ corr }\OperatorTok{==}\NormalTok{ (k}\OperatorTok{*}\NormalTok{ad}\OperatorTok{+}\NormalTok{ao}\OperatorTok{+}\DecValTok{2}\OperatorTok{*}\NormalTok{bd}\OperatorTok{+}\NormalTok{(k}\OperatorTok{{-}}\DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{bo}\OperatorTok{+}\DecValTok{2}\OperatorTok{*}\NormalTok{(k}\OperatorTok{+}\DecValTok{1}\NormalTok{)}\OperatorTok{*}\NormalTok{c)}\OperatorTok{/}\DecValTok{9}
+    \ControlFlowTok{assert}\NormalTok{ q }\OperatorTok{\textgreater{}=}\NormalTok{ n }\KeywordTok{and}\NormalTok{ nterms }\OperatorTok{\textgreater{}} \DecValTok{0}
+\NormalTok{    C, t, deficit }\OperatorTok{=}\NormalTok{ constants(n)}
+    \ControlFlowTok{if}\NormalTok{ n }\OperatorTok{==} \DecValTok{5}\NormalTok{:}
+        \ControlFlowTok{assert}\NormalTok{ deriv }\OperatorTok{==} \OperatorTok{{-}}\NormalTok{F(}\DecValTok{1}\NormalTok{, }\DecValTok{396}\NormalTok{)}
+\NormalTok{        small }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{100000}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ delta(n)}\OperatorTok{*}\NormalTok{small}\OperatorTok{{-}}\NormalTok{C}\OperatorTok{*}\NormalTok{small}\OperatorTok{*}\NormalTok{small }\OperatorTok{\textgreater{}} \DecValTok{0}
+    \ControlFlowTok{return}\NormalTok{ deriv, corr, q}
+
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    coeffs }\OperatorTok{=}\NormalTok{ polynomial\_check()}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"symbolic common{-}denominator identity:"}\NormalTok{, coeffs)}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{, }\DecValTok{21}\NormalTok{):}
+\NormalTok{        deriv, corr, q }\OperatorTok{=}\NormalTok{ matrix\_check(n)}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{: edges=}\SpecialCharTok{\{}\NormalTok{q}\SpecialCharTok{\}}\SpecialStringTok{, trace correction=}\SpecialCharTok{\{}\NormalTok{corr}\SpecialCharTok{\}}\SpecialStringTok{, derivative=}\SpecialCharTok{\{}\NormalTok{deriv}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{5}\NormalTok{, }\DecValTok{10001}\NormalTok{):}
+\NormalTok{        constants(n)}
+\NormalTok{    C, t, deficit }\OperatorTok{=}\NormalTok{ constants(}\DecValTok{5}\NormalTok{)}
+\NormalTok{    small }\OperatorTok{=}\NormalTok{ F(}\DecValTok{1}\NormalTok{, }\DecValTok{100000}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"n=5: C ="}\NormalTok{, C, }\StringTok{"; prescribed t ="}\NormalTok{, t)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"n=5: prescribed certified deficit ="}\NormalTok{, deficit)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"n=5: t=1/100000 certified deficit ="}\NormalTok{, delta(}\DecValTok{5}\NormalTok{)}\OperatorTok{*}\NormalTok{small}\OperatorTok{{-}}\NormalTok{C}\OperatorTok{*}\NormalTok{small}\OperatorTok{*}\NormalTok{small)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"positive rational parameters and deficits: n=5..10000"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"PASS: exact polynomial, independent matrix and strict{-}gap checks"}\NormalTok{)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+The recorded output is in \texttt{verification.txt}. The TeX rendering
+is generated directly from this Markdown source.
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Alan Lew, Eran Nevo, Yuval Peled and Orit E. Raz, \emph{On the
+  d-dimensional algebraic connectivity of graphs}, Israel Journal of
+  Mathematics 256(2) (2023), 479--511,
+  \href{https://doi.org/10.1007/s11856-023-2519-3}{DOI
+  10.1007/s11856-023-2519-3}. The statements, definitions and equation
+  locators in this note use the authors' accessible
+  \href{https://arxiv.org/abs/2205.05530v1}{arXiv:2205.05530v1},
+  pp.~1--2, Lemmas 2.1, 4.1 and 5.1, Proposition 4.2, Conjectures 4.3,
+  5.3, 6.3. The publisher record confirms the journal bibliographic
+  details.
+\item
+  Tibor Jordán and Shin-ichi Tanigawa, \emph{Rigidity of random
+  subgraphs and eigenvalues of stiffness matrices}, SIAM Journal on
+  Discrete Mathematics 36(3) (2022), 2367--2392,
+  \href{https://doi.org/10.1137/20M1349849}{DOI 10.1137/20M1349849},
+  Lemma 4.3 and Theorem 4.4.
+\item
+  Tingting Wang and Lu Lu, \emph{The second largest eigenvalue of
+  stiffness matrices of normalized complete frameworks},
+  \href{https://arxiv.org/abs/2607.05472v1}{arXiv:2607.05472v1}, 6 July
+  2026. This concerns the centroid-centered spherical setting.
+\item
+  Ky Fan, \emph{On a theorem of Weyl concerning eigenvalues of linear
+  transformations. I}, Proceedings of the National Academy of Sciences
+  35 (1949), 652--655, \href{https://doi.org/10.1073/pnas.35.11.652}{DOI
+  10.1073/pnas.35.11.652}.
+\item
+  \emph{Stiffness matrices of graph blow-ups and the d-dimensional
+  algebraic connectivity of complete bipartite graphs},
+  \href{https://arxiv.org/abs/2504.01181}{arXiv:2504.01181}, 1 April
+  2025. The abstract addresses the balanced blow-up conjecture of
+  {[}1{]}, not Conjecture 5.3.
+\item
+  Alan Lew, Eran Nevo, Yuval Peled and Orit E. Raz, \emph{Rigidity
+  expander graphs}, Combinatorica 45 (2025), article 24,
+  \href{https://doi.org/10.1007/s00493-025-00149-z}{DOI
+  10.1007/s00493-025-00149-z}.
+\end{enumerate}
+
+\end{document}
