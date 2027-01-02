@@ -1,0 +1,8 @@
+x-separated ellipse cases: 50
+projective four-ray case: reflex 6
+middle-ray points strictly interior: 14
+designed near-zero reflex 0
+designed near-one reflex 1
+designed long-near-block requiring a split: split reflex 2
+exact polar ellipse cases: 60 {'large-gap': 1, 'long-gap': 3, 'ordinary': 56}
+All exact checks passed.
