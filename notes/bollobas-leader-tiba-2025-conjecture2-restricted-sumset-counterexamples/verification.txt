@@ -1,0 +1,19 @@
+r  no wrap  wrap  partial no  partial wrap
+7 6 6 3 3
+8 6 6 2 4
+9 6 6 1 5
+10 6 6 1 5
+11 6 6 1 6
+13 6 6 2 5
+15 6 6 2 5
+16 6 6 1 5
+17 6 6 0 6
+18 6 6 0 6
+19 6 6 0 6
+Scaled residue identities: 484
+Lifted finite instances (including composite moduli): 110
+Lifted row-count checks: 44891
+Example modulus 47 n 22 d 10 restricted sum size 21 target 23
+Example modulus 1013 n 484 d 220 restricted sum size 441 target 527
+Integer extreme-column subset checks: 14924
+All exact finite checks passed.

@@ -1,0 +1,624 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{Periodic counterexamples to the Bollobás--Leader--Tiba
+restricted-sumset
+conjecture}\label{periodic-counterexamples-to-the-bollobuxe1sleadertiba-restricted-sumset-conjecture}
+
+\textbf{An asymptotic refutation of Conjecture 2 of the 2025 journal
+article.}\\
+Research note, 2 January 2027. Independent internal review; not a claim
+of journal acceptance or external peer review.
+
+\subsection{1. The conjecture and
+results}\label{the-conjecture-and-results}
+
+Let \(p\) be a prime, and for a nonempty finite set
+\(A\subseteq\mathbb Z_p\) with \(|A|=n\), let
+\(\mathcal F\subseteq A\times A\) be a family of forbidden ordered
+pairs. For \(B'\subseteq A\) define \[
+A+_{\mathcal F}B'
+  =\{a+b:a\in A,\ b\in B',\ (a,b)\notin\mathcal F\},
+\qquad
+d(\mathcal F)=\max_{b\in A}|\{a\in A:(a,b)\in\mathcal F\}|.
+\] Here the degree restriction is on the second summand only, in
+accordance with {[}1, Section 7, p.~298{]}. There is no symmetry
+hypothesis on \(\mathcal F\).
+
+Conjecture 2 in the final journal article {[}1, p.~303{]} asks whether
+for each \(\beta>0\) there is a constant \(c\) such that, whenever
+\(n<(1-\beta)p/2\) and \(d(\mathcal F)\le d\), a set \(B'\subseteq A\)
+of size at most \(c\) satisfies \[
+|A+_{\mathcal F}B'|\ge 2n-1-2d.                         \tag{1}
+\] In the preprint versions {[}2, 3{]}, this was numbered Conjecture 3
+and also included a threshold \(n_0\): the statement was only required
+for \(n\ge n_0\). Our counterexamples refute both versions, since their
+sizes tend to infinity for a fixed positive \(\beta\). In fact the
+forbidden pairs in the examples are symmetric, and even choosing
+\(B'=A\) fails.
+
+\textbf{Theorem 1.} Set \(\beta=1/46\). For every prime \(p\ge1013\),
+write \(p=23L+t\) with \(1\le t\le22\). There are explicit sets
+\(A,S\subseteq\mathbb Z_p\) and a symmetric forbidden relation
+\(\mathcal F\subseteq A^2\) such that, with \(n=|A|\) and \(d=n-6L+6\),
+\[
+\begin{gathered}
+11L\le n\le11L+11,\qquad
+n<(1-\beta)p/2,\qquad d(\mathcal F)\le d,\\
+A+_{\mathcal F}A\subseteq S,\qquad |S|\le10L+10
+  <12L-13=2n-1-2d.
+\end{gathered}
+\] Thus \(d/n\to5/11\) as \(p\to\infty\). Along primes \(p=23L+1\) with
+\(L\ge2\), the same construction has \(n=11L\), \(|S|=10L+1\), and the
+\textbf{actual} forbidden degree is \(d(\mathcal F)=5L\). In that case
+\(|S|<2n-1-2d(\mathcal F)=12L-1\).
+
+For comparison, a sufficiently sparse density regime with a fixed margin
+below half the degree still satisfies the desired finite-translate
+statement.
+
+\textbf{Theorem 2.} Given \(0<\eta<1/2\), put \[
+K=(4/\eta)^2,\qquad
+\alpha=\tfrac12(32K)^{-12K^2},\qquad c=\lceil4/\eta\rceil.
+\] For a prime \(p\), any nonempty \(A\subseteq\mathbb Z_p\) of size
+\(n\le\alpha p\) and any \(\mathcal F\subseteq A^2\) with
+\(d(\mathcal F)\le d\le(1/2-\eta)n\) for an integer \(d\ge0\), there is
+\(B'\subseteq A\), \(|B'|\le c\), satisfying (1). No symmetry of
+\(\mathcal F\) is needed here.
+
+Theorem 1 is the main result. Theorem 2 gives a complementary positive
+sector, not a repair of the conjecture for all densities.
+
+\subsection{2. The periodic residue
+certificate}\label{the-periodic-residue-certificate}
+
+In \(\mathbb Z_{23}\) define the two sets \[
+\begin{aligned}
+A_0&=\{7,8,9,10,11,13,15,16,17,18,19\},\\
+S_0&=\{0,1,2,3,4,5,6,13,15,22\}.
+\end{aligned}
+\] In particular \(|A_0|=11\), \(|S_0|=10\), \(0\notin A_0\), and
+\(0\in S_0\). For each \(r\in A_0\) the following two exact identities
+hold: \[
+|(A_0+r)\cap S_0|=|(A_0+r-1)\cap S_0|=6.              \tag{2}
+\] All additions in (2) are modulo \(23\).
+
+The proof is a direct finite enumeration, given completely in the table
+below. We also record two partial-block counts, for use in Section 4: \[
+\begin{aligned}
+u_r&=|\{a\in A_0:a\le23-r,\ a+r\bmod23\in S_0\}|,\\
+v_r&=|\{a\in A_0:a\ge24-r,\ a+r-1\bmod23\in S_0\}|.
+\end{aligned}
+\] The inequalities on \(a\) and \(r\) use their displayed integer
+representatives.
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(r\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\lvert(A_0+r)\cap S_0\rvert\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\lvert(A_0+r-1)\cap S_0\rvert\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(u_r\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(v_r\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+7 & 6 & 6 & 3 & 3 \\
+8 & 6 & 6 & 2 & 4 \\
+9 & 6 & 6 & 1 & 5 \\
+10 & 6 & 6 & 1 & 5 \\
+11 & 6 & 6 & 1 & 6 \\
+13 & 6 & 6 & 2 & 5 \\
+15 & 6 & 6 & 2 & 5 \\
+16 & 6 & 6 & 1 & 5 \\
+17 & 6 & 6 & 0 & 6 \\
+18 & 6 & 6 & 0 & 6 \\
+19 & 6 & 6 & 0 & 6 \\
+\end{longtable}
+
+For example, \(A_0+7=\{14,15,16,17,18,20,22,0,1,2,3\}\) in
+\(\mathbb Z_{23}\), of which \(15,22,0,1,2,3\) belong to \(S_0\). Also
+\(A_0+6=\{13,14,15,16,17,19,21,22,0,1,2\}\), of which \(13,15,22,0,1,2\)
+belong to \(S_0\). The other rows use exactly the same test. The program
+in the appendix checks the entire table with integer arithmetic.
+
+\subsection{3. Counterexamples for every sufficiently large
+prime}\label{counterexamples-for-every-sufficiently-large-prime}
+
+Let \(p=23L+t\) be prime, with \(L\ge44\) and \(1\le t\le22\). In
+\(\mathbb Z_{23}\) put \[
+A_t=tA_0,\qquad S_t=tS_0.
+\] Multiplication by \(t\) is invertible modulo \(23\). Hence (2), after
+dilation, yields for every \(r\in A_t\), \[
+|(A_t+r)\cap S_t|
+  =|(A_t+r-t)\cap S_t|=6.                              \tag{3}
+\]
+
+In \(\mathbb Z_p\), using the representatives \(0,\ldots,p-1\), define
+\[
+\begin{aligned}
+A&=\{a:0\le a<p,\ a\bmod23\in A_t\},\\
+S&=\{s:0\le s<p,\ s\bmod23\in S_t\},\\
+\mathcal F&=\{(a,b)\in A^2:(a+b)\bmod p\notin S\}.
+\end{aligned}
+\] This forbidden relation is symmetric. It is designed so that every
+allowed sum lies in \(S\). The whole problem is to bound the number of
+forbidden partners in each column.
+
+Fix any \(b\in A\). In forming \(a+b\) modulo \(p\), split \(0\le a<p\)
+into the consecutive integer intervals \[
+I_0=\{0,\ldots,p-b-1\},\qquad
+I_1=\{p-b,\ldots,p-1\}.
+\] On the first interval the representative of \(a+b\) is its ordinary
+integer sum. On the second it is \(a+b-p\), whose residue modulo \(23\)
+is \(a+b-t\). In either interval, every complete consecutive block of
+\(23\) integers contains all residues modulo \(23\) exactly once. By
+(3), each such block has exactly six elements of \(A\) whose allowed sum
+with \(b\) lies in \(S\).
+
+Partition each interval into as many complete blocks of length \(23\) as
+possible, followed by its last incomplete block. Their total number of
+complete blocks satisfies \[
+\left\lfloor\frac{p-b}{23}\right\rfloor
+ +\left\lfloor\frac b{23}\right\rfloor
+ \ge \left\lfloor\frac p{23}\right\rfloor-1=L-1.
+\] Ignoring the incomplete blocks therefore loses only a bounded number
+of potential contributions, and we obtain the uniform lower bound \[
+|(A+b)\cap S|\ge6(L-1).
+\] Since \(a\mapsto a+b\) is a bijection of the ambient group, the
+number of allowed partners of \(b\) is exactly \(|(A+b)\cap S|\). Thus
+\(d(\mathcal F)\le n-6L+6\).
+
+The interval of representatives \(0\le x<p\) consists of \(L\) complete
+blocks of length \(23\) and an incomplete block of length \(t\). This
+gives \[
+11L\le n=|A|\le11L+11,\qquad
+10L\le |S|\le10L+10.
+\] For \(\beta=1/46\) the density requirement follows from \[
+2n\le22L+22\le\tfrac{45}{2}L
+  <\tfrac{45}{46}(23L+t)=(1-\beta)p
+\] when \(L\ge44\). The claimed threshold \(p\ge1013\) ensures this for
+every prime in question. Let \(d=n-6L+6\). The full restricted sumset
+has \[
+|A+_{\mathcal F}A|\le |S|\le10L+10
+   < 12L-13 = 2n-1-2d
+\] because \(2L>23\). This proves Theorem 1's main assertion. Since
+\(n=11L+O(1)\), the degree parameter satisfies \(d/n\to5/11\). The
+actual maximum forbidden degree also has this limiting ratio: each \(b\)
+has at most \(6L+44\) allowed partners, because there are at most \(L\)
+whole blocks and fewer than \(44\) elements in the two incomplete
+blocks, and at least \(6L-6\) allowed partners by the preceding
+argument.
+
+For every \(B'\subseteq A\) we have
+\(A+_{\mathcal F}B'\subseteq A+_{\mathcal F}A\). In particular,
+increasing the allowed number of translates cannot remove these
+counterexamples. Taking \(p\to\infty\) through primes also makes
+\(n\to\infty\), while \(\beta\) is fixed. Thus the counterexamples
+refute the version with a lower threshold \(n_0\) as well as the final
+journal version.
+
+\subsection{4. Exact degree along one residue
+class}\label{exact-degree-along-one-residue-class}
+
+For completeness, suppose \(p=23L+1\) and use the same construction with
+\(t=1\). Now \(A_t=A_0\) and \(S_t=S_0\). Since the last singleton
+representative \(23L\) has residue zero, \[
+n=11L,\qquad |S|=10L+1.
+\] We can count the degree of every column exactly rather than use the
+complete-block lower bound.
+
+Write \(b=23k+r\) with \(0\le k\le L-1\) and \(r\in A_0\). The cut
+between the two intervals of Section 3 is \[
+p-b=23(L-k-1)+(24-r).
+\] Thus there are \(L-k-1\) unwrapped full aligned blocks and \(k\)
+wrapped full aligned blocks. The final singleton representative has
+residue zero and is outside \(A\). The only remaining relevant block is
+split at residue \(24-r\): on residues \(0,\ldots,23-r\) there is no
+wrap, while on residues \(24-r,\ldots,22\) a wrap subtracts \(1\) modulo
+\(23\). By the definitions in Section 2, these two partial blocks
+contribute \(u_r\) and \(v_r\). Hence the exact number of allowed
+partners is \[
+|(A+b)\cap S|=6(L-1)+u_r+v_r.
+\] The table gives \(u_r+v_r=7\) for \(r\in\{11,13,15\}\) and \(6\)
+otherwise. It follows that the minimum allowed degree is \(6L\), so \[
+d(\mathcal F)=11L-6L=5L.
+\] For every prime of this form with \(L\ge2\), the density condition
+holds with \(\beta=1/46\) since \(22L<\tfrac{45}{46}(23L+1)\), and \[
+|A+_{\mathcal F}A|\le10L+1<12L-1
+                   =2n-1-2d(\mathcal F).
+\]
+
+This is an infinite subfamily. One may use Dirichlet's theorem, but
+infinitude of primes congruent to \(1\) modulo \(23\) also follows here
+by an elementary argument. If there were finitely many such primes
+\(q_1,\ldots,q_j\), choose \(M=23\prod_iq_i\). A prime divisor \(q\) of
+\(1+M+\cdots+M^{22}\) divides neither \(M\) nor \(23\), since the sum is
+congruent to \(1\) modulo every prime dividing \(M\). Also
+\(M^{23}\equiv1\pmod q\) and \(M\not\equiv1\pmod q\) (otherwise the sum
+is congruent to \(23\) modulo \(q\)). Therefore the order of the nonzero
+residue \(M\) modulo \(q\) is \(23\), which divides \(q-1\). This gives
+a new prime congruent to \(1\) modulo \(23\), a contradiction.
+
+\subsection{5. A positive result at sufficiently sparse
+density}\label{a-positive-result-at-sufficiently-sparse-density}
+
+This section proves Theorem 2. We use the standard Plünnecke inequality
+and Green--Ruzsa rectification theorem {[}4, 5{]}. The geometric step
+after rectification is the same extreme-translate observation used in
+{[}1, proof of Theorem 35{]}.
+
+Suppose \(0<\eta<1/2\), \(d\le(1/2-\eta)n\), and write \(m=n-d\). The
+case \(n=1\) is immediate by choosing the unique element (then \(d=0\)).
+For each \(b\in A\) set \[
+C_b=\{a+b:a\in A,\ (a,b)\notin\mathcal F\}.
+\] We have \(|C_b|\ge m\ge(1/2+\eta)n\). Suppose, for contradiction,
+that no set of at most \(c=\lceil4/\eta\rceil\) columns has union of
+size at least \(2m-1\).
+
+Starting with the empty set, choose in each of \(c\) steps a column
+adding as many new elements as possible. Repeated choices are permitted,
+and the union is thereby determined by at most \(c\) columns even when
+\(c>n\). The increments are nonincreasing, because the previous union
+only grows. Their sum is at most \(2m-2\) by the assumed failure. With
+\(U\) the union after \(c-1\) steps, every column adds at most
+\((2m-2)/c\le2n/c\le\eta n/2\). In particular, \[
+|C_b\cap U|\ge m-\eta n/2\ge(1/2+\eta/2)n.
+\]
+
+For \(b\in A\), let \(N_b=\{a\in A:a+b\in U\}\). Since the allowed sums
+in \(C_b\cap U\) are a subset of these translated points, we obtain
+\(|N_b|\ge(1/2+\eta/2)n\). Thus for every \(b,b'\in A\), \[
+|N_b\cap N_{b'}|\ge\eta n .
+\] Each \(a\) in the intersection supplies an ordered pair
+\((a+b,a+b')\in U^2\) with difference \(b-b'\). Distinct \(a\) give
+distinct pairs. For each difference value in \(A-A\) choose one pair of
+representatives \(b,b'\); the resulting ordered pairs of points of \(U\)
+cannot serve two different difference values. Consequently, \[
+\eta n\,|A-A|\le |U|^2\le4n^2,\qquad
+|A-A|\le(4/\eta)n.                                    \tag{4}
+\]
+
+Apply the Plünnecke inequality with starting set \(-A\) and adding set
+\(A\): (4) implies that there is a nonempty \(X\subseteq -A\) with \[
+|X+A+A|\le(4/\eta)^2 |X|.
+\] See {[}4, Theorem 1.1 and its proof in Section 3{]}. For a fixed
+\(x\in X\), \(x+A+A\) is a subset of \(X+A+A\), so \(|A+A|\le K n\) for
+\(K=(4/\eta)^2\).
+
+Green and Ruzsa's order-two rectification theorem {[}5, Theorem 1.3{]}
+implies that if \(|A+A|=K' n\) and \(n/p\le(32K')^{-12(K')^2}\) then
+\(A\) is Freiman-isomorphic of order two to a finite set of integers.
+The map is injective and preserves and reflects equality of two-sums.
+Here \(K'\le K\) and \(K'\ge1\). The density threshold of the theorem
+decreases as \(K'\) increases, and our choice
+\(\alpha=\tfrac12(32K)^{-12K^2}\) therefore allows us to apply it.
+
+Let \(f:A\to A^*\subseteq\mathbb Z\) be such a Freiman isomorphism.
+Transfer forbidden pairs to the corresponding pairs of \(A^*\),
+preserving their degrees. Equality of two-sums is preserved in both
+directions, so sizes of restricted unions are preserved as well. Let
+\(x=\min A^*\) and \(y=\max A^*\). The two unrestricted translates
+\(A^*+x\) and \(A^*+y\) intersect in exactly the point \(x+y\): the
+former has largest element \(x+y\), the latter has smallest element
+\(x+y\). Each restricted translate retains at least \(m\) elements.
+Their union consequently has size at least \(2m-1\), and the
+corresponding two columns in \(A\) have the same property. This
+contradicts the assumption and proves Theorem 2.
+
+\subsection{6. Prior scope and
+reproducibility}\label{prior-scope-and-reproducibility}
+
+Theorem 35 of {[}1{]} gives the conjectured bound for \(d=o(n)\), with
+\(n\) sufficiently large. In fact, its displayed proof on p.~299 already
+works in a positive linear-degree range: with \(c_0\ge2\) and
+\(\varepsilon>0\) obtained from Theorem 7, it uses the sufficient
+condition \(c_0d<\min(\varepsilon n,\beta n/2)\). This prior implication
+is included in the comparison, not counted as new. For \(0<\beta<1\)
+that sufficient range has \(d<n/4\). In contrast, Theorem 2 permits
+degrees up to \((1/2-\eta)n\) at its sparse density threshold; for
+\(\eta<1/4\) this includes a range of degrees beyond \(n/4\). The
+two-column argument for already rectifiable sets is old. Our positive
+observation is the bounded greedy union argument forcing rectification.
+The cases \(d=n-1,n-2,n-3\) are already noted as elementary in {[}1,
+p.~303{]}.
+
+In recent related work, Ouyang {[}6, Theorems 1.6--1.7{]} establishes
+bounds for the \textbf{full} restricted sumset with additional
+hypotheses, including a loss of \(3\Delta\) in a one-sided setting and
+the bound with loss \(1+2\Delta\) in a two-sided setting. His Theorem
+1.9 constructs counterexamples for equal-size but possibly distinct
+summand sets, not the present identical-summand, linear-degree family.
+Duan--Ouyang--Wang {[}7, abstract and Theorem 1.1{]} consider two-sided
+fixed-degree restrictions near the critical line \(|A|+|B|=p\); their
+results, including periodic constructions for the distinct near-critical
+questions, do not assert the fixed-density linear-degree examples here.
+The already resolved three-translate conjecture is separate, as {[}1,
+p.~303{]} explains.
+
+A bounded current scholarly search for the exact conjecture,
+counterexamples, its periodic construction, and errata, together with a
+bounded public GitHub search, found no earlier same-core result. This
+records the checks, not absolute priority. We do not claim an optimal
+replacement lower bound, a sharp density boundary, or any resolution of
+the other conjectures of {[}1{]}.
+
+The proof of the counterexample is arithmetic and applies to arbitrarily
+large primes; the finite calculations in the companion verifier are not
+a substitute for the proof. The verifier checks all 22 scaled residue
+tables, the exact split-block counts, several complete lifted instances
+for each residue, and the extreme-translate inequality on small integer
+sets. It needs only the Python standard library.
+
+\subsection{References}\label{references}
+
+{[}1{]} Béla Bollobás, Imre Leader and Marius Tiba, \emph{Large sumsets
+from small subsets}, Israel Journal of Mathematics \textbf{268} (2025),
+253--314. DOI:
+\href{https://doi.org/10.1007/s11856-025-2736-z}{10.1007/s11856-025-2736-z}.
+\href{https://api.repository.cam.ac.uk/server/api/core/bitstreams/c0df9132-de28-4a03-b7d3-50bb078d3bf7/content}{Final
+journal PDF from the Cambridge repository}, Section 7, pp.~298--299,
+Theorem 35; Section 9, p.~303, Conjecture 2.
+
+{[}2{]} Béla Bollobás, Imre Leader and Marius Tiba, \emph{Large sumsets
+from small subsets},
+\href{https://arxiv.org/abs/2204.07559v1}{arXiv:2204.07559v1},
+Conjecture 3, printed p.~44.
+
+{[}3{]} Béla Bollobás, Imre Leader and Marius Tiba, \emph{Large sumsets
+from small subsets},
+\href{https://arxiv.org/abs/2204.07559v2}{arXiv:2204.07559v2},
+Conjecture 3, printed p.~36.
+
+{[}4{]} Giorgis Petridis, \emph{New proofs of Plünnecke-type estimates
+for product sets in groups}, Combinatorica \textbf{32} (2012), 721--733.
+DOI:
+\href{https://doi.org/10.1007/s00493-012-2818-5}{10.1007/s00493-012-2818-5}.
+\href{https://arxiv.org/abs/1101.3507v3}{arXiv:1101.3507v3}, Theorem 1.1
+and Section 3.
+
+{[}5{]} Ben Green and Imre Z. Ruzsa, \emph{Sets with small sumset and
+rectification}, Bulletin of the London Mathematical Society \textbf{38}
+(2006), 43--52. DOI:
+\href{https://doi.org/10.1112/S0024609305018102}{10.1112/S0024609305018102}.
+\href{https://arxiv.org/abs/math/0403338v2}{arXiv:math/0403338v2},
+Theorem 1.3.
+
+{[}6{]} Minghui Ouyang, \emph{On restricted sumsets with bounded degree
+relations}, Mathematika \textbf{71} (2025), e70045. DOI:
+\href{https://doi.org/10.1112/mtk.70045}{10.1112/mtk.70045}.
+\href{https://arxiv.org/abs/2503.09121v3}{arXiv:2503.09121v3}, Theorems
+1.6, 1.7 and 1.9.
+
+{[}7{]} Boyan Duan, Minghui Ouyang and Zheng Wang, \emph{Restricted
+Sumsets with Bounded-Degree Relations Near the Critical Line},
+\href{https://ouyangminghui.me/papers/restricted-sumsets-ii.pdf}{author-hosted
+preprint}, abstract and Theorem 1.1.
+
+\subsection{Appendix. Exact verification
+code}\label{appendix.-exact-verification-code}
+
+The following code is provided separately in verify.py. Its output is in
+verification.txt.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact finite checks for the periodic construction and two{-}translate bound."""}
+
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ combinations}
+
+\NormalTok{Q }\OperatorTok{=} \DecValTok{23}
+\NormalTok{A0 }\OperatorTok{=}\NormalTok{ \{}\DecValTok{7}\NormalTok{, }\DecValTok{8}\NormalTok{, }\DecValTok{9}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{11}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{15}\NormalTok{, }\DecValTok{16}\NormalTok{, }\DecValTok{17}\NormalTok{, }\DecValTok{18}\NormalTok{, }\DecValTok{19}\NormalTok{\}}
+\NormalTok{S0 }\OperatorTok{=}\NormalTok{ \{}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{, }\DecValTok{3}\NormalTok{, }\DecValTok{4}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{6}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{15}\NormalTok{, }\DecValTok{22}\NormalTok{\}}
+
+
+\KeywordTok{def}\NormalTok{ base\_table():}
+\NormalTok{    rows }\OperatorTok{=}\NormalTok{ []}
+    \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(A0):}
+\NormalTok{        no }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{((a}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S0 }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A0)}
+\NormalTok{        wr }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{((a}\OperatorTok{+}\NormalTok{r}\OperatorTok{{-}}\DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S0 }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A0)}
+\NormalTok{        x }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(a }\OperatorTok{\textless{}=}\NormalTok{ Q}\OperatorTok{{-}}\NormalTok{r }\KeywordTok{and}\NormalTok{ (a}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S0 }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A0)}
+\NormalTok{        y }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(a }\OperatorTok{\textgreater{}=}\NormalTok{ Q}\OperatorTok{+}\DecValTok{1}\OperatorTok{{-}}\NormalTok{r }\KeywordTok{and}\NormalTok{ (a}\OperatorTok{+}\NormalTok{r}\OperatorTok{{-}}\DecValTok{1}\NormalTok{) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S0 }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A0)}
+        \ControlFlowTok{assert}\NormalTok{ (no, wr) }\OperatorTok{==}\NormalTok{ (}\DecValTok{6}\NormalTok{, }\DecValTok{6}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ x}\OperatorTok{+}\NormalTok{y }\OperatorTok{==} \DecValTok{6}\OperatorTok{+}\BuiltInTok{int}\NormalTok{(r }\KeywordTok{in}\NormalTok{ \{}\DecValTok{11}\NormalTok{, }\DecValTok{13}\NormalTok{, }\DecValTok{15}\NormalTok{\})}
+\NormalTok{        rows.append((r, no, wr, x, y))}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"r  no wrap  wrap  partial no  partial wrap"}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ rows:}
+        \BuiltInTok{print}\NormalTok{(}\OperatorTok{*}\NormalTok{row)}
+
+
+\KeywordTok{def}\NormalTok{ scaled\_sets(t):}
+    \ControlFlowTok{return}\NormalTok{ \{t}\OperatorTok{*}\NormalTok{a }\OperatorTok{\%}\NormalTok{ Q }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A0\}, \{t}\OperatorTok{*}\NormalTok{s }\OperatorTok{\%}\NormalTok{ Q }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ S0\}}
+
+
+\KeywordTok{def}\NormalTok{ lifted(L, t):}
+\NormalTok{    p }\OperatorTok{=}\NormalTok{ Q}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\NormalTok{t}
+\NormalTok{    A, S }\OperatorTok{=}\NormalTok{ scaled\_sets(t)}
+    \ControlFlowTok{return}\NormalTok{ p, [a }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p) }\ControlFlowTok{if}\NormalTok{ a }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ A], \{}
+\NormalTok{        s }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(p) }\ControlFlowTok{if}\NormalTok{ s }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S\}}
+
+
+\KeywordTok{def}\NormalTok{ row\_counts(p, A, S):}
+    \ControlFlowTok{return}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{((a}\OperatorTok{+}\NormalTok{b) }\OperatorTok{\%}\NormalTok{ p }\KeywordTok{in}\NormalTok{ S }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A) }\ControlFlowTok{for}\NormalTok{ b }\KeywordTok{in}\NormalTok{ A]}
+
+
+\KeywordTok{def}\NormalTok{ check\_periodic():}
+\NormalTok{    scaled }\OperatorTok{=}\NormalTok{ rows }\OperatorTok{=}\NormalTok{ family }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ t }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, Q):}
+\NormalTok{        A, S }\OperatorTok{=}\NormalTok{ scaled\_sets(t)}
+        \ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in}\NormalTok{ A:}
+            \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{((a}\OperatorTok{+}\NormalTok{r) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A) }\OperatorTok{==} \DecValTok{6}
+            \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{((a}\OperatorTok{+}\NormalTok{r}\OperatorTok{{-}}\NormalTok{t) }\OperatorTok{\%}\NormalTok{ Q }\KeywordTok{in}\NormalTok{ S }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A) }\OperatorTok{==} \DecValTok{6}
+\NormalTok{            scaled }\OperatorTok{+=} \DecValTok{2}
+        \ControlFlowTok{for}\NormalTok{ L }\KeywordTok{in}\NormalTok{ (}\DecValTok{2}\NormalTok{, }\DecValTok{12}\NormalTok{, }\DecValTok{44}\NormalTok{, }\DecValTok{45}\NormalTok{, }\DecValTok{80}\NormalTok{):}
+\NormalTok{            p, A, S }\OperatorTok{=}\NormalTok{ lifted(L, t)}
+\NormalTok{            n }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(A)}
+\NormalTok{            m }\OperatorTok{=} \DecValTok{6}\OperatorTok{*}\NormalTok{L}\OperatorTok{{-}}\DecValTok{6}
+\NormalTok{            d }\OperatorTok{=}\NormalTok{ n}\OperatorTok{{-}}\NormalTok{m}
+\NormalTok{            counts }\OperatorTok{=}\NormalTok{ row\_counts(p, A, S)}
+            \ControlFlowTok{assert} \DecValTok{11}\OperatorTok{*}\NormalTok{L }\OperatorTok{\textless{}=}\NormalTok{ n }\OperatorTok{\textless{}=} \DecValTok{11}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\DecValTok{11}
+            \ControlFlowTok{assert} \DecValTok{10}\OperatorTok{*}\NormalTok{L }\OperatorTok{\textless{}=} \BuiltInTok{len}\NormalTok{(S) }\OperatorTok{\textless{}=} \DecValTok{10}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\DecValTok{10}
+            \ControlFlowTok{assert} \BuiltInTok{min}\NormalTok{(counts) }\OperatorTok{\textgreater{}=}\NormalTok{ m}
+            \ControlFlowTok{assert} \BuiltInTok{max}\NormalTok{(counts) }\OperatorTok{\textless{}=} \DecValTok{6}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\DecValTok{44}
+            \ControlFlowTok{if}\NormalTok{ L }\OperatorTok{\textgreater{}=} \DecValTok{44}\NormalTok{:}
+                \ControlFlowTok{assert} \DecValTok{92}\OperatorTok{*}\NormalTok{n }\OperatorTok{\textless{}} \DecValTok{45}\OperatorTok{*}\NormalTok{p}
+                \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(S) }\OperatorTok{\textless{}} \DecValTok{2}\OperatorTok{*}\NormalTok{n}\OperatorTok{{-}}\DecValTok{1}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{d}
+            \ControlFlowTok{if}\NormalTok{ t }\OperatorTok{==} \DecValTok{1}\NormalTok{:}
+                \ControlFlowTok{assert}\NormalTok{ n }\OperatorTok{==} \DecValTok{11}\OperatorTok{*}\NormalTok{L }\KeywordTok{and} \BuiltInTok{len}\NormalTok{(S) }\OperatorTok{==} \DecValTok{10}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\DecValTok{1}
+                \ControlFlowTok{assert} \BuiltInTok{min}\NormalTok{(counts) }\OperatorTok{==} \DecValTok{6}\OperatorTok{*}\NormalTok{L }\KeywordTok{and} \BuiltInTok{max}\NormalTok{(counts) }\OperatorTok{==} \DecValTok{6}\OperatorTok{*}\NormalTok{L}\OperatorTok{+}\DecValTok{1}
+                \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(S) }\OperatorTok{\textless{}} \DecValTok{2}\OperatorTok{*}\NormalTok{n}\OperatorTok{{-}}\DecValTok{1}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{(}\DecValTok{5}\OperatorTok{*}\NormalTok{L)}
+\NormalTok{            rows }\OperatorTok{+=} \BuiltInTok{len}\NormalTok{(counts)}
+\NormalTok{            family }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Scaled residue identities:"}\NormalTok{, scaled)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Lifted finite instances (including composite moduli):"}\NormalTok{, family)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Lifted row{-}count checks:"}\NormalTok{, rows)}
+\NormalTok{    p, A, S }\OperatorTok{=}\NormalTok{ lifted(}\DecValTok{44}\NormalTok{, }\DecValTok{1}\NormalTok{)}
+    \ControlFlowTok{for}\NormalTok{ L, t }\KeywordTok{in}\NormalTok{ [(}\DecValTok{2}\NormalTok{, }\DecValTok{1}\NormalTok{), (}\DecValTok{44}\NormalTok{, }\DecValTok{1}\NormalTok{)]:}
+\NormalTok{        p, A, S }\OperatorTok{=}\NormalTok{ lifted(L, t)}
+\NormalTok{        d }\OperatorTok{=} \BuiltInTok{len}\NormalTok{(A)}\OperatorTok{{-}}\BuiltInTok{min}\NormalTok{(row\_counts(p, A, S))}
+\NormalTok{        actual }\OperatorTok{=}\NormalTok{ \{(a}\OperatorTok{+}\NormalTok{b) }\OperatorTok{\%}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{for}\NormalTok{ b }\KeywordTok{in}\NormalTok{ A }\ControlFlowTok{if}\NormalTok{ (a}\OperatorTok{+}\NormalTok{b) }\OperatorTok{\%}\NormalTok{ p }\KeywordTok{in}\NormalTok{ S\}}
+        \ControlFlowTok{assert}\NormalTok{ actual }\OperatorTok{\textless{}=}\NormalTok{ S}
+        \BuiltInTok{print}\NormalTok{(}\StringTok{"Example modulus"}\NormalTok{, p, }\StringTok{"n"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(A), }\StringTok{"d"}\NormalTok{, d,}
+              \StringTok{"restricted sum size"}\NormalTok{, }\BuiltInTok{len}\NormalTok{(actual), }\StringTok{"target"}\NormalTok{, }\DecValTok{2}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(A)}\OperatorTok{{-}}\DecValTok{1}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{d)}
+
+
+\KeywordTok{def}\NormalTok{ check\_extremes():}
+\NormalTok{    checks }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{7}\NormalTok{):}
+        \ControlFlowTok{for}\NormalTok{ A }\KeywordTok{in}\NormalTok{ combinations(}\BuiltInTok{range}\NormalTok{(}\DecValTok{7}\NormalTok{), n):}
+\NormalTok{            X }\OperatorTok{=}\NormalTok{ \{a}\OperatorTok{+}\NormalTok{A[}\DecValTok{0}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A\}}
+\NormalTok{            Y }\OperatorTok{=}\NormalTok{ \{a}\OperatorTok{+}\NormalTok{A[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{] }\ControlFlowTok{for}\NormalTok{ a }\KeywordTok{in}\NormalTok{ A\}}
+            \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(X }\OperatorTok{\&}\NormalTok{ Y) }\OperatorTok{==} \DecValTok{1}
+            \ControlFlowTok{for}\NormalTok{ d }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n):}
+\NormalTok{                m }\OperatorTok{=}\NormalTok{ n}\OperatorTok{{-}}\NormalTok{d}
+                \ControlFlowTok{for}\NormalTok{ U }\KeywordTok{in}\NormalTok{ combinations(X, m):}
+                    \ControlFlowTok{for}\NormalTok{ V }\KeywordTok{in}\NormalTok{ combinations(Y, m):}
+                        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(}\BuiltInTok{set}\NormalTok{(U) }\OperatorTok{|} \BuiltInTok{set}\NormalTok{(V)) }\OperatorTok{\textgreater{}=} \DecValTok{2}\OperatorTok{*}\NormalTok{m}\OperatorTok{{-}}\DecValTok{1}
+\NormalTok{                        checks }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Integer extreme{-}column subset checks:"}\NormalTok{, checks)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    base\_table()}
+\NormalTok{    check\_periodic()}
+\NormalTok{    check\_extremes()}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All exact finite checks passed."}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}
