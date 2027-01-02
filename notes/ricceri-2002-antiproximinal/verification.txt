@@ -1,0 +1,6 @@
+Support norm (6), exact rational sample inequalities: 686
+Convex homothety (9), exact rational sample identities: 3815
+Quotient-core construction (17), signed finite-direction checks: 6250
+Positive extension (15), exact grid points: 625
+Subadditivity of finite illustration of p, exact pairs: 390625
+PASS (finite illustrations only; infinite conclusions require the proofs)
