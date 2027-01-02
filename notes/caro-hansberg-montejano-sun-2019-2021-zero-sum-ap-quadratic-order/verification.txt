@@ -1,0 +1,6 @@
+Ordered pairs 1..8, 20 admissible lengths each; periods: 1280
+Residue classes: total, small gcd, large gcd: 166346 5037 161309
+Positive balanced prefixes (including noncoprime pairs): 640
+Direct modular k-AP checks: r<=3,s<=4,k<=30: 33895
+Non-good-shift example (1,3,32), n=48; direct finite APs: 17
+All exact checks passed. Finite checks illustrate, not replace, the proof.
