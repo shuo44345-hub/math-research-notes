@@ -1,0 +1,10 @@
+q=2: S=2, monic 4-cycle total=0
+q=4: S=0, monic 4-cycle total=2
+q=8: S=-4, monic 4-cycle total=12
+q=16: S=8, monic 4-cycle total=136
+q=32: S=-8, monic 4-cycle total=400
+q=64: S=0, monic 4-cycle total=1952
+q=128: S=16, kernel checks pass
+q=256: S=-32, kernel checks pass
+q=512: S=32, kernel checks pass
+PASS: 9 fields, 5460 monic maps, 4000 nonmonic maps, 1022 kernel triples, 2 zero-sum subsequence fields.
