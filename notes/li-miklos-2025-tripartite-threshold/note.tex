@@ -1,0 +1,817 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The sharp asymptotic degree interval for balanced tripartite 3-uniform hypergraphs},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The sharp asymptotic degree interval for balanced tripartite
+3-uniform hypergraphs}
+\author{}
+\date{2 January 2027}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+We prove both assertions of Conjecture 1 of Li and Miklós {[}1, p.~16{]}
+on balanced tripartite \(3\)-uniform hypergraph degree sequences. Their
+predicted interval threshold is the unique number \(c\in(0,1)\)
+satisfying \((1+c)^3=27c^2\), approximately \(0.278066\). More
+quantitatively, for every positive integer \(n\), three lists of \(n\)
+nonnegative integers with identical sums and every entry in
+\([cn^2+3,(1-c)n^2-3]\) have a simultaneous realization by a simple
+tripartite hypergraph. Hence the sufficient part of the conjecture holds
+with \(n_0=\lceil\sqrt{3/\varepsilon}\rceil\). The sharpness part
+follows by making explicit the high-versus-low degree obstruction
+suggested by the authors' equation (5).
+
+The sufficient result uses a two-type fractional kernel at the exact
+algebraic threshold, averages over products of equal intervals to obtain
+a finite tensor of fractional edge indicators, and then rounds these
+indicators while preserving the total edge count. The rounding changes
+each degree by strictly less than three. The resulting degree lists
+majorize the prescribed ones, allowing balancing hinge flips within the
+parts.
+
+This is an AI-assisted mathematical research note, not an externally
+peer-reviewed paper or a claim of absolute priority. The all-parameter
+conclusions are proved analytically. The companion standard-library
+Python verifier gives independent exact rational illustrations and does
+not replace the proof.
+
+\section{1. Statement and scope}\label{statement-and-scope}
+
+Let \(A,B,C\) be three disjoint vertex classes, each of cardinality
+\(n\). Every allowed edge consists of one vertex from each of the three
+classes. We require simplicity: an allowed triple can be used at most
+once. The degree of a vertex counts its incident edges. Given lists \[
+D_A=(d_{A,1},\ldots,d_{A,n}),\quad
+D_B=(d_{B,1},\ldots,d_{B,n}),\quad
+D_C=(d_{C,1},\ldots,d_{C,n})
+\] of nonnegative integers, the degree-sequence problem is to realize
+these lists simultaneously. Equal sums in the three lists are necessary,
+because each edge contributes one to each of the sums. Write \(M\) for
+that common sum.
+
+Li and Miklós {[}1, Theorem 3.1{]} prove realizability for all equal-sum
+lists on \(n+n+n\) vertices with every entry in \([(2/7)n^2,(5/7)n^2]\).
+Their Conjecture 1 asks for the following stronger asymptotic statement,
+with \(c\) defined in {[}1, equations (5)--(6){]}:
+
+\begin{itemize}
+\tightlist
+\item
+  For every \(\varepsilon>0\), all sufficiently large \(n\) admit
+  realizations of every equal-sum triple of lists whose entries lie in
+  \([(c+\varepsilon)n^2,(1-c-\varepsilon)n^2]\).
+\item
+  For every \(\varepsilon>0\) and every sufficiently large \(n\), some
+  equal-sum triple of lists with entries in
+  \([(c-\varepsilon)n^2,(1-c+\varepsilon)n^2]\) is not realizable.
+\end{itemize}
+
+Here \(c\) is determined by a double root of \[
+z^3-(1+c)z+2c=0.
+\] Equivalently, \[
+(1+c)^3=27c^2,\qquad c\in(0,1).
+\]
+
+\textbf{Theorem 1.} For every positive integer \(n\), every triple of
+equal-sum lists of nonnegative integers on \(n+n+n\) vertices is
+realizable as a simple tripartite \(3\)-uniform hypergraph if each
+degree satisfies \[
+cn^2+3\leq d_{P,i}\leq(1-c)n^2-3\qquad
+(P\in\{A,B,C\},\ 1\leq i\leq n).
+\] In particular the sufficient assertion of Conjecture 1 follows for
+\(n\geq\lceil\sqrt{3/\varepsilon}\rceil\).
+
+\textbf{Theorem 2.} For any \(\varepsilon>0\), for all sufficiently
+large \(n\) there are equal-sum lists on \(n+n+n\) vertices with degrees
+in \([(c-\varepsilon)n^2,(1-c+\varepsilon)n^2]\) that are not
+realizable.
+
+Together these prove both assertions of Conjecture 1. Our claim does not
+remove the additive three in the finite-size sufficient interval.
+Conjectures 2 and 3 of the same paper address other settings and are not
+claimed here.
+
+For context, {[}1, Lemma 2.1(2) and Theorem 2.2(2){]} already develop
+the hinge-flip and least-balanced reduction that we use at the end of
+the construction. The underlying obstruction for Theorem 2 is already
+motivated in {[}1, equations (3) and (5){]}. The earlier half-density
+sufficient case with \(n\) even is {[}1, Observation 5{]}. The new
+sufficient argument below avoids the integer-block casework of the proof
+of {[}1, Theorem 3.1{]} by separating fractional feasibility, rounding
+with bounded degree error, and balancing.
+
+\section{2. The algebraic threshold}\label{the-algebraic-threshold}
+
+For positive \(t\) define \[
+f_t(z)=z^3-(1+t)z+2t,\qquad Q(t)=\frac{(1+t)^3}{t^2}.
+\] The function \(Q\) is strictly decreasing for \(0<t<1\), as its
+logarithmic derivative is \[
+\frac{3}{1+t}-\frac2t=\frac{t-2}{t(1+t)}<0 .
+\] Since \(Q(1/4)>27\) and \(Q(2/7)<27\), there is a unique \(c\) in
+\((0,1)\) with \(Q(c)=27\), and \[
+\frac14<c<\frac27<\frac12 .
+\] Let \(z_*=\sqrt{(1+c)/3}\). The defining equation yields \(z_*^3=c\),
+and we have \[
+\frac12<z_*<1,\qquad
+f_c(z)=(z-z_*)^2(z+2z_*) .
+\] In particular \(f_c(z)\geq0\) for every \(z\geq0\). This proves the
+equivalence with the double-root definition: \(f_c'(z_*)=0\) and
+\(f_c(z_*)=0\). Conversely, if \(f_t\) has a double root for \(0<t<1\),
+its derivative equation gives a real root of magnitude
+\(\sqrt{(1+t)/3}\); the double-root equation then forces its cube to be
+\(t>0\), so the root is positive and \((1+t)^3=27t^2\).
+
+\section{3. A fractional construction at the
+threshold}\label{a-fractional-construction-at-the-threshold}
+
+We first build a bounded measurable kernel on three copies of the unit
+interval with two prescribed marginal degree levels. For any given
+\(0<z<1\), call the points of \([0,z)\) high and the other points low.
+We seek a symmetric function \(W\) on \([0,1]^3\) with values in
+\([0,1]\), constant on each of the eight high/low blocks. Its
+one-variable marginal, obtained by integrating over the other two
+variables, should be \[
+D(x)=\begin{cases}
+1-c & 0\leq x<z,\\
+c & z\leq x\leq1 .
+\end{cases}
+\] Symmetry means this is the marginal in all three parts.
+
+\textbf{Lemma 3.} Such a kernel exists for every \(z\in(0,1)\).
+
+\emph{Proof.} First assume \(1/2\leq z<1\) and put \(w=1-z\). For
+\(j=0,1,2,3\), let \(p_j\) be the value of \(W\) on a block containing
+exactly \(j\) high coordinates. Set \[
+p_1=0,\qquad p_2=\min\{1,c/z^2\},
+\] \[
+p_0=\frac{c-z^2p_2}{w^2},\qquad
+p_3=\frac{1-c-2zwp_2}{z^2}.
+\] These definitions give the required marginal values directly: \[
+\begin{aligned}
+d_{\mathrm{high}}&=z^2p_3+2zwp_2+w^2p_1=1-c,\\
+d_{\mathrm{low}}&=z^2p_2+2zwp_1+w^2p_0=c .
+\end{aligned}
+\] We verify that all four probabilities lie in \([0,1]\).
+
+The values \(p_1,p_2\) clearly do. Also \(p_0\geq0\) by the choice of
+\(p_2\). If \(p_2=c/z^2\), then \(p_0=0\). Otherwise \(p_2=1\), and
+\(p_0\leq1\) is equivalent to \(c\leq z^2+w^2\), which holds since
+\(c<1/2\) and \(z^2+w^2\geq1/2\).
+
+For \(p_3\), note that \(2zwp_2\leq2zw\leq1/2<1-c\), so \(p_3\geq0\). If
+\(p_2=1\), then \(p_3\leq1\) is equivalent to \[
+1-c\leq z^2+2zw=2z-z^2 .
+\] The right hand side is at least \(3/4\) for \(z\in[1/2,1]\), and
+\(c>1/4\). If \(p_2=c/z^2\), then the needed inequality is \[
+1-c\leq z^2+\frac{2wc}{z}.
+\] Multiplication by \(z>0\) gives exactly \(f_c(z)\geq0\), already
+proved in Section 2.
+
+This settles \(z\geq1/2\). If \(0<z<1/2\), apply the construction to the
+parameter \(1-z\) and exchange the high and low labels in each part
+while replacing the kernel by its complement \(1-W\). The original low
+fraction is \(z\) and its marginal is \(c\), so after complementation
+and relabeling this is the new high class and has marginal \(1-c\); the
+new low class has marginal \(c\). Equivalently the new probability on a
+block with \(j\) highs is \(1-p_{3-j}\), with the old probabilities
+evaluated at \(1-z\). Thus the required kernel exists.
+
+\subsection{3.1. Passing to a finite fractional edge
+tensor}\label{passing-to-a-finite-fractional-edge-tensor}
+
+Suppose now that the hypotheses of Theorem 1 hold. The common sum \(M\)
+satisfies \[
+cn^3+3n\leq M\leq(1-c)n^3-3n .
+\] In particular \[
+z=\frac{M/n^3-c}{1-2c}
+\] lies strictly between zero and one. If the sufficient interval
+contains no integers, the theorem is vacuous and there is nothing to
+construct.
+
+Divide each copy of \([0,1]\) into \(n\) equal intervals \(I_i\) in
+increasing order; their endpoints are immaterial. For each allowed
+triple of indices define \[
+x_{ijk}=n^3\int_{I_i\times I_j\times I_k}W .
+\] The integrals are ordinary Lebesgue integrals of a bounded step
+function. Every \(x_{ijk}\in[0,1]\). Their total is exactly \(M\):
+indeed, integrating any one-variable marginal gives \[
+\sum_{i,j,k}x_{ijk}
+=n^3\big(z(1-c)+(1-z)c\big)=M.
+\] The fractional degree for index \(i\) in the first part is \[
+\sum_{j,k}x_{ijk}=n^3\int_{I_i}D(x)\,dx,
+\] and symmetry gives the identical degree list in the other parts.
+
+Let \(r=\lfloor nz\rfloor\). The first \(r\) intervals lie entirely in
+the high class except for endpoints, and the last intervals after the
+high/low boundary lie entirely in the low class. If \(nz\) is not
+integral, the single interval \(I_{r+1}\) is mixed. Thus every
+fractional degree list contains \(r\) entries \((1-c)n^2\) and \(n-r-1\)
+entries \(cn^2\), with one intermediate entry, when \(nz\) is not
+integral. If \(nz\) is integral, it contains \(r\) high and \(n-r\) low
+entries, without any intermediate. In either case the total is the
+integer \(M\).
+
+\section{4. Exact total rounding with degree error less than
+three}\label{exact-total-rounding-with-degree-error-less-than-three}
+
+The construction so far allows fractional edges. We prove a rounding
+lemma in a slightly more general setting; this is the classical
+Beck--Fiala style of floating-variable argument {[}2{]}, here with an
+extra exact cardinality equation. We give the argument rather than rely
+on an unverified rounding assertion.
+
+\textbf{Lemma 4.} Given a finite simple \(3\)-uniform hypergraph of
+allowed edges \(\mathcal E\) on a finite vertex set \(V\), let
+\(x\in[0,1]^{\mathcal E}\) have integer total \(M\). There exists
+\(y\in\{0,1\}^{\mathcal E}\) such that \[
+\sum_{e\in\mathcal E}y_e=M,\qquad
+\left|\sum_{e\ni v}(y_e-x_e)\right|<3
+\quad(v\in V).
+\]
+
+\emph{Proof.} Start with the total equation \(\sum_e z_e=M\) and one
+active equation for each vertex \(v\), requiring its current fractional
+degree to equal its original value \(\sum_{e\ni v}x_e\). Impose the box
+constraints \(0\leq z_e\leq1\). The feasible set is nonempty because it
+contains \(x\).
+
+Choose an extreme point of this bounded feasible polytope. Fix every
+coordinate that is already zero or one at that point permanently. Write
+\(F\) for the number of remaining strictly fractional coordinates, and
+\(C\) for the number of active vertex equations (besides the exact
+total). The original equations on the unfixed coordinates are still the
+equations satisfied at this point. Because the total remains an integer
+and fixed entries are integers, \(F=1\) is impossible. If \(F=0\), stop.
+
+For \(F>0\), the constraint columns restricted to the \(F\) unfixed
+coordinates must have rank \(F\); otherwise a nonzero vector in their
+nullspace gives both small positive and negative perturbations within
+the box, contradicting extremality. In particular \(F\leq C+1\).
+
+We claim that some active vertex equation has at most three unfixed
+variables in its support. Suppose not. Each of the \(C\) active rows
+then has at least four such variables, and each fractional edge appears
+in at most three of the active rows because it has exactly three
+vertices. Double counting gives \[
+4(F-1)\leq4C\leq3F,
+\qquad\text{so}\qquad F\leq4.
+\] Since \(F\geq2\), also \(C\geq1\). The values \(F=2,3\) are
+impossible if every active row contains at least four fractional
+variables. For \(F=4\), both inequalities force \(C=3\); every one of
+the three active rows contains all four fractional variables. Restricted
+to those variables these incidence rows are all-ones rows, identical to
+the total equation. Their combined rank is one, not four, again
+contradicting extremality. This proves the claim.
+
+Drop one active vertex equation with at most three remaining fractional
+entries. Keep the total equation and all other active vertex equations,
+as well as all fixed coordinates. The previous point remains feasible.
+Choose a new extreme point and repeat. Every iteration with remaining
+fractional entries drops an equation, so this process terminates after
+finitely many iterations with a binary vector \(y\). In particular if no
+vertex equations are active, the rank condition permits at most one
+fractional entry, which is ruled out by the integer total.
+
+For a vertex whose constraint is never dropped the final degree error is
+zero. At the moment that a vertex equation is dropped, its degree still
+equals its original prescribed fractional degree, and only the at most
+three unfixed variables can subsequently affect it. Each of these is
+strictly between zero and one at that moment and finishes in
+\(\{0,1\}\); its change has absolute value strictly less than one. Hence
+the final degree error of a dropped vertex has absolute value strictly
+less than three. The total equation is never dropped. This proves the
+lemma.
+
+The role of exact total is important here. A generic bounded
+degree-discrepancy estimate by itself would not necessarily preserve the
+sum \(M\), which is needed for the next step.
+
+\section{5. From the rounded degree lists to the prescribed
+lists}\label{from-the-rounded-degree-lists-to-the-prescribed-lists}
+
+Apply Lemma 4 with \(\mathcal E=A\times B\times C\) to the fractional
+tensor of Section 3.1. The binary vector \(y\) is the edge indicator of
+a simple tripartite hypergraph with exactly \(M\) edges. Each vertex of
+a full high interval has rounded degree strictly greater than
+\((1-c)n^2-3\), and each vertex of a full low interval has rounded
+degree strictly less than \(cn^2+3\).
+
+Consider one part. Let \(a_1,\ldots,a_n\) be its actual rounded degrees
+in nonincreasing order and let \(b_1,\ldots,b_n\) be its prescribed
+degrees in nonincreasing order. We claim that \[
+\sum_{i=1}^{j}a_i\geq\sum_{i=1}^{j}b_i
+\quad(1\leq j\leq n),\qquad
+\sum_{i=1}^{n}a_i=\sum_{i=1}^{n}b_i=M .
+\] This is the standard majorization relation.
+
+For \(j\leq r\) there are at least \(j\) rounded high vertices each of
+degree greater than the maximum prescribed degree. The sum of the \(j\)
+largest actual degrees is thus at least the corresponding prescribed
+prefix sum. For \(j\geq r+1\), there are at least \(n-j\) rounded low
+vertices each of degree less than the minimum prescribed degree. The sum
+of the \(n-j\) smallest actual degrees is therefore at most the
+corresponding prescribed suffix sum. Subtracting this inequality from
+the common total \(M\) gives the desired prefix inequality. When \(n z\)
+is an integer the same argument works, since there are \(n-r\) low
+vertices instead of \(n-r-1\). Cases with an empty prefix or suffix
+require no additional inequality. The claim holds separately for all
+three parts.
+
+For completeness, we recall why this majorization is sufficient by the
+balancing hinge operations of {[}1, Lemma 2.1(2){]}. If two vertices in
+the same part have degrees \(a_i>a_j\), some pair of vertices in the
+other two parts is adjacent to the first vertex in an edge but not to
+the second vertex. Otherwise the incident-pair set of the first vertex
+would be a subset of that of the second, contradicting the degree
+inequality. Replace that edge by the triple containing the second vertex
+and the same other pair. This decreases \(a_i\) by one, increases
+\(a_j\) by one, and changes no other degrees. It preserves simplicity
+because the new triple was absent.
+
+Initially order the actual vertices by their degrees, assigning the
+target lists in the indicated nonincreasing order. Suppose the current
+degree list \(a\) in that fixed order differs from \(b\) but has the
+displayed prefix inequalities and the same total. At the first mismatch
+\(i\) we have \(a_i>b_i\), since all earlier degrees agree and the
+prefix difference is nonnegative. There must be a later deficit by
+equality of the totals; choose the first index \(j>i\) with \(a_j<b_j\).
+The target list is nonincreasing, so \[
+a_i>b_i\geq b_j>a_j,
+\] and the two degrees differ by at least two. The hinge transfer of one
+unit from \(i\) to \(j\) is possible. All prefixes from \(i\) through
+\(j-1\) had difference at least one (there are no negative coordinate
+differences between \(i\) and \(j\)), so subtracting one on these
+prefixes preserves majorization. Prefixes outside this range are
+unchanged. This operation decreases the integer distance
+\(\sum_i|a_i-b_i|\) by two. Thus finitely many such transfers reach
+\(b\). We do not need to re-sort after each transfer; the fixed target
+order and the preserved prefix inequalities suffice.
+
+Perform these transfers within each of the three parts in turn.
+Transfers in one part do not change the degrees in the other two, so the
+previously established realizations of their lists are preserved.
+Relabeling vertices within a part if necessary realizes the original
+ordering of each prescribed list. This proves Theorem 1.
+
+To deduce the first assertion of Conjecture 1, fix \(\varepsilon>0\) and
+take \(n\geq\lceil\sqrt{3/\varepsilon}\rceil\). Then
+\(\varepsilon n^2\geq3\), hence the conjectured sufficient interval is a
+subset of the interval in Theorem 1. This holds also when either
+interval is empty, in which case the statement is vacuous.
+
+\section{6. Sharpness and the lower
+assertion}\label{sharpness-and-the-lower-assertion}
+
+There is a simple incidence obstruction, already suggested by the
+high/low construction and equation (3) in {[}1{]}. Suppose a simple
+tripartite hypergraph on \(n+n+n\) vertices has exactly \(x\) vertices
+of degree \(H\) and \(n-x\) vertices of degree \(L\) in each part. Call
+those of the first listed group high and the others low. Its total
+number of high endpoint incidences is \(3xH\), and low endpoint
+incidences total \(3(n-x)L\).
+
+There are at most \(x^3\) edges containing three high endpoints, since
+all their allowed triples are distinct. Every remaining edge contains at
+most two high endpoints and at least one low endpoint. Thus its high
+incidences are no greater than twice its low incidences. Summing yields
+the necessary condition \[
+3xH\leq3x^3+6(n-x)L,
+\qquad\text{or}\qquad
+xH\leq x^3+2(n-x)L.
+\] The cubic in {[}1, equation (5){]} is precisely the limiting equality
+in this inequality for the symmetric endpoint densities.
+
+Fix \(\varepsilon>0\) and choose a real number \(t\) strictly between
+\(\max\{0,c-\varepsilon\}\) and \(c\). At the positive double root
+\(z_*\) of \(f_c\), we have \[
+f_t(z_*)=f_c(z_*)+(t-c)(2-z_*)=(t-c)(2-z_*)<0.
+\] For each positive integer \(n\), set \[
+x_n=\lfloor z_* n\rfloor,\quad
+L_n=\lceil t n^2\rceil,\quad H_n=n^2-L_n.
+\] For all sufficiently large \(n\) we have \(0<x_n<n\) and
+\(0\leq L_n\leq H_n\leq n^2\). Use in each of the three parts the
+identical list consisting of \(x_n\) entries \(H_n\) and \(n-x_n\)
+entries \(L_n\). The three sums are equal by construction. The
+normalized degree limits are \(t\) and \(1-t\), strictly inside the
+desired wider interval \([c-\varepsilon,1-c+\varepsilon]\), since
+\(t>c-\varepsilon\) and \(t<c<1/2\). Therefore all entries of the lists
+satisfy the required degree bounds for every sufficiently large \(n\).
+
+On the other hand \[
+\begin{aligned}
+\lim_{n\to\infty}\frac{x_nH_n-x_n^3-2(n-x_n)L_n}{n^3}
+ &=z_*(1-t)-z_*^3-2(1-z_*)t\\
+ &=-f_t(z_*)>0 .
+\end{aligned}
+\] The necessary incidence inequality fails for every sufficiently large
+\(n\), so none of these lists can be realized.
+
+This proves Theorem 2 for the full quantifiers in the source conjecture,
+rather than only for a subsequence of part sizes. The obstruction and
+double-root prediction are credited to the original paper; the main new
+contribution is sufficiency at the same constant, established above
+through fractional feasibility and exact rounding.
+
+\section{7. Context and references}\label{context-and-references}
+
+The general problem of deciding realizability of tripartite
+\(3\)-uniform degree sequences is NP-complete; the earlier work {[}3,
+Theorems 3 and 10{]} gives a polynomial-time decision and construction
+algorithm when one of the three lists is almost regular. The equal-sum
+interval in Theorem 1 does not impose such an almost-regularity
+assumption. The ordinary, nonpartite hypergraphicality dichotomy {[}4{]}
+and the further sparse \(t\)-uniform hypergraphicality dichotomy {[}5{]}
+concern different degree-sequence domains without the three prescribed
+parts. We do not attribute a solution of those problems to this note.
+
+Our proof is constructive as an existence procedure involving finite
+polytopes and hinge transfers, but we do not make a running-time or
+complexity novelty claim. Bounded searches of current academic and
+public repository sources through 2 January 2027 did not identify an
+earlier same-scope solution of the tripartite threshold conjecture; this
+is a limited priority check.
+
+{[}1{]} R. Li and I. Miklós, \emph{Dense, irregular, yet always-graphic
+3-uniform hypergraph degree sequences}, Discrete Mathematics 348(9)
+(2025), 114498. \href{https://doi.org/10.1016/j.disc.2025.114498}{DOI}.
+\href{https://eprints.sztaki.hu/10899/1/Li_1_36073445_ny.pdf}{Final
+publisher PDF at the authors' institutional archive}, Lemma 2.1 and
+Theorem 2.2, pp.~3--4; Theorem 3.1, p.~7; equation (3), p.~11; equations
+(5)--(6), p.~15; Conjecture 1 and Observation 5, p.~16.
+
+{[}2{]} J. Beck and T. Fiala, \emph{``Integer-making'' theorems},
+Discrete Applied Mathematics 3(1) (1981), 1--8.
+\href{https://doi.org/10.1016/0166-218X(81)90022-6}{DOI}. Classical
+floating-variable bounded-incidence rounding framework.
+
+{[}3{]} A. Hubai, T. R. Mezei, F. Béres, A. Benczúr and I. Miklós,
+\emph{Constructing and sampling partite, 3-uniform hypergraphs with
+given degree sequence}, PLOS ONE 19(5) (2024), e0303155.
+\href{https://doi.org/10.1371/journal.pone.0303155}{DOI}. Theorems 3 and
+10.
+
+{[}4{]} S. Logsdon, A. Maheshwari, I. Miklós and A. Zhang, \emph{A
+dichotomy theorem on the complexity of 3-uniform hypergraphic degree
+sequence graphicality},
+\href{https://arxiv.org/abs/2411.19049v1}{arXiv:2411.19049v1}, 2024.
+
+{[}5{]} I. Miklós, M. Ruszinkó and B. Zavalnij, \emph{A complete
+dichotomy theorem on the sparse t-Uniform Hypergraphicality Problem},
+\href{https://arxiv.org/abs/2512.15356}{arXiv:2512.15356}, 2025
+preprint; the subsequent journal article is indexed in Discrete
+Mathematics 350(2), 115435.
+
+\section{Appendix A. Exact rational
+illustration}\label{appendix-a.-exact-rational-illustration}
+
+The verifier below first isolates the constant \(c\) between the
+rationals \(0.278065\) and \(0.278067\) by the discriminant equation. It
+checks the fractional block identities at \(999\) rational values of
+\(z\) using \(t=7/25>c\) in place of \(c\). The same formulas are valid
+for this rational \(t\), as the cubic is nonnegative by
+\(f_t(z)=f_c(z)+(t-c)(2-z)\) for \(0\leq z\leq1\).
+
+For a small finite tensor it calculates the fractional edge indicators
+exactly using the high proportion in each of its equal intervals.
+Instead of an external linear-programming solver, the floating-variable
+routine uses rational reduced row echelon form on the active incidence
+rows and the exact total equation. When a nonzero null vector exists, it
+moves along it until a fractional coordinate becomes integral; otherwise
+the restricted rows have full column rank, so one active degree row with
+at most three remaining fractional coordinates is dropped, exactly as in
+Lemma 4. This realizes the rounding procedure with all intermediate
+arithmetic rational. It also illustrates majorization and balancing
+hinges for five choices of \((n,M)\) and distinct prescribed list
+distributions, and checks three explicit high/low capacity obstructions
+using \(t=277/1000<c\) and \(z=653/1000\).
+
+These are finite illustrative tests of the analytic argument, not an
+exhaustive verification over all \(n\) or a proof by numerical
+approximation. The program is supplied as \texttt{verify.py} and uses
+only the Python 3 standard library.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#!/usr/bin/env python3}
+\CommentTok{"""Exact rational illustrations of the analytic construction."""}
+\ImportTok{from}\NormalTok{ fractions }\ImportTok{import}\NormalTok{ Fraction }\ImportTok{as}\NormalTok{ Q}
+\ImportTok{from}\NormalTok{ itertools }\ImportTok{import}\NormalTok{ product}
+\ImportTok{from}\NormalTok{ math }\ImportTok{import}\NormalTok{ ceil, floor}
+
+
+\KeywordTok{def}\NormalTok{ cubic(t, z):}
+    \ControlFlowTok{return}\NormalTok{ z}\OperatorTok{**}\DecValTok{3} \OperatorTok{{-}}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ t) }\OperatorTok{*}\NormalTok{ z }\OperatorTok{+} \DecValTok{2} \OperatorTok{*}\NormalTok{ t}
+
+
+\KeywordTok{def}\NormalTok{ discriminant\_equation(t):}
+    \ControlFlowTok{return}\NormalTok{ (}\DecValTok{1} \OperatorTok{+}\NormalTok{ t)}\OperatorTok{**}\DecValTok{3} \OperatorTok{{-}} \DecValTok{27} \OperatorTok{*}\NormalTok{ t}\OperatorTok{**}\DecValTok{2}
+
+
+\KeywordTok{def}\NormalTok{ block\_probs(t, z):}
+    \ControlFlowTok{assert}\NormalTok{ Q(}\DecValTok{1}\NormalTok{, }\DecValTok{4}\NormalTok{) }\OperatorTok{\textless{}=}\NormalTok{ t }\OperatorTok{\textless{}}\NormalTok{ Q(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{) }\KeywordTok{and} \DecValTok{0} \OperatorTok{\textless{}}\NormalTok{ z }\OperatorTok{\textless{}} \DecValTok{1}
+    \ControlFlowTok{if}\NormalTok{ z }\OperatorTok{\textless{}}\NormalTok{ Q(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{):}
+        \ControlFlowTok{return} \BuiltInTok{tuple}\NormalTok{(}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ p }\ControlFlowTok{for}\NormalTok{ p }\KeywordTok{in} \BuiltInTok{reversed}\NormalTok{(block\_probs(t, }\DecValTok{1} \OperatorTok{{-}}\NormalTok{ z)))}
+\NormalTok{    w }\OperatorTok{=} \DecValTok{1} \OperatorTok{{-}}\NormalTok{ z}
+\NormalTok{    p2 }\OperatorTok{=} \BuiltInTok{min}\NormalTok{(Q(}\DecValTok{1}\NormalTok{), t }\OperatorTok{/}\NormalTok{ z}\OperatorTok{**}\DecValTok{2}\NormalTok{)}
+\NormalTok{    p }\OperatorTok{=}\NormalTok{ ((t }\OperatorTok{{-}}\NormalTok{ z}\OperatorTok{**}\DecValTok{2} \OperatorTok{*}\NormalTok{ p2) }\OperatorTok{/}\NormalTok{ w}\OperatorTok{**}\DecValTok{2}\NormalTok{, Q(}\DecValTok{0}\NormalTok{), p2,}
+\NormalTok{         (}\DecValTok{1} \OperatorTok{{-}}\NormalTok{ t }\OperatorTok{{-}} \DecValTok{2} \OperatorTok{*}\NormalTok{ z }\OperatorTok{*}\NormalTok{ w }\OperatorTok{*}\NormalTok{ p2) }\OperatorTok{/}\NormalTok{ z}\OperatorTok{**}\DecValTok{2}\NormalTok{)}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ x }\OperatorTok{\textless{}=} \DecValTok{1} \ControlFlowTok{for}\NormalTok{ x }\KeywordTok{in}\NormalTok{ p)}
+    \ControlFlowTok{assert}\NormalTok{ z}\OperatorTok{**}\DecValTok{2} \OperatorTok{*}\NormalTok{ p[}\DecValTok{3}\NormalTok{] }\OperatorTok{+} \DecValTok{2} \OperatorTok{*}\NormalTok{ z }\OperatorTok{*}\NormalTok{ w }\OperatorTok{*}\NormalTok{ p[}\DecValTok{2}\NormalTok{] }\OperatorTok{+}\NormalTok{ w}\OperatorTok{**}\DecValTok{2} \OperatorTok{*}\NormalTok{ p[}\DecValTok{1}\NormalTok{] }\OperatorTok{==} \DecValTok{1} \OperatorTok{{-}}\NormalTok{ t}
+    \ControlFlowTok{assert}\NormalTok{ z}\OperatorTok{**}\DecValTok{2} \OperatorTok{*}\NormalTok{ p[}\DecValTok{2}\NormalTok{] }\OperatorTok{+} \DecValTok{2} \OperatorTok{*}\NormalTok{ z }\OperatorTok{*}\NormalTok{ w }\OperatorTok{*}\NormalTok{ p[}\DecValTok{1}\NormalTok{] }\OperatorTok{+}\NormalTok{ w}\OperatorTok{**}\DecValTok{2} \OperatorTok{*}\NormalTok{ p[}\DecValTok{0}\NormalTok{] }\OperatorTok{==}\NormalTok{ t}
+    \ControlFlowTok{return}\NormalTok{ p}
+
+
+\KeywordTok{def}\NormalTok{ degrees(n, values):}
+\NormalTok{    d }\OperatorTok{=}\NormalTok{ [[Q(}\DecValTok{0}\NormalTok{)] }\OperatorTok{*}\NormalTok{ n }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{)]}
+    \ControlFlowTok{for}\NormalTok{ e, x }\KeywordTok{in}\NormalTok{ values.items():}
+        \ControlFlowTok{for}\NormalTok{ k, v }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(e):}
+\NormalTok{            d[k][v] }\OperatorTok{+=}\NormalTok{ x}
+    \ControlFlowTok{return}\NormalTok{ d}
+
+
+\KeywordTok{def}\NormalTok{ fractional\_edges(n, M, t):}
+\NormalTok{    z }\OperatorTok{=}\NormalTok{ (Q(M, n}\OperatorTok{**}\DecValTok{3}\NormalTok{) }\OperatorTok{{-}}\NormalTok{ t) }\OperatorTok{/}\NormalTok{ (}\DecValTok{1} \OperatorTok{{-}} \DecValTok{2} \OperatorTok{*}\NormalTok{ t)}
+\NormalTok{    p }\OperatorTok{=}\NormalTok{ block\_probs(t, z)}
+\NormalTok{    f }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{min}\NormalTok{(Q(}\DecValTok{1}\NormalTok{), }\BuiltInTok{max}\NormalTok{(Q(}\DecValTok{0}\NormalTok{), n }\OperatorTok{*}\NormalTok{ z }\OperatorTok{{-}}\NormalTok{ i)) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{    x }\OperatorTok{=}\NormalTok{ \{\}}
+    \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ product(}\BuiltInTok{range}\NormalTok{(n), repeat}\OperatorTok{=}\DecValTok{3}\NormalTok{):}
+\NormalTok{        v }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{0}\NormalTok{)}
+        \ControlFlowTok{for}\NormalTok{ bits }\KeywordTok{in}\NormalTok{ product((}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{), repeat}\OperatorTok{=}\DecValTok{3}\NormalTok{):}
+\NormalTok{            w }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{1}\NormalTok{)}
+            \ControlFlowTok{for}\NormalTok{ j, a }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(e):}
+\NormalTok{                w }\OperatorTok{*=}\NormalTok{ f[a] }\ControlFlowTok{if}\NormalTok{ bits[j] }\ControlFlowTok{else} \DecValTok{1} \OperatorTok{{-}}\NormalTok{ f[a]}
+\NormalTok{            v }\OperatorTok{+=}\NormalTok{ w }\OperatorTok{*}\NormalTok{ p[}\BuiltInTok{sum}\NormalTok{(bits)]}
+        \ControlFlowTok{assert} \DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ v }\OperatorTok{\textless{}=} \DecValTok{1}
+\NormalTok{        x[e] }\OperatorTok{=}\NormalTok{ v}
+    \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(x.values()) }\OperatorTok{==}\NormalTok{ M}
+\NormalTok{    d }\OperatorTok{=}\NormalTok{ degrees(n, x)}
+    \ControlFlowTok{assert}\NormalTok{ d }\OperatorTok{==}\NormalTok{ [[n}\OperatorTok{*}\NormalTok{n}\OperatorTok{*}\NormalTok{(t}\OperatorTok{+}\NormalTok{(}\DecValTok{1}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{t)}\OperatorTok{*}\NormalTok{s) }\ControlFlowTok{for}\NormalTok{ s }\KeywordTok{in}\NormalTok{ f] }\ControlFlowTok{for}\NormalTok{ \_ }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{)]}
+    \ControlFlowTok{return}\NormalTok{ x}
+
+
+\KeywordTok{def}\NormalTok{ null\_direction(A, F):}
+    \CommentTok{\# Exact RREF; produce one null vector or certify full column rank.}
+\NormalTok{    A }\OperatorTok{=}\NormalTok{ [[Q(v) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ row] }\ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ A]}
+\NormalTok{    pivots }\OperatorTok{=}\NormalTok{ []}
+\NormalTok{    k }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(F):}
+\NormalTok{        r }\OperatorTok{=} \BuiltInTok{next}\NormalTok{((i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(k, }\BuiltInTok{len}\NormalTok{(A)) }\ControlFlowTok{if}\NormalTok{ A[i][j]), }\VariableTok{None}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ r }\KeywordTok{is} \VariableTok{None}\NormalTok{:}
+            \ControlFlowTok{continue}
+\NormalTok{        A[k], A[r] }\OperatorTok{=}\NormalTok{ A[r], A[k]}
+\NormalTok{        q }\OperatorTok{=}\NormalTok{ A[k][j]}
+\NormalTok{        A[k] }\OperatorTok{=}\NormalTok{ [v }\OperatorTok{/}\NormalTok{ q }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ A[k]]}
+        \ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\BuiltInTok{len}\NormalTok{(A)):}
+            \ControlFlowTok{if}\NormalTok{ i }\OperatorTok{!=}\NormalTok{ k }\KeywordTok{and}\NormalTok{ A[i][j]:}
+\NormalTok{                q }\OperatorTok{=}\NormalTok{ A[i][j]}
+\NormalTok{                A[i] }\OperatorTok{=}\NormalTok{ [v }\OperatorTok{{-}}\NormalTok{ q}\OperatorTok{*}\NormalTok{w }\ControlFlowTok{for}\NormalTok{ v, w }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(A[i], A[k])]}
+\NormalTok{        pivots.append(j)}
+\NormalTok{        k }\OperatorTok{+=} \DecValTok{1}
+        \ControlFlowTok{if}\NormalTok{ k }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(A):}
+            \ControlFlowTok{break}
+    \ControlFlowTok{if} \BuiltInTok{len}\NormalTok{(pivots) }\OperatorTok{==}\NormalTok{ F:}
+        \ControlFlowTok{return} \VariableTok{None}
+\NormalTok{    j }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(F) }\ControlFlowTok{if}\NormalTok{ i }\KeywordTok{not} \KeywordTok{in}\NormalTok{ pivots)}
+\NormalTok{    v }\OperatorTok{=}\NormalTok{ [Q(}\DecValTok{0}\NormalTok{)] }\OperatorTok{*}\NormalTok{ F}
+\NormalTok{    v[j] }\OperatorTok{=} \DecValTok{1}
+    \ControlFlowTok{for}\NormalTok{ i, p }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(pivots):}
+\NormalTok{        v[p] }\OperatorTok{=} \OperatorTok{{-}}\NormalTok{A[i][j]}
+    \ControlFlowTok{return}\NormalTok{ v}
+
+
+\KeywordTok{def}\NormalTok{ round\_tensor(n, values):}
+    \CommentTok{\# Exact floating{-}variable implementation of the rounding lemma.}
+\NormalTok{    x }\OperatorTok{=} \BuiltInTok{dict}\NormalTok{(values)}
+\NormalTok{    target }\OperatorTok{=}\NormalTok{ degrees(n, x)}
+\NormalTok{    total }\OperatorTok{=} \BuiltInTok{sum}\NormalTok{(x.values())}
+    \ControlFlowTok{assert}\NormalTok{ total.denominator }\OperatorTok{==} \DecValTok{1}
+\NormalTok{    active }\OperatorTok{=}\NormalTok{ [(k, v) }\ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{    moves }\OperatorTok{=}\NormalTok{ drops }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{while} \VariableTok{True}\NormalTok{:}
+\NormalTok{        F }\OperatorTok{=}\NormalTok{ [e }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ x }\ControlFlowTok{if} \DecValTok{0} \OperatorTok{\textless{}}\NormalTok{ x[e] }\OperatorTok{\textless{}} \DecValTok{1}\NormalTok{]}
+        \ControlFlowTok{if} \KeywordTok{not}\NormalTok{ F:}
+            \ControlFlowTok{break}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(F) }\OperatorTok{\textgreater{}=} \DecValTok{2}
+\NormalTok{        A }\OperatorTok{=}\NormalTok{ [[}\DecValTok{1}\NormalTok{]}\OperatorTok{*}\BuiltInTok{len}\NormalTok{(F)] }\OperatorTok{+}\NormalTok{ [[}\BuiltInTok{int}\NormalTok{(e[k] }\OperatorTok{==}\NormalTok{ v) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ F]}
+                            \ControlFlowTok{for}\NormalTok{ k, v }\KeywordTok{in}\NormalTok{ active]}
+\NormalTok{        d }\OperatorTok{=}\NormalTok{ null\_direction(A, }\BuiltInTok{len}\NormalTok{(F))}
+        \ControlFlowTok{if}\NormalTok{ d }\KeywordTok{is} \VariableTok{None}\NormalTok{:}
+\NormalTok{            i }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i, row }\KeywordTok{in} \BuiltInTok{enumerate}\NormalTok{(A[}\DecValTok{1}\NormalTok{:]) }\ControlFlowTok{if} \BuiltInTok{sum}\NormalTok{(row) }\OperatorTok{\textless{}=} \DecValTok{3}\NormalTok{)}
+\NormalTok{            active.pop(i)}
+\NormalTok{            drops }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{continue}
+        \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(v}\OperatorTok{*}\NormalTok{w }\ControlFlowTok{for}\NormalTok{ v, w }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(row, d)) }\OperatorTok{==} \DecValTok{0} \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ A)}
+\NormalTok{        a }\OperatorTok{=} \BuiltInTok{min}\NormalTok{((}\DecValTok{1}\OperatorTok{{-}}\NormalTok{x[e])}\OperatorTok{/}\NormalTok{v }\ControlFlowTok{if}\NormalTok{ v}\OperatorTok{\textgreater{}}\DecValTok{0} \ControlFlowTok{else} \OperatorTok{{-}}\NormalTok{x[e]}\OperatorTok{/}\NormalTok{v}
+                \ControlFlowTok{for}\NormalTok{ e, v }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(F, d) }\ControlFlowTok{if}\NormalTok{ v)}
+        \ControlFlowTok{assert}\NormalTok{ a }\OperatorTok{\textgreater{}} \DecValTok{0}
+        \ControlFlowTok{for}\NormalTok{ e, v }\KeywordTok{in} \BuiltInTok{zip}\NormalTok{(F, d):}
+\NormalTok{            x[e] }\OperatorTok{+=}\NormalTok{ a }\OperatorTok{*}\NormalTok{ v}
+            \ControlFlowTok{assert} \DecValTok{0} \OperatorTok{\textless{}=}\NormalTok{ x[e] }\OperatorTok{\textless{}=} \DecValTok{1}
+        \ControlFlowTok{assert} \BuiltInTok{any}\NormalTok{(x[e] }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ F)}
+\NormalTok{        moves }\OperatorTok{+=} \DecValTok{1}
+    \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(v }\KeywordTok{in}\NormalTok{ (}\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in}\NormalTok{ x.values()) }\KeywordTok{and} \BuiltInTok{sum}\NormalTok{(x.values()) }\OperatorTok{==}\NormalTok{ total}
+\NormalTok{    rounded }\OperatorTok{=}\NormalTok{ degrees(n, x)}
+\NormalTok{    error }\OperatorTok{=} \BuiltInTok{max}\NormalTok{(}\BuiltInTok{abs}\NormalTok{(rounded[k][v]}\OperatorTok{{-}}\NormalTok{target[k][v])}
+                \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{) }\ControlFlowTok{for}\NormalTok{ v }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n))}
+    \ControlFlowTok{assert}\NormalTok{ error }\OperatorTok{\textless{}} \DecValTok{3}
+    \ControlFlowTok{return}\NormalTok{ \{e }\ControlFlowTok{for}\NormalTok{ e, v }\KeywordTok{in}\NormalTok{ x.items() }\ControlFlowTok{if}\NormalTok{ v }\OperatorTok{==} \DecValTok{1}\NormalTok{\}, error, moves, drops}
+
+
+\KeywordTok{def}\NormalTok{ make\_target(n, M, lo, hi, kind):}
+    \ControlFlowTok{if}\NormalTok{ kind }\OperatorTok{==} \DecValTok{0}\NormalTok{:}
+        \CommentTok{\# Least balanced permitted list.}
+\NormalTok{        q, r }\OperatorTok{=} \BuiltInTok{divmod}\NormalTok{(M }\OperatorTok{{-}}\NormalTok{ n}\OperatorTok{*}\NormalTok{lo, hi}\OperatorTok{{-}}\NormalTok{lo)}
+\NormalTok{        a }\OperatorTok{=}\NormalTok{ [hi]}\OperatorTok{*}\NormalTok{q }\OperatorTok{+}\NormalTok{ ([lo}\OperatorTok{+}\NormalTok{r] }\ControlFlowTok{if}\NormalTok{ r }\ControlFlowTok{else}\NormalTok{ [])}
+\NormalTok{        a }\OperatorTok{+=}\NormalTok{ [lo]}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\BuiltInTok{len}\NormalTok{(a))}
+    \ControlFlowTok{elif}\NormalTok{ kind }\OperatorTok{==} \DecValTok{1}\NormalTok{:}
+\NormalTok{        q, r }\OperatorTok{=} \BuiltInTok{divmod}\NormalTok{(M, n)}
+\NormalTok{        a }\OperatorTok{=}\NormalTok{ [q}\OperatorTok{+}\DecValTok{1}\NormalTok{]}\OperatorTok{*}\NormalTok{r }\OperatorTok{+}\NormalTok{ [q]}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\NormalTok{r)}
+    \ControlFlowTok{else}\NormalTok{:}
+        \CommentTok{\# A different intermediate target by balancing the extreme.}
+\NormalTok{        a }\OperatorTok{=}\NormalTok{ make\_target(n, M, lo, hi, }\DecValTok{0}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ a[}\DecValTok{0}\NormalTok{] }\OperatorTok{{-}}\NormalTok{ a[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{] }\OperatorTok{\textgreater{}=} \DecValTok{2}\NormalTok{:}
+\NormalTok{            a[}\DecValTok{0}\NormalTok{] }\OperatorTok{{-}=} \DecValTok{1}
+\NormalTok{            a[}\OperatorTok{{-}}\DecValTok{1}\NormalTok{] }\OperatorTok{+=} \DecValTok{1}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(a) }\OperatorTok{==}\NormalTok{ n }\KeywordTok{and} \BuiltInTok{sum}\NormalTok{(a) }\OperatorTok{==}\NormalTok{ M }\KeywordTok{and} \BuiltInTok{all}\NormalTok{(lo }\OperatorTok{\textless{}=}\NormalTok{ d }\OperatorTok{\textless{}=}\NormalTok{ hi }\ControlFlowTok{for}\NormalTok{ d }\KeywordTok{in}\NormalTok{ a)}
+    \ControlFlowTok{return} \BuiltInTok{sorted}\NormalTok{(a, reverse}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+
+
+\KeywordTok{def}\NormalTok{ hinge\_to\_targets(n, edges, targets):}
+\NormalTok{    E }\OperatorTok{=} \BuiltInTok{set}\NormalTok{(edges)}
+\NormalTok{    flips }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{):}
+\NormalTok{        a }\OperatorTok{=}\NormalTok{ [}\BuiltInTok{sum}\NormalTok{(e[k] }\OperatorTok{==}\NormalTok{ i }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)]}
+\NormalTok{        order }\OperatorTok{=} \BuiltInTok{sorted}\NormalTok{(}\BuiltInTok{range}\NormalTok{(n), key}\OperatorTok{=}\KeywordTok{lambda}\NormalTok{ i: (}\OperatorTok{{-}}\NormalTok{a[i], i))}
+\NormalTok{        a }\OperatorTok{=}\NormalTok{ [a[i] }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in}\NormalTok{ order]}
+\NormalTok{        b }\OperatorTok{=}\NormalTok{ targets[k]}
+        \ControlFlowTok{assert} \BuiltInTok{sum}\NormalTok{(a) }\OperatorTok{==} \BuiltInTok{sum}\NormalTok{(b)}
+        \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(a[:i]) }\OperatorTok{\textgreater{}=} \BuiltInTok{sum}\NormalTok{(b[:i]) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n}\OperatorTok{+}\DecValTok{1}\NormalTok{))}
+        \ControlFlowTok{while}\NormalTok{ a }\OperatorTok{!=}\NormalTok{ b:}
+\NormalTok{            i }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(i }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n) }\ControlFlowTok{if}\NormalTok{ a[i] }\OperatorTok{!=}\NormalTok{ b[i])}
+            \ControlFlowTok{assert}\NormalTok{ a[i] }\OperatorTok{\textgreater{}}\NormalTok{ b[i]}
+\NormalTok{            j }\OperatorTok{=} \BuiltInTok{next}\NormalTok{(j }\ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(i}\OperatorTok{+}\DecValTok{1}\NormalTok{, n) }\ControlFlowTok{if}\NormalTok{ a[j] }\OperatorTok{\textless{}}\NormalTok{ b[j])}
+            \ControlFlowTok{assert}\NormalTok{ a[i] }\OperatorTok{{-}}\NormalTok{ a[j] }\OperatorTok{\textgreater{}=} \DecValTok{2}
+            \ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in} \BuiltInTok{sorted}\NormalTok{(E):}
+                \ControlFlowTok{if}\NormalTok{ e[k] }\OperatorTok{!=}\NormalTok{ order[i]:}
+                    \ControlFlowTok{continue}
+\NormalTok{                f }\OperatorTok{=} \BuiltInTok{list}\NormalTok{(e)}
+\NormalTok{                f[k] }\OperatorTok{=}\NormalTok{ order[j]}
+\NormalTok{                f }\OperatorTok{=} \BuiltInTok{tuple}\NormalTok{(f)}
+                \ControlFlowTok{if}\NormalTok{ f }\KeywordTok{not} \KeywordTok{in}\NormalTok{ E:}
+\NormalTok{                    E.remove(e)}
+\NormalTok{                    E.add(f)}
+                    \ControlFlowTok{break}
+            \ControlFlowTok{else}\NormalTok{:}
+                \ControlFlowTok{raise} \PreprocessorTok{AssertionError}\NormalTok{(}\StringTok{"missing balancing hinge"}\NormalTok{)}
+\NormalTok{            a[i] }\OperatorTok{{-}=} \DecValTok{1}
+\NormalTok{            a[j] }\OperatorTok{+=} \DecValTok{1}
+\NormalTok{            flips }\OperatorTok{+=} \DecValTok{1}
+            \ControlFlowTok{assert} \BuiltInTok{all}\NormalTok{(}\BuiltInTok{sum}\NormalTok{(a[:r]) }\OperatorTok{\textgreater{}=} \BuiltInTok{sum}\NormalTok{(b[:r]) }\ControlFlowTok{for}\NormalTok{ r }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n}\OperatorTok{+}\DecValTok{1}\NormalTok{))}
+    \ControlFlowTok{for}\NormalTok{ k }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{):}
+        \ControlFlowTok{assert} \BuiltInTok{sorted}\NormalTok{((}\BuiltInTok{sum}\NormalTok{(e[k] }\OperatorTok{==}\NormalTok{ i }\ControlFlowTok{for}\NormalTok{ e }\KeywordTok{in}\NormalTok{ E) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(n)),}
+\NormalTok{                      reverse}\OperatorTok{=}\VariableTok{True}\NormalTok{) }\OperatorTok{==}\NormalTok{ targets[k]}
+    \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(E) }\OperatorTok{==} \BuiltInTok{len}\NormalTok{(edges)}
+    \ControlFlowTok{return}\NormalTok{ flips}
+
+
+\KeywordTok{def}\NormalTok{ main():}
+\NormalTok{    lo, hi }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{278065}\NormalTok{, }\DecValTok{10}\OperatorTok{**}\DecValTok{6}\NormalTok{), Q(}\DecValTok{278067}\NormalTok{, }\DecValTok{10}\OperatorTok{**}\DecValTok{6}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ discriminant\_equation(lo) }\OperatorTok{\textgreater{}} \DecValTok{0} \OperatorTok{\textgreater{}}\NormalTok{ discriminant\_equation(hi)}
+    \ControlFlowTok{assert}\NormalTok{ Q(}\DecValTok{1}\NormalTok{, }\DecValTok{4}\NormalTok{) }\OperatorTok{\textless{}}\NormalTok{ lo }\OperatorTok{\textless{}}\NormalTok{ hi }\OperatorTok{\textless{}}\NormalTok{ Q(}\DecValTok{2}\NormalTok{, }\DecValTok{7}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Root isolated between"}\NormalTok{, lo, }\StringTok{"and"}\NormalTok{, hi)}
+\NormalTok{    t }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{7}\NormalTok{, }\DecValTok{25}\NormalTok{)  }\CommentTok{\# Exact rational above c.}
+    \ControlFlowTok{assert}\NormalTok{ t }\OperatorTok{\textgreater{}}\NormalTok{ hi}
+\NormalTok{    count }\OperatorTok{=} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ j }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{1000}\NormalTok{):}
+\NormalTok{        z }\OperatorTok{=}\NormalTok{ Q(j, }\DecValTok{1000}\NormalTok{)}
+        \ControlFlowTok{assert}\NormalTok{ cubic(t, z) }\OperatorTok{\textgreater{}} \DecValTok{0}
+\NormalTok{        p }\OperatorTok{=}\NormalTok{ block\_probs(t, z)}
+\NormalTok{        w }\OperatorTok{=} \DecValTok{1} \OperatorTok{{-}}\NormalTok{ z}
+        \ControlFlowTok{assert}\NormalTok{ z}\OperatorTok{*}\NormalTok{z}\OperatorTok{*}\NormalTok{p[}\DecValTok{3}\NormalTok{]}\OperatorTok{+}\DecValTok{2}\OperatorTok{*}\NormalTok{z}\OperatorTok{*}\NormalTok{w}\OperatorTok{*}\NormalTok{p[}\DecValTok{2}\NormalTok{]}\OperatorTok{+}\NormalTok{w}\OperatorTok{*}\NormalTok{w}\OperatorTok{*}\NormalTok{p[}\DecValTok{1}\NormalTok{] }\OperatorTok{==} \DecValTok{1}\OperatorTok{{-}}\NormalTok{t}
+        \ControlFlowTok{assert}\NormalTok{ z}\OperatorTok{*}\NormalTok{z}\OperatorTok{*}\NormalTok{p[}\DecValTok{2}\NormalTok{]}\OperatorTok{+}\DecValTok{2}\OperatorTok{*}\NormalTok{z}\OperatorTok{*}\NormalTok{w}\OperatorTok{*}\NormalTok{p[}\DecValTok{1}\NormalTok{]}\OperatorTok{+}\NormalTok{w}\OperatorTok{*}\NormalTok{w}\OperatorTok{*}\NormalTok{p[}\DecValTok{0}\NormalTok{] }\OperatorTok{==}\NormalTok{ t}
+\NormalTok{        count }\OperatorTok{+=} \DecValTok{1}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"Exact fractional block checks:"}\NormalTok{, count)}
+    \ControlFlowTok{for}\NormalTok{ n, M }\KeywordTok{in}\NormalTok{ [(}\DecValTok{3}\NormalTok{, }\DecValTok{11}\NormalTok{), (}\DecValTok{3}\NormalTok{, }\DecValTok{16}\NormalTok{), (}\DecValTok{4}\NormalTok{, }\DecValTok{21}\NormalTok{), (}\DecValTok{4}\NormalTok{, }\DecValTok{42}\NormalTok{),}
+\NormalTok{                 (}\DecValTok{5}\NormalTok{, }\DecValTok{54}\NormalTok{), (}\DecValTok{5}\NormalTok{, }\DecValTok{61}\NormalTok{), (}\DecValTok{5}\NormalTok{, }\DecValTok{69}\NormalTok{), (}\DecValTok{6}\NormalTok{, }\DecValTok{89}\NormalTok{), (}\DecValTok{6}\NormalTok{, }\DecValTok{119}\NormalTok{)]:}
+\NormalTok{        x }\OperatorTok{=}\NormalTok{ fractional\_edges(n, M, t)}
+\NormalTok{        E, err, moves, drops }\OperatorTok{=}\NormalTok{ round\_tensor(n, x)}
+        \ControlFlowTok{assert} \BuiltInTok{len}\NormalTok{(E) }\OperatorTok{==}\NormalTok{ M}
+\NormalTok{        L, H }\OperatorTok{=}\NormalTok{ ceil(t}\OperatorTok{*}\NormalTok{n}\OperatorTok{*}\NormalTok{n}\OperatorTok{+}\DecValTok{3}\NormalTok{), floor((}\DecValTok{1}\OperatorTok{{-}}\NormalTok{t)}\OperatorTok{*}\NormalTok{n}\OperatorTok{*}\NormalTok{n}\OperatorTok{{-}}\DecValTok{3}\NormalTok{)}
+        \ControlFlowTok{if}\NormalTok{ L }\OperatorTok{\textless{}}\NormalTok{ H }\KeywordTok{and}\NormalTok{ n}\OperatorTok{*}\NormalTok{L }\OperatorTok{\textless{}=}\NormalTok{ M }\OperatorTok{\textless{}=}\NormalTok{ n}\OperatorTok{*}\NormalTok{H:}
+\NormalTok{            targets }\OperatorTok{=}\NormalTok{ [make\_target(n, M, L, H, i) }\ControlFlowTok{for}\NormalTok{ i }\KeywordTok{in} \BuiltInTok{range}\NormalTok{(}\DecValTok{3}\NormalTok{)]}
+\NormalTok{            flips }\OperatorTok{=}\NormalTok{ hinge\_to\_targets(n, E, targets)}
+            \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{ M=}\SpecialCharTok{\{}\NormalTok{M}\SpecialCharTok{\}}\SpecialStringTok{: rounding error=}\SpecialCharTok{\{}\NormalTok{err}\SpecialCharTok{\}}\SpecialStringTok{, "}
+                  \SpecialStringTok{f"moves=}\SpecialCharTok{\{}\NormalTok{moves}\SpecialCharTok{\}}\SpecialStringTok{, drops=}\SpecialCharTok{\{}\NormalTok{drops}\SpecialCharTok{\}}\SpecialStringTok{, hinges=}\SpecialCharTok{\{}\NormalTok{flips}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+        \ControlFlowTok{else}\NormalTok{:}
+            \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{ M=}\SpecialCharTok{\{}\NormalTok{M}\SpecialCharTok{\}}\SpecialStringTok{: rounding error=}\SpecialCharTok{\{}\NormalTok{err}\SpecialCharTok{\}}\SpecialStringTok{, "}
+                  \SpecialStringTok{f"moves=}\SpecialCharTok{\{}\NormalTok{moves}\SpecialCharTok{\}}\SpecialStringTok{, drops=}\SpecialCharTok{\{}\NormalTok{drops}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+\NormalTok{    t }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{277}\NormalTok{, }\DecValTok{1000}\NormalTok{)}
+\NormalTok{    z }\OperatorTok{=}\NormalTok{ Q(}\DecValTok{653}\NormalTok{, }\DecValTok{1000}\NormalTok{)}
+    \ControlFlowTok{assert}\NormalTok{ t }\OperatorTok{\textless{}}\NormalTok{ lo }\KeywordTok{and}\NormalTok{ cubic(t, z) }\OperatorTok{\textless{}} \DecValTok{0}
+    \ControlFlowTok{for}\NormalTok{ n }\KeywordTok{in}\NormalTok{ [}\DecValTok{1000}\NormalTok{, }\DecValTok{10000}\NormalTok{, }\DecValTok{100000}\NormalTok{]:}
+\NormalTok{        x }\OperatorTok{=}\NormalTok{ floor(z}\OperatorTok{*}\NormalTok{n)}
+\NormalTok{        L }\OperatorTok{=}\NormalTok{ ceil(t}\OperatorTok{*}\NormalTok{n}\OperatorTok{*}\NormalTok{n)}
+\NormalTok{        H }\OperatorTok{=}\NormalTok{ n}\OperatorTok{*}\NormalTok{n}\OperatorTok{{-}}\NormalTok{L}
+        \ControlFlowTok{assert}\NormalTok{ x}\OperatorTok{*}\NormalTok{H}\OperatorTok{{-}}\NormalTok{x}\OperatorTok{**}\DecValTok{3}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\NormalTok{x)}\OperatorTok{*}\NormalTok{L }\OperatorTok{\textgreater{}} \DecValTok{0}
+        \BuiltInTok{print}\NormalTok{(}\SpecialStringTok{f"Non{-}graphic example n=}\SpecialCharTok{\{}\NormalTok{n}\SpecialCharTok{\}}\SpecialStringTok{: high count=}\SpecialCharTok{\{}\NormalTok{x}\SpecialCharTok{\}}\SpecialStringTok{, "}
+              \SpecialStringTok{f"capacity deficit=}\SpecialCharTok{\{}\NormalTok{x}\OperatorTok{*}\NormalTok{H}\OperatorTok{{-}}\NormalTok{x}\OperatorTok{**}\DecValTok{3}\OperatorTok{{-}}\DecValTok{2}\OperatorTok{*}\NormalTok{(n}\OperatorTok{{-}}\NormalTok{x)}\OperatorTok{*}\NormalTok{L}\SpecialCharTok{\}}\SpecialStringTok{"}\NormalTok{)}
+    \BuiltInTok{print}\NormalTok{(}\StringTok{"All finite illustrative checks passed (exact arithmetic)."}\NormalTok{)}
+
+
+\ControlFlowTok{if} \VariableTok{\_\_name\_\_} \OperatorTok{==} \StringTok{"\_\_main\_\_"}\NormalTok{:}
+\NormalTok{    main()}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

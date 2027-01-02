@@ -1,0 +1,15 @@
+Root isolated between 55613/200000 and 278067/1000000
+Exact fractional block checks: 999
+n=3 M=11: rounding error=24/25, moves=19, drops=9
+n=3 M=16: rounding error=24/25, moves=21, drops=9
+n=4 M=21: rounding error=14/25, moves=59, drops=12
+n=4 M=42: rounding error=14/25, moves=51, drops=12
+n=5 M=54: rounding error=1, moves=99, drops=7, hinges=28
+n=5 M=61: rounding error=0, moves=57, drops=0, hinges=24
+n=5 M=69: rounding error=1, moves=95, drops=7, hinges=30
+n=6 M=89: rounding error=27/25, moves=194, drops=18, hinges=49
+n=6 M=119: rounding error=23/25, moves=154, drops=18, hinges=40
+Non-graphic example n=1000: high count=653, capacity deficit=1435923
+Non-graphic example n=10000: high count=6530, capacity deficit=1435923000
+Non-graphic example n=100000: high count=65300, capacity deficit=1435923000000
+All finite illustrative checks passed (exact arithmetic).
