@@ -1,0 +1,19 @@
+n= 4 residual=   0 main=   0 graph=   0 palette=   0 union=   0
+n= 5 residual=   0 main=   0 graph=   0 palette=   0 union=   0
+n= 6 residual=   2 main=   0 graph=   2 palette=   0 union=   2
+n= 7 residual=  11 main=   6 graph=  10 palette=  10 union=  10
+n= 8 residual=  45 main=  11 graph=  43 palette=  40 union=  45
+n= 9 residual= 165 main=  37 graph= 158 palette= 126 union= 162
+n=10 residual= 571 main=  92 graph= 555 palette= 388 union= 557
+n=11 residual=1909 main= 273 graph=1844 palette=1191 union=1854
+n=12 residual=6239 main= 662 graph=6032 palette=3632 union=6074
+small total: 8942 1081 8644 5387 8704
+alternating n=13 residual=232
+alternating n=14 residual=464
+alternating n=15 residual=1093
+alternating n=16 residual=2186
+larger alternating total: 3975
+even family: 36 cases, m=5..40
+odd base family: 39 cases, m=2..40
+exponential family: 510 distinct cases over k=1..8
+PASS: all claimed finite certificates and original parse words
