@@ -1,0 +1,13 @@
+word adjoint replacement checks 9217
+degree dim-L dim-ker-E dim-ker-E2-prev rank-polarized
+2 1 1 2 1
+3 2 1 1 1
+4 3 1 2 1
+5 6 2 2 2
+6 9 3 4 3
+7 18 5 5 5
+8 30 8 10 8
+9 56 14 15 14
+10 99 25 28 25
+exact polarization checks 69
+Finite illustrations only; arbitrary degree follows from the proof.
