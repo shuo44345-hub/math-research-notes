@@ -1,0 +1,9 @@
+Wide-space bound arithmetic: 995 ranks
+Main bound arithmetic: 995 ranks
+F_11 exterior blocks: rank 6, width 8, target 12, 20 exact evaluations; reduced/kernel-span PASS
+F_11 exterior blocks: rank 7, width 9, target 16, 24 exact evaluations; reduced/kernel-span PASS
+F_11 exterior blocks: rank 8, width 10, target 20, 29 exact evaluations; reduced/kernel-span PASS
+F_11 exterior blocks: rank 9, width 11, target 25, 34 exact evaluations; reduced/kernel-span PASS
+F_13 exterior blocks: rank 10, width 12, target 30, 40 exact evaluations; reduced/kernel-span PASS
+Conjectured inequalities verified by the proof at ranks 8 and 9.
+All exact illustrative checks passed.
