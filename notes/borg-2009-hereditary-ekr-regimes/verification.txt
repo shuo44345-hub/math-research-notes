@@ -1,0 +1,6 @@
+overlap-six supplement: 83 third facets; minimum star 65
+Johnson-clique local cases: 9
+large-family constants: surplus 3/5 unpaid 516 strict size >= 11697
+linear-facet binomial regression: PASS
+Fano F8 witness: edges 35 cover 3; diversity 20
+All illustrative exact checks passed.
