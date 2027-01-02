@@ -1,0 +1,24 @@
+Free-word identity: masses 2..16, 7275 nonzero word coefficients; exact PASS.
+Bracket scalar system: 2500 ordered pairs; exact PASS.
+Progression pair sums, bulk and jumps: 196 parameter/mass cases; exact PASS.
+  M=2, gamma=2, beta^2=1: 2 permutations, 1 ordered jumps and bulk PASS.
+  M=3, gamma=2, beta^2=1: 6 permutations, 2 ordered jumps and bulk PASS.
+  M=4, gamma=2, beta^2=1: 24 permutations, 3 ordered jumps and bulk PASS.
+  M=5, gamma=2, beta^2=1: 120 permutations, 4 ordered jumps and bulk PASS.
+  M=6, gamma=2, beta^2=1: 720 permutations, 5 ordered jumps and bulk PASS.
+  M=7, gamma=2, beta^2=1: 5040 permutations, 6 ordered jumps and bulk PASS.
+  M=8, gamma=2, beta^2=1: 40320 permutations, 7 ordered jumps and bulk PASS.
+  M=9, gamma=2, beta^2=1: 362880 permutations, 8 ordered jumps and bulk PASS.
+  M=2, gamma=-1, beta^2=4: 2 permutations, 1 ordered jumps and bulk PASS.
+  M=3, gamma=-1, beta^2=4: 6 permutations, 2 ordered jumps and bulk PASS.
+  M=4, gamma=-1, beta^2=4: 24 permutations, 3 ordered jumps and bulk PASS.
+  M=5, gamma=-1, beta^2=4: 120 permutations, 4 ordered jumps and bulk PASS.
+  M=6, gamma=-1, beta^2=4: 720 permutations, 5 ordered jumps and bulk PASS.
+  M=7, gamma=-1, beta^2=4: 5040 permutations, 6 ordered jumps and bulk PASS.
+  M=2, gamma=0, beta^2=3: 2 permutations, 1 ordered jumps and bulk PASS.
+  M=3, gamma=0, beta^2=3: 6 permutations, 2 ordered jumps and bulk PASS.
+  M=4, gamma=0, beta^2=3: 24 permutations, 3 ordered jumps and bulk PASS.
+  M=5, gamma=0, beta^2=3: 120 permutations, 4 ordered jumps and bulk PASS.
+  M=6, gamma=0, beta^2=3: 720 permutations, 5 ordered jumps and bulk PASS.
+  M=7, gamma=0, beta^2=3: 5040 permutations, 6 ordered jumps and bulk PASS.
+Literal weighted antisymmetrization: 20 bulk, 78 jumps; 420936 permutations (415806 nonzero weights), 20 nonzero R images; exact PASS.
