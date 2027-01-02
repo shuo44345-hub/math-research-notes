@@ -1,0 +1,12 @@
+n 1 all families 4 maxima r=1..n+2 [1, 1, 2]
+n 2 all families 16 maxima r=1..n+2 [2, 2, 3, 4]
+n 3 all families 256 maxima r=1..n+2 [4, 4, 6, 7, 8]
+n 4 all families 65536 maxima r=1..n+2 [8, 8, 11, 14, 15, 16]
+Printed construction: n=r=i=3, two 3-chains with disjoint bottoms
+Exact binomial and ladder comparisons: 4950 pairs 2<=r<=n<=100
+r=3 n= 8 excesses exact/Harris/printed 27 89/2 62
+r=3 n= 16 excesses exact/Harris/printed 3064 12563/2 9499
+r=3 n= 32 excesses exact/Harris/printed 65147336 356397667/2 310790096
+r=3 n= 64 excesses exact/Harris/printed 52547005074900808 494296371142977619/2 519629623839008784
+r=3 n= 100 excesses exact/Harris/printed 779337453976914816631288016 6159118735833025059332436500 15964156845812638445784610184
+PASS; examples and arithmetic only, not a computational proof.
