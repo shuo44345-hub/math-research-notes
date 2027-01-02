@@ -1,0 +1,9 @@
+Fibonacci merge: 4096 exact integer identities.
+Arbitrary n=3: 9 configurations, maxima [5].
+Arbitrary n=4: 6188 configurations, maxima [10, 13].
+Centered n=3: 3 profiles, 2 exchanges, maxima [5].
+Centered n=4: 60 profiles, 54 exchanges, maxima [10, 13].
+Centered n=5: 979 profiles, 950 exchanges, maxima [20, 26, 34].
+Centered n=6: 14950 profiles, 14820 exchanges, maxima [40, 52, 68, 89].
+Centered n=7: 224075 profiles, 223513 exchanges, maxima [80, 104, 136, 178, 233].
+All finite illustrations passed; the manuscript proves the infinite range.
