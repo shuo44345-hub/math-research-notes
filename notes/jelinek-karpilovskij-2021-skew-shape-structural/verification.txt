@@ -1,0 +1,21 @@
+pure 3 4 4 avoid 75 75 total 108
+pure 3 4 5 avoid 210 210 total 432
+pure 4 5 5 avoid 1587 1587 total 1728
+mixed 3 3 3 avoid 150 150 total 216
+mixed 3 3 4 avoid 420 420 total 864
+mixed 4 4 4 avoid 3174 3174 total 3456
+strict 3 1 avoid 18 17 difference 1 total 20
+strict 3 2 avoid 36 34 difference 2 total 40
+strict 3 3 avoid 90 85 difference 5 total 120
+strict 3 4 avoid 252 238 difference 14 total 480
+strict 3 5 avoid 756 714 difference 42 total 2400
+strict 4 1 avoid 100 99 difference 1 total 102
+strict 4 2 avoid 200 198 difference 2 total 204
+strict 4 3 avoid 600 594 difference 6 total 612
+strict 4 4 avoid 2300 2277 difference 23 total 2448
+strict 5 1 avoid 622 621 difference 1 total 624
+strict 5 2 avoid 1244 1242 difference 2 total 1248
+strict 5 3 avoid 3732 3726 difference 6 total 3744
+all local boards 4 count 196 strict 1
+all local boards 5 count 1764 strict 1
+all local boards 6 count 17424 strict 1
