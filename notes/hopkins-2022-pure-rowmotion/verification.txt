@@ -1,0 +1,7 @@
+nonpure path module m=3: h=2: 1128 states, 54 orbits, h=3: 9276 states, 270 orbits, h=4: 50636 states, 763 orbits
+nonpure path module m=4: h=2: 5525 states, 179 orbits, h=3: 73069 states, 1186 orbits
+three-rank module in nonpure exterior: h=2: 504 states, 49 orbits, h=3: 3724 states, 235 orbits, h=4: 19404 states, 925 orbits
+pure three-rank whole module: h=2: 136 states, 23 orbits, h=3: 650 states, 86 orbits, h=4: 2331 states, 276 orbits, h=5: 6860 states, 742 orbits
+non-reversal weak-order layer permutation: h=2: 229 states, 61 orbits, h=3: 1269 states, 238 orbits, h=4: 5154 states, 738 orbits, h=5: 16914 states, 1984 orbits
+Total: 196809 matched state pairs; 7809 matched orbits.
+PASS: direct order/chain transfer, bijections, exact conjugacy and every labeled vertex orbit sum.
