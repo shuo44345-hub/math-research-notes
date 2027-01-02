@@ -1,0 +1,7 @@
+fields: F_2 and F_101 (exact ranks; finite illustrations)
+bilinear degree lists: 39; rectangular cells: 1911
+bilinear multiplication-matrix ranks: 3822
+strip pencil ranks: 5184; doubled-basis checks: 24
+threshold lists: 432; rectangular cells: 72020
+zero-component full-rank witnesses: 864
+all exact finite checks passed
